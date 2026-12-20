@@ -1,0 +1,626 @@
+import React, { useState } from 'react';
+import { collection, addDoc, serverTimestamp } from 'firebase/firestore';
+import { db } from './firebaseConfig'; // የእርስዎን የ Firebase config path ያስተካክሉ
+
+// ==========================================
+// 1. DATA SCHEMA & TYPES (የዳታ ሞዴሎች)
+// ==========================================
+
+export type LanguageCode = 'en' | 'am' | 'om';
+
+export interface MultilingualText {
+  en: string;
+  am: string;
+  om: string;
+}
+
+export interface QuizQuestion {
+  id: number;
+  tier?: 'Tier 1' | 'Tier 2' | 'Tier 3';
+  question: MultilingualText;
+  options: {
+    A: MultilingualText;
+    B: MultilingualText;
+    C: MultilingualText;
+    D: MultilingualText;
+  };
+  correctAnswer: 'A' | 'B' | 'C' | 'D';
+  explanation: MultilingualText;
+}
+
+export interface Chapter {
+  id: string;
+  chapterNumber: number;
+  title: MultilingualText;
+  content: MultilingualText;
+  quiz?: QuizQuestion[];
+}
+
+export interface Book {
+  id?: string;
+  category: string;
+  materialType: 'Textbook' | 'ExamPrep';
+  grade: string;
+  stream?: string;
+  subject: string;
+  price: number;
+  coverUrl?: string;
+  title: MultilingualText;
+  subtitle?: MultilingualText;
+  edition?: string;
+  author: string;
+  chapters: Chapter[];
+  createdAt?: any;
+}
+
+// ==========================================
+// 2. STUDENT READER & QUIZ VIEW (የተማሪው ገጽ)
+// ==========================================
+
+interface BookReaderProps {
+  book: Book;
+  onClose: () => void;
+}
+
+export const BookReader: React.FC<BookReaderProps> = ({ book, onClose }) => {
+  const [activeLang, setActiveLang] = useState<LanguageCode>('am');
+  const [activeChapterIndex, setActiveChapterIndex] = useState<number>(0);
+  const [userAnswers, setUserAnswers] = useState<Record<number, 'A' | 'B' | 'C' | 'D'>>({});
+
+  const currentChapter = book.chapters[activeChapterIndex] || book.chapters[0];
+
+  const handleSelectOption = (questionId: number, selectedOption: 'A' | 'B' | 'C' | 'D') => {
+    if (userAnswers[questionId]) return; // አንዴ ከመረጠ መልስ መቀየር አይችልም
+    setUserAnswers(prev => ({ ...prev, [questionId]: selectedOption }));
+  };
+
+  const getScore = () => {
+    if (!currentChapter?.quiz) return 0;
+    return currentChapter.quiz.reduce((score, q) => {
+      return userAnswers[q.id] === q.correctAnswer ? score + 1 : score;
+    }, 0);
+  };
+
+  const getText = (textObj?: MultilingualText): string => {
+    if (!textObj) return '';
+    return textObj[activeLang] || textObj.en || textObj.am || '';
+  };
+
+  return (
+    <div className="flex flex-col h-screen bg-slate-950 text-slate-100 font-sans">
+      {/* Top Navbar with Language Toggle */}
+      <header className="sticky top-0 z-20 bg-slate-900/90 backdrop-blur-md border-b border-slate-800 px-4 py-3 flex items-center justify-between">
+        <button 
+          onClick={onClose}
+          className="text-xs bg-slate-800 hover:bg-slate-700 text-slate-300 px-3 py-1.5 rounded-lg border border-slate-700 transition"
+        >
+          ← ተመለስ
+        </button>
+
+        {/* 3-Language Clickable Switcher */}
+        <div className="flex bg-slate-800 p-1 rounded-xl border border-slate-700 shadow-inner">
+          <button
+            onClick={() => setActiveLang('en')}
+            className={`px-3 py-1 text-xs font-semibold rounded-lg transition ${
+              activeLang === 'en' ? 'bg-indigo-600 text-white shadow' : 'text-slate-400 hover:text-white'
+            }`}
+          >
+            🇬🇧 English
+          </button>
+          <button
+            onClick={() => setActiveLang('am')}
+            className={`px-3 py-1 text-xs font-semibold rounded-lg transition ${
+              activeLang === 'am' ? 'bg-indigo-600 text-white shadow' : 'text-slate-400 hover:text-white'
+            }`}
+          >
+            🇪🇹 አማርኛ
+          </button>
+          <button
+            onClick={() => setActiveLang('om')}
+            className={`px-3 py-1 text-xs font-semibold rounded-lg transition ${
+              activeLang === 'om' ? 'bg-indigo-600 text-white shadow' : 'text-slate-400 hover:text-white'
+            }`}
+          >
+            🌳 Oromoo
+          </button>
+        </div>
+      </header>
+
+      {/* Chapter Selection Bar */}
+      <div className="bg-slate-900 border-b border-slate-800 px-4 py-2 flex gap-2 overflow-x-auto scrollbar-none">
+        {book.chapters.map((ch, idx) => (
+          <button
+            key={ch.id || idx}
+            onClick={() => {
+              setActiveChapterIndex(idx);
+              setUserAnswers({});
+            }}
+            className={`px-3 py-1.5 rounded-lg text-xs whitespace-nowrap transition border ${
+              activeChapterIndex === idx
+                ? 'bg-indigo-600/20 border-indigo-500 text-indigo-300 font-bold'
+                : 'bg-slate-800/60 border-slate-700/60 text-slate-400 hover:bg-slate-800'
+            }`}
+          >
+            {activeLang === 'en' ? `Part ${idx + 1}` : activeLang === 'am' ? `ክፍል ${idx + 1}` : `Kutaa ${idx + 1}`}: {getText(ch.title)}
+          </button>
+        ))}
+      </div>
+
+      {/* Main Content Area */}
+      <main className="flex-1 overflow-y-auto p-4 md:p-6 max-w-3xl mx-auto w-full space-y-6">
+        {/* Chapter Header */}
+        <div className="border-b border-slate-800 pb-4">
+          <span className="text-xs uppercase tracking-widest font-bold text-indigo-400">
+            {getText(book.title)} · {book.grade}
+          </span>
+          <h1 className="text-xl md:text-2xl font-black mt-1 text-white">
+            {getText(currentChapter?.title)}
+          </h1>
+        </div>
+
+        {/* 1. Reading Content View */}
+        {getText(currentChapter?.content) && (
+          <article className="prose prose-invert max-w-none text-slate-300 leading-relaxed text-sm md:text-base whitespace-pre-wrap">
+            {getText(currentChapter.content)}
+          </article>
+        )}
+
+        {/* 2. Interactive 60-Question Quiz View */}
+        {currentChapter?.quiz && currentChapter.quiz.length > 0 && (
+          <div className="mt-8 pt-6 border-t border-slate-800 space-y-6">
+            {/* Quiz Banner & Live Score */}
+            <div className="bg-gradient-to-r from-indigo-950 via-slate-900 to-slate-900 p-4 rounded-2xl border border-indigo-800/50 flex items-center justify-between shadow-lg">
+              <div>
+                <h3 className="text-base font-bold text-white flex items-center gap-2">
+                  <span>🎯</span> {activeLang === 'en' ? 'Master Exam Bank' : activeLang === 'am' ? 'የፈተና ጥያቄዎች ባንክ' : 'Baankii Gaaffilee'}
+                </h3>
+                <p className="text-xs text-slate-400 mt-0.5">
+                  {currentChapter.quiz.length} {activeLang === 'en' ? 'Questions' : activeLang === 'am' ? 'ጥያቄዎች' : 'Gaaffilee'}
+                </p>
+              </div>
+              <div className="bg-slate-800 border border-slate-700 px-3 py-1.5 rounded-xl text-center">
+                <span className="text-xs text-slate-400 block font-medium">
+                  {activeLang === 'en' ? 'Score' : activeLang === 'am' ? 'ውጤት' : 'Qabxii'}
+                </span>
+                <span className="text-sm font-black text-emerald-400">
+                  {getScore()} / {currentChapter.quiz.length}
+                </span>
+              </div>
+            </div>
+
+            {/* Questions List */}
+            <div className="space-y-6">
+              {currentChapter.quiz.map((q, qIndex) => {
+                const selected = userAnswers[q.id];
+                const isAnswered = selected !== undefined;
+                const isCorrect = selected === q.correctAnswer;
+
+                return (
+                  <div 
+                    key={q.id || qIndex}
+                    className="bg-slate-900/80 border border-slate-800 rounded-2xl p-4 md:p-5 shadow-sm space-y-4"
+                  >
+                    {/* Question Header & Tier Badge */}
+                    <div className="flex items-center justify-between gap-2">
+                      <span className="font-mono text-xs font-bold text-indigo-400 bg-indigo-950/60 border border-indigo-800/40 px-2 py-0.5 rounded-md">
+                        Q{String(q.id).padStart(2, '0')}
+                      </span>
+                      {q.tier && (
+                        <span className={`text-[10px] font-bold px-2 py-0.5 rounded-full border ${
+                          q.tier === 'Tier 1' 
+                            ? 'bg-emerald-950/60 border-emerald-700 text-emerald-400' 
+                            : q.tier === 'Tier 2'
+                            ? 'bg-amber-950/60 border-amber-700 text-amber-400'
+                            : 'bg-rose-950/60 border-rose-700 text-rose-400'
+                        }`}>
+                          {q.tier}
+                        </span>
+                      )}
+                    </div>
+
+                    {/* Question Text */}
+                    <p className="text-sm md:text-base font-semibold text-slate-100 leading-snug">
+                      {getText(q.question)}
+                    </p>
+
+                    {/* Options (A, B, C, D) */}
+                    <div className="grid grid-cols-1 gap-2.5 pt-1">
+                      {(['A', 'B', 'C', 'D'] as const).map(optKey => {
+                        const optText = getText(q.options[optKey]);
+                        const isThisChosen = selected === optKey;
+                        const isThisCorrect = q.correctAnswer === optKey;
+
+                        let btnStyle = "bg-slate-800/60 hover:bg-slate-800 border-slate-700/70 text-slate-200";
+
+                        if (isAnswered) {
+                          if (isThisCorrect) {
+                            btnStyle = "bg-emerald-600/20 border-emerald-500 text-emerald-200 font-bold ring-1 ring-emerald-500";
+                          } else if (isThisChosen) {
+                            btnStyle = "bg-rose-600/20 border-rose-500 text-rose-200 font-bold ring-1 ring-rose-500";
+                          } else {
+                            btnStyle = "bg-slate-900 border-slate-800 text-slate-500 opacity-60";
+                          }
+                        }
+
+                        return (
+                          <button
+                            key={optKey}
+                            disabled={isAnswered}
+                            onClick={() => handleSelectOption(q.id, optKey)}
+                            className={`w-full text-left p-3 rounded-xl border text-xs md:text-sm flex items-start gap-3 transition-all ${btnStyle}`}
+                          >
+                            <span className={`w-6 h-6 rounded-lg flex items-center justify-center font-bold text-xs shrink-0 ${
+                              isAnswered && isThisCorrect 
+                                ? 'bg-emerald-500 text-white' 
+                                : isAnswered && isThisChosen 
+                                ? 'bg-rose-500 text-white' 
+                                : 'bg-slate-700 text-slate-300'
+                            }`}>
+                              {optKey}
+                            </span>
+                            <span className="flex-1 mt-0.5">{optText}</span>
+                          </button>
+                        );
+                      })}
+                    </div>
+
+                    {/* Answer & Explanation Box (ታይቶ የሚገለጽ) */}
+                    {isAnswered && (
+                      <div className={`mt-3 p-3.5 rounded-xl border text-xs md:text-sm space-y-1.5 ${
+                        isCorrect 
+                          ? 'bg-emerald-950/30 border-emerald-800/60 text-emerald-200' 
+                          : 'bg-slate-800/70 border-slate-700 text-slate-300'
+                      }`}>
+                        <div className="font-bold flex items-center gap-1.5 text-xs text-emerald-400">
+                          <span>👉</span> 
+                          <span>
+                            {activeLang === 'en' ? 'Correct Answer' : activeLang === 'am' ? 'ትክክለኛ መልስ' : 'Deebii Sirrii'}: {q.correctAnswer}
+                          </span>
+                        </div>
+                        <p className="text-slate-300 leading-relaxed text-xs md:text-sm">
+                          <strong className="text-slate-200">
+                            {activeLang === 'en' ? 'Explanation: ' : activeLang === 'am' ? 'ማብራሪያ፦ ' : 'Ibsa: '}
+                          </strong>
+                          {getText(q.explanation)}
+                        </p>
+                      </div>
+                    )}
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+        )}
+      </main>
+    </div>
+  );
+};
+
+// ==========================================
+// 3. ADMIN BOOK PUBLISHER (የአስተዳዳሪ ገጽ)
+// ==========================================
+
+export const AdminBookPublisher: React.FC<{ onPublished?: () => void }> = ({ onPublished }) => {
+  // Book Metadata States
+  const [materialType, setMaterialType] = useState<'Textbook' | 'ExamPrep'>('Textbook');
+  const [category, setCategory] = useState('የትምህርታዊ (Educational)');
+  const [grade, setGrade] = useState('11ኛ ክፍል');
+  const [stream, setStream] = useState('Natural Science');
+  const [subject, setSubject] = useState('ኢንፎርሜሽን ቴክኖሎጂ (IT)');
+  const [price, setPrice] = useState<number>(0);
+  const [author, setAuthor] = useState('Ministry of Education');
+  const [edition, setEdition] = useState('2017 ዓ.ም አዲስ እትም');
+
+  // Trilingual Book Titles
+  const [bookTitle, setBookTitle] = useState<MultilingualText>({
+    en: 'Grade 11 Information Technology',
+    am: 'የ11ኛ ክፍል ኢንፎርሜሽን ቴክኖሎጂ',
+    om: 'Kutaa 11 Teeknooloojii Odeeffannoo'
+  });
+
+  // Chapters State
+  const [chapters, setChapters] = useState<Chapter[]>([
+    {
+      id: 'ch-1',
+      chapterNumber: 1,
+      title: { en: 'Part 1: DIKW Hierarchy', am: 'ክፍል አንድ፡ የDIKW ተዋረድ', om: 'Kutaa 1: Sadarkaa DIKW' },
+      content: { en: '', am: '', om: '' }
+    }
+  ]);
+
+  const [activeChapterIndex, setActiveChapterIndex] = useState<number>(0);
+  const [adminLangTab, setAdminLangTab] = useState<LanguageCode>('am');
+  const [quizJsonInput, setQuizJsonInput] = useState<string>('');
+  const [isSubmitting, setIsSubmitting] = useState<boolean>(false);
+
+  // Add Chapter
+  const handleAddChapter = () => {
+    const newIndex = chapters.length + 1;
+    setChapters(prev => [
+      ...prev,
+      {
+        id: `ch-${Date.now()}`,
+        chapterNumber: newIndex,
+        title: { en: `Part ${newIndex}`, am: `ክፍል ${newIndex}`, om: `Kutaa ${newIndex}` },
+        content: { en: '', am: '', om: '' }
+      }
+    ]);
+    setActiveChapterIndex(chapters.length);
+  };
+
+  // Bulk Quiz JSON Importer
+  const handleImportQuizJson = () => {
+    try {
+      const parsed = JSON.parse(quizJsonInput);
+      if (!Array.isArray(parsed)) {
+        alert('ስህተት፡ ያስገቡት ዳታ የጥያቄዎች Array ([ ... ]) መሆን አለበት!');
+        return;
+      }
+      setChapters(prev => {
+        const updated = [...prev];
+        updated[activeChapterIndex].quiz = parsed;
+        return updated;
+      });
+      alert(`በጣም ጥሩ! ${parsed.length} ጥያቄዎች በተሳካ ሁኔታ ተጭነዋል!`);
+      setQuizJsonInput('');
+    } catch (err: any) {
+      alert('የ JSON ስህተት አለ። እባክዎ ትክክለኛነቱን ያረጋግጡ: ' + err.message);
+    }
+  };
+
+  // Publish Book to Firebase Firestore
+  const handlePublishBook = async () => {
+    if (!bookTitle.am || !bookTitle.en) {
+      alert('እባክዎ የመጽሐፉን ርዕስ ቢያንስ በእንግሊዝኛ እና በአማርኛ ያስገቡ!');
+      return;
+    }
+    setIsSubmitting(true);
+    try {
+      const bookData: Book = {
+        category,
+        materialType,
+        grade,
+        stream,
+        subject,
+        price: Number(price),
+        author,
+        edition,
+        title: bookTitle,
+        chapters,
+        createdAt: serverTimestamp()
+      };
+
+      await addDoc(collection(db, 'books'), bookData);
+      alert('መጽሐፉ በሦስቱም ቋንቋዎች ከነሙሉ ጥያቄዎቹ በተሳካ ሁኔታ ተለቋል (Published)!');
+      if (onPublished) onPublished();
+    } catch (error: any) {
+      console.error(error);
+      alert('መጽሐፉን በመልቀቅ ላይ ስህተት አጋጥሟል: ' + error.message);
+    } finally {
+      setIsSubmitting(false);
+    }
+  };
+
+  const currCh = chapters[activeChapterIndex] || chapters[0];
+
+  return (
+    <div className="bg-slate-900 border border-slate-800 rounded-3xl p-5 md:p-8 max-w-4xl mx-auto text-slate-100 space-y-6 shadow-2xl">
+      <div className="border-b border-slate-800 pb-4 flex justify-between items-center">
+        <div>
+          <h2 className="text-xl font-bold text-white flex items-center gap-2">
+            <span>📚</span> መጽሐፍ ወይም ፈተና ማዘጋጃ (Trilingual Publisher)
+          </h2>
+          <p className="text-xs text-slate-400 mt-1">
+            ንባቡን በ3 ቋንቋ እና 60ውን ጥያቄዎች በአንድ ላይ ማዘጋጃ ፎርም
+          </p>
+        </div>
+      </div>
+
+      {/* Book Metadata Grid */}
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
+        <div>
+          <label className="text-slate-400 block mb-1 font-medium">የቁሳቁስ አይነት</label>
+          <select 
+            value={materialType} 
+            onChange={e => setMaterialType(e.target.value as any)}
+            className="w-full bg-slate-800 border border-slate-700 rounded-xl px-3 py-2 text-white"
+          >
+            <option value="Textbook">የክፍል መማሪያ (Textbook)</option>
+            <option value="ExamPrep">ለፈተና ማዘጋጃ (Exam Prep)</option>
+          </select>
+        </div>
+
+        <div>
+          <label className="text-slate-400 block mb-1 font-medium">ክፍል (Grade)</label>
+          <input 
+            type="text" 
+            value={grade} 
+            onChange={e => setGrade(e.target.value)} 
+            className="w-full bg-slate-800 border border-slate-700 rounded-xl px-3 py-2 text-white"
+          />
+        </div>
+
+        <div>
+          <label className="text-slate-400 block mb-1 font-medium">የትምህርት ዓይነት (Subject)</label>
+          <input 
+            type="text" 
+            value={subject} 
+            onChange={e => setSubject(e.target.value)} 
+            className="w-full bg-slate-800 border border-slate-700 rounded-xl px-3 py-2 text-white"
+          />
+        </div>
+      </div>
+
+      {/* Trilingual Book Title Inputs */}
+      <div className="bg-slate-800/40 border border-slate-800 p-4 rounded-2xl space-y-3">
+        <span className="text-xs font-bold text-indigo-400 uppercase tracking-wider block">
+          የመጽሐፉ ዋና ርዕስ በ3 ቋንቋ
+        </span>
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
+          <input 
+            type="text" 
+            placeholder="Book Title (English)"
+            value={bookTitle.en} 
+            onChange={e => setBookTitle(prev => ({ ...prev, en: e.target.value }))}
+            className="bg-slate-800 border border-slate-700 rounded-xl px-3 py-2 text-xs text-white"
+          />
+          <input 
+            type="text" 
+            placeholder="የመጽሐፍ ርዕስ (አማርኛ)"
+            value={bookTitle.am} 
+            onChange={e => setBookTitle(prev => ({ ...prev, am: e.target.value }))}
+            className="bg-slate-800 border border-slate-700 rounded-xl px-3 py-2 text-xs text-white"
+          />
+          <input 
+            type="text" 
+            placeholder="Mata Duree Kitaabaa (Afaan Oromoo)"
+            value={bookTitle.om} 
+            onChange={e => setBookTitle(prev => ({ ...prev, om: e.target.value }))}
+            className="bg-slate-800 border border-slate-700 rounded-xl px-3 py-2 text-xs text-white"
+          />
+        </div>
+      </div>
+
+      {/* Chapters Manager */}
+      <div className="space-y-4 pt-2">
+        <div className="flex items-center justify-between">
+          <span className="text-sm font-bold text-slate-200">የምዕራፎች / ክፍሎች ዝርዝር</span>
+          <button 
+            type="button"
+            onClick={handleAddChapter}
+            className="bg-indigo-600 hover:bg-indigo-500 text-white text-xs px-3 py-1.5 rounded-xl font-bold transition flex items-center gap-1 shadow"
+          >
+            <span>+</span> አዲስ ምዕራፍ/ክፍል ጨምር
+          </button>
+        </div>
+
+        {/* Chapter Tabs */}
+        <div className="flex gap-2 overflow-x-auto pb-1">
+          {chapters.map((ch, idx) => (
+            <button
+              key={ch.id}
+              type="button"
+              onClick={() => setActiveChapterIndex(idx)}
+              className={`px-3 py-1.5 rounded-xl text-xs font-medium border whitespace-nowrap transition ${
+                activeChapterIndex === idx 
+                  ? 'bg-indigo-600 border-indigo-500 text-white shadow'
+                  : 'bg-slate-800 border-slate-700 text-slate-400 hover:text-white'
+              }`}
+            >
+              ክፍል {idx + 1} {ch.quiz ? `(${ch.quiz.length} ጥያቄዎች)` : ''}
+            </button>
+          ))}
+        </div>
+
+        {/* Active Chapter Editor */}
+        <div className="bg-slate-800/60 border border-slate-700/80 rounded-2xl p-4 md:p-5 space-y-4">
+          {/* Chapter Language Switcher Tab */}
+          <div className="flex items-center justify-between border-b border-slate-700/80 pb-3">
+            <span className="text-xs font-bold text-slate-300">
+              ክፍል {activeChapterIndex + 1} ን በቋንቋዎች አዘጋጅ
+            </span>
+            <div className="flex bg-slate-900 p-1 rounded-xl border border-slate-700">
+              {(['en', 'am', 'om'] as const).map(lang => (
+                <button
+                  key={lang}
+                  type="button"
+                  onClick={() => setAdminLangTab(lang)}
+                  className={`px-3 py-1 text-xs font-bold rounded-lg transition ${
+                    adminLangTab === lang 
+                      ? 'bg-indigo-600 text-white shadow' 
+                      : 'text-slate-400 hover:text-white'
+                  }`}
+                >
+                  {lang === 'en' ? '🇬🇧 English' : lang === 'am' ? '🇪🇹 አማርኛ' : '🌳 Oromoo'}
+                </button>
+              ))}
+            </div>
+          </div>
+
+          {/* Chapter Title for Active Language */}
+          <div>
+            <label className="text-xs text-slate-400 block mb-1">
+              የክፍሉ ርዕስ ({adminLangTab.toUpperCase()})
+            </label>
+            <input 
+              type="text" 
+              value={currCh.title[adminLangTab] || ''}
+              onChange={e => {
+                const val = e.target.value;
+                setChapters(prev => {
+                  const updated = [...prev];
+                  updated[activeChapterIndex].title[adminLangTab] = val;
+                  return updated;
+                });
+              }}
+              className="w-full bg-slate-900 border border-slate-700 rounded-xl px-3 py-2 text-xs text-white"
+            />
+          </div>
+
+          {/* Chapter Reading Content for Active Language */}
+          <div>
+            <label className="text-xs text-slate-400 block mb-1">
+              የምዕራፉ ንባብ ይዘት ({adminLangTab.toUpperCase()})
+            </label>
+            <textarea 
+              rows={8}
+              placeholder={`የክፍሉን ንባብ ይዘት በ ${adminLangTab.toUpperCase()} እዚህ ይለጥፉ...`}
+              value={currCh.content[adminLangTab] || ''}
+              onChange={e => {
+                const val = e.target.value;
+                setChapters(prev => {
+                  const updated = [...prev];
+                  updated[activeChapterIndex].content[adminLangTab] = val;
+                  return updated;
+                });
+              }}
+              className="w-full bg-slate-900 border border-slate-700 rounded-xl p-3 text-xs text-white font-mono leading-relaxed"
+            />
+          </div>
+
+          {/* Bulk 60-Question JSON Importer */}
+          <div className="border-t border-slate-700/80 pt-4 space-y-2">
+            <div className="flex justify-between items-center">
+              <label className="text-xs font-bold text-emerald-400 flex items-center gap-1">
+                <span>🎯</span> የዚህ ክፍል የፈተና ጥያቄዎች ባንክ (Bulk Quiz JSON)
+              </label>
+              {currCh.quiz && (
+                <span className="text-[10px] bg-emerald-950 border border-emerald-700 text-emerald-400 px-2 py-0.5 rounded-full font-bold">
+                  {currCh.quiz.length} ጥያቄዎች ተጭነዋል
+                </span>
+              )}
+            </div>
+
+            <textarea 
+              rows={4}
+              placeholder="የ 60ውን ጥያቄዎች JSON Array ([ ... ]) እዚህ ይለጥፉ..."
+              value={quizJsonInput}
+              onChange={e => setQuizJsonInput(e.target.value)}
+              className="w-full bg-slate-900 border border-slate-700 rounded-xl p-3 text-xs text-emerald-200 font-mono"
+            />
+
+            <button
+              type="button"
+              onClick={handleImportQuizJson}
+              className="w-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs py-2.5 rounded-xl transition shadow"
+            >
+              ⚡ ጥያቄዎችን ፈትሽና ወደ ክፍሉ ጫን (Parse & Load Quiz)
+            </button>
+          </div>
+        </div>
+      </div>
+
+      {/* Final Action Button */}
+      <div className="border-t border-slate-800 pt-5 flex justify-end">
+        <button
+          type="button"
+          disabled={isSubmitting}
+          onClick={handlePublishBook}
+          className="bg-gradient-to-r from-indigo-600 to-indigo-700 hover:from-indigo-500 hover:to-indigo-600 text-white font-black text-sm px-8 py-3 rounded-2xl shadow-xl transition disabled:opacity-50"
+        >
+          {isSubmitting ? 'እየተጫነ ነው...' : '🚀 መጽሐፉን / ፈተናውን ልቀቅ (Publish Book)'}
+        </button>
+      </div>
+    </div>
+  );
+};

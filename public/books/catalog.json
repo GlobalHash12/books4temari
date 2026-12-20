@@ -1,0 +1,32 @@
+{
+  "books": [
+    {
+      "id": "sample-g12-physics",
+      "grade": 12,
+      "stream": "natural",
+      "subjectKey": "physics",
+      "subjectEn": "Physics",
+      "subjectAm": "ፊዚክስ",
+      "subjectOm": "Fiiziksii",
+      "materialType": "textbook",
+      "examYear": null,
+      "author": "Books4Temari Editorial Team",
+      "edition": "2017 ዓ.ም New Curriculum",
+      "coverUrl": "",
+      "availableLanguages": ["am", "en", "om"],
+      "titles": {
+        "en": "Grade 12 Physics Master Guide",
+        "am": "የ12ኛ ክፍል ፊዚክስ ዋና መምሪያ",
+        "om": "Qajeelfama Ijoo Fiiziksii Kutaa 12ffaa"
+      },
+      "subtitles": {
+        "en": "Sample preview book — merge your exported 50-book archive into /public/books/ to populate the full catalog.",
+        "am": "የሙከራ መጽሐፍ — ሙሉውን የ50 መጻሕፍት ካታሎግ ለመጫን የወረደውን ZIP በ /public/books/ ውስጥ ያስቀምጡ።",
+        "om": "Kitaaba fakkeenyaa — kaataaloogii guutuu fe’uuf ZIP buufame /public/books/ keessatti galchi."
+      },
+      "chaptersCount": 4,
+      "quizCount": 4,
+      "totalPages": 140
+    }
+  ]
+}

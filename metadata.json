@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix እውቀትና ጥበብ | Knowledge \u0026 Wisdom",
+  "description": "የኢትዮጵያ ዲጂታል መጽሐፍት እና የትምህርት ፖርታል (Grades 7 - 12) - Digital Library \u0026 Educational Readers Portal for middle and high school students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

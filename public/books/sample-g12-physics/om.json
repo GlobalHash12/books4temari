@@ -1,0 +1,92 @@
+{
+  "chapters": [
+    {
+      "id": "ch-1",
+      "chapterNumber": 1,
+      "title": "Hojiirra Oolmaa Fiiziksii Dameewwan Biroo Keessatti",
+      "readingMinutes": 10,
+      "content": "Fiiziksiin seerota bu’uuraa sochii, anniisaa, dambalii fi wantoota saayinsii fi injinariingii ammayyaa keessatti ibsan kenna.\n\nYaala keessatti suuraa qaama keessaa kaasuuf X-ray, MRI fi altiraasaawundii fayyadamna. Qonna fi eegumsa naannoo keessatti immoo meeshaaleen qorannoo jiidhina biyyee fi ifa aduu hordofu.\n\nInjineroontonni riqicha, tarbaayinii fi sarara humna elektirikii bocuuf seerota Niiwutan, termoodaayinaamiksii fi elektiroo-maagneetiizimii fayyadamu.",
+      "quiz": [
+        {
+          "id": 1,
+          "tier": "Tier 1",
+          "question": "Tooftaan qorannoo yaalaa dirree maagneetii cimaa fi dambalii raadiyoo fayyadamuun suuraa kaasu kam?",
+          "options": {
+            "A": "X-ray",
+            "B": "MRI (Magnetic Resonance Imaging)",
+            "C": "CT scan",
+            "D": "Fluoroscopy"
+          },
+          "correctAnswer": "B",
+          "explanation": "MRI dirree maagneetii cimaa fi dambalii raadiyoo fayyadamuun xiyya miidhaa qabu malee suuraa ifa ta’e kenna."
+        }
+      ]
+    },
+    {
+      "id": "ch-2",
+      "chapterNumber": 2,
+      "title": "Sochii Kallattii Lamaa",
+      "readingMinutes": 15,
+      "content": "Sochiin pirojektaayilii sochiiwwan walaba lama walitti fida: saffisa dalgee dhaabbataa fi ariitii gadi bu’aa harkisa lafaa (g ≈ 9.8 m/s²).\n\nFageenyi dalgee guddaan R = (v₀² sin 2θ) / g yoo ta’u, kofni θ = 45° yeroo ta’u fageenya olaanaa argamsiisa.",
+      "quiz": [
+        {
+          "id": 2,
+          "tier": "Tier 2",
+          "question": "Dhiibbaa qilleensaa malee, pirojektaayiliin kofa kam irratti fageenya dalgee olaanaa deema?",
+          "options": {
+            "A": "30°",
+            "B": "45°",
+            "C": "60°",
+            "D": "90°"
+          },
+          "correctAnswer": "B",
+          "explanation": "sin(2θ) gatii olaanaa (1) kan argatu yeroo 2θ = 90° jechuunis θ = 45° ta’uudha."
+        }
+      ]
+    },
+    {
+      "id": "ch-3",
+      "chapterNumber": 3,
+      "title": "Mekaaniksii Dhangala’oo",
+      "readingMinutes": 14,
+      "content": "Dhiibbaan dhangala’oo hin sochoone keessatti gadi fageenya waliin dabala: P = P₀ + ρgh.\n\nQajeelfamni Paaskaal dhiibbaan dhangala’oo cufame irratti godhamu kallattii hundatti walqixa akka darbu ibsa.",
+      "quiz": [
+        {
+          "id": 3,
+          "tier": "Tier 2",
+          "question": "Humni xiqqaan piistanii dhiphaa irratti godhame humna guddaa piistanii bal’aa irratti kan uumu qajeelfama kamiin?",
+          "options": {
+            "A": "Qajeelfama Arkiimeedis",
+            "B": "Qajeelfama Paaskaal",
+            "C": "Seera Huuk",
+            "D": "Seera Isneel"
+          },
+          "correctAnswer": "B",
+          "explanation": "Qajeelfama Paaskaal irratti hundaa’uun dhiibbaan walqixa waan darbuuf F₂ bal’ina A₂ waliin guddata."
+        }
+      ]
+    },
+    {
+      "id": "ch-4",
+      "chapterNumber": 4,
+      "title": "Elektiroo-maagneetiizimii",
+      "readingMinutes": 16,
+      "content": "Chaarjiiwwan elektirikii socho’an dirree maagneetii uumu; jijjiiramni flux maagneetii immoo seera Faaraadaaytiin EMF uuma: ε = -N (dΦ_B / dt).\n\nSeerri Leenz mallattoo negaatiivaa ibsa: EMF uumame jijjiirama flux isa uume morma.",
+      "quiz": [
+        {
+          "id": 4,
+          "tier": "Tier 3",
+          "question": "Seera Faaraadaay (ε = -N dΦ/dt) keessatti mallattoon negaatiivaa (-) maal agarsiisa?",
+          "options": {
+            "A": "Flux maagneetii yeroo hunda negaatiivadha",
+            "B": "Seera Leenz — EMF uumame jijjiirama flux morma",
+            "C": "Kaarantiin DC keessatti qofa yaa’a",
+            "D": "Ittisni voolteejii hir’isa"
+          },
+          "correctAnswer": "B",
+          "explanation": "Seerri Leenz seera eegumsa anniisaa eeguuf EMF uumame jijjiirama flux akka mormu taasisa."
+        }
+      ]
+    }
+  ]
+}

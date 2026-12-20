@@ -1,0 +1,92 @@
+{
+  "chapters": [
+    {
+      "id": "ch-1",
+      "chapterNumber": 1,
+      "title": "Application of Physics in Other Fields",
+      "readingMinutes": 10,
+      "content": "Physics provides the foundational laws that explain motion, energy, waves, and matter across modern science and engineering.\n\nIn medicine, diagnostic imaging relies on X-rays, magnetic resonance imaging (MRI), and ultrasound waves. In agriculture and environmental science, sensors track soil moisture, solar radiation, and atmospheric pressure to improve crop resilience.\n\nCivil, mechanical, and electrical engineers apply Newton's laws, thermodynamics, and electromagnetism to design safe bridges, turbines, and power grids.",
+      "quiz": [
+        {
+          "id": 1,
+          "tier": "Tier 1",
+          "question": "Which diagnostic imaging technique uses strong magnetic fields and radio waves instead of ionizing radiation?",
+          "options": {
+            "A": "X-ray radiography",
+            "B": "Magnetic Resonance Imaging (MRI)",
+            "C": "CT scan",
+            "D": "Fluoroscopy"
+          },
+          "correctAnswer": "B",
+          "explanation": "MRI aligns hydrogen protons inside the body with a strong magnetic field and radio pulses, producing detailed soft-tissue images without ionizing radiation."
+        }
+      ]
+    },
+    {
+      "id": "ch-2",
+      "chapterNumber": 2,
+      "title": "Two-Dimensional Motion",
+      "readingMinutes": 15,
+      "content": "Projectile motion combines two independent motions: constant horizontal velocity (neglecting air resistance) and constant downward acceleration due to gravity (g ≈ 9.8 m/s²).\n\nThe maximum horizontal range R of a projectile launched from level ground with speed v₀ at angle θ is given by R = (v₀² sin 2θ) / g. Range is maximized when θ = 45°.\n\nIn uniform circular motion, speed remains constant while velocity changes direction continuously, producing centripetal acceleration a_c = v² / r directed toward the center.",
+      "quiz": [
+        {
+          "id": 2,
+          "tier": "Tier 2",
+          "question": "Neglecting air resistance, at which launch angle does a projectile achieve maximum horizontal range on level ground?",
+          "options": {
+            "A": "30°",
+            "B": "45°",
+            "C": "60°",
+            "D": "90°"
+          },
+          "correctAnswer": "B",
+          "explanation": "Since sin(2θ) reaches its maximum value of 1 when 2θ = 90°, the horizontal range is maximized at θ = 45°."
+        }
+      ]
+    },
+    {
+      "id": "ch-3",
+      "chapterNumber": 3,
+      "title": "Fluid Mechanics",
+      "readingMinutes": 14,
+      "content": "Pressure in a static fluid increases with depth according to P = P₀ + ρgh, where ρ is fluid density, g is gravitational acceleration, and h is depth.\n\nPascal's principle states that pressure applied to an enclosed incompressible fluid is transmitted undiminished to every part of the fluid and the walls of its container.\n\nBernoulli's equation links pressure, kinetic energy density, and potential energy density along a streamline: P + ½ρv² + ρgh = constant.",
+      "quiz": [
+        {
+          "id": 3,
+          "tier": "Tier 2",
+          "question": "Which principle explains how a small force on a narrow hydraulic piston produces a large lifting force on a wider piston?",
+          "options": {
+            "A": "Archimedes' principle",
+            "B": "Pascal's principle",
+            "C": "Hooke's law",
+            "D": "Snell's law"
+          },
+          "correctAnswer": "B",
+          "explanation": "Pascal's principle states that applied pressure P = F₁/A₁ is transmitted equally throughout an enclosed fluid, so F₂ = P·A₂ is magnified when A₂ > A₁."
+        }
+      ]
+    },
+    {
+      "id": "ch-4",
+      "chapterNumber": 4,
+      "title": "Electromagnetism",
+      "readingMinutes": 16,
+      "content": "Moving electric charges generate magnetic fields, and changing magnetic flux induces an electromotive force (EMF) according to Faraday's law: ε = -N (dΦ_B / dt).\n\nLenz's law explains the negative sign: the induced current always flows in a direction whose magnetic field opposes the change in magnetic flux that produced it.\n\nTransformers use mutual induction between primary and secondary coils to step AC voltage up or down efficiently across electrical distribution networks.",
+      "quiz": [
+        {
+          "id": 4,
+          "tier": "Tier 3",
+          "question": "What does the negative sign in Faraday's law of electromagnetic induction (ε = -N dΦ/dt) represent?",
+          "options": {
+            "A": "Magnetic flux is always negative",
+            "B": "Lenz's law — induced EMF opposes the change in flux",
+            "C": "Current flows only in DC circuits",
+            "D": "Resistance reduces induced voltage"
+          },
+          "correctAnswer": "B",
+          "explanation": "Lenz's law ensures conservation of energy: the induced EMF creates a magnetic field that opposes the change in magnetic flux causing it."
+        }
+      ]
+    }
+  ]
+}
