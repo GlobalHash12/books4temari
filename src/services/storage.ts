@@ -8,34 +8,62 @@ import {
 } from './indexedDbCache';
 
 const CATALOG_URL = '/books/catalog.json';
+const EXTRA_CATALOG_URL = '/books/extra-catalog.json';
 
-/**
- * Load the static book catalog from `/books/catalog.json` with IndexedDB fallback
- * in `books4temari_cache` so the app works reliably offline after first load.
- */
-export async function loadStaticCatalog(): Promise<Book[]> {
+function extractBookList(payload: unknown): any[] {
+  if (Array.isArray(payload)) return payload;
+  if (payload && typeof payload === 'object' && Array.isArray((payload as any).books)) {
+    return (payload as any).books;
+  }
+  return [];
+}
+
+async function fetchCatalogArray(url: string, silentOnMissing = false): Promise<any[]> {
   try {
-    const res = await fetch(CATALOG_URL, {
+    const res = await fetch(url, {
       headers: { Accept: 'application/json' },
     });
     if (!res.ok) {
+      if (silentOnMissing) return [];
       throw new Error(`Catalog returned HTTP ${res.status}`);
     }
-    const payload = await res.json();
-    const rawList: any[] = Array.isArray(payload)
-      ? payload
-      : Array.isArray(payload?.books)
-      ? payload.books
-      : [];
-
-    const normalized = rawList
-      .filter((item) => item && typeof item === 'object')
-      .map((item) => normalizeCatalogBook(item));
-
-    if (normalized.length > 0) {
-      void setCachedCatalog(normalized);
+    const contentType = (res.headers.get('content-type') || '').toLowerCase();
+    if (silentOnMissing && contentType && !contentType.includes('json')) {
+      return [];
     }
-    return normalized;
+    const payload = await res.json();
+    return extractBookList(payload);
+  } catch (err) {
+    if (silentOnMissing) return [];
+    throw err;
+  }
+}
+
+/**
+ * Load the static book catalog from `/books/catalog.json` AND `/books/extra-catalog.json`
+ * (silently ignoring extra-catalog.json if missing), merged and deduplicated by `id`,
+ * with IndexedDB fallback in `books4temari_cache`.
+ */
+export async function loadStaticCatalog(): Promise<Book[]> {
+  try {
+    const [baseList, extraList] = await Promise.all([
+      fetchCatalogArray(CATALOG_URL, false),
+      fetchCatalogArray(EXTRA_CATALOG_URL, true),
+    ]);
+
+    const byId = new Map<string, Book>();
+    for (const item of [...baseList, ...extraList]) {
+      if (!item || typeof item !== 'object') continue;
+      const normalized = normalizeCatalogBook(item);
+      if (!normalized.id) continue;
+      byId.set(normalized.id, normalized);
+    }
+
+    const merged = Array.from(byId.values());
+    if (merged.length > 0) {
+      void setCachedCatalog(merged);
+    }
+    return merged;
   } catch (err) {
     console.warn('Static catalog fetch failed, checking IndexedDB cache:', err);
     const cached = await getCachedCatalog();
