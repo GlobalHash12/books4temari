@@ -1,0 +1,1114 @@
+{
+  "ch-1795745711117-2": [
+    {
+      "explanation": {
+        "am": "ምሉዕነት ማለት ሙሉነት፣ አለመከፋፈል ማለት ነው። የግብረ ገብ ምሉዕነት ያለው ሰው የሚያምንበት እሴት፣ የሚናገረው ቃል እና በተግባር የሚያሳየው ስራ ፍጹም የተጣጣሙ ናቸው፤ የግብዝነት ወይም የሁለት ገጽታ ባህሪ የለበትም።",
+        "om": "Guutummaa amalaa jechuun amala guutuu fi qulqulluu qabaachuu jechuudha. Namni amala guutuu qabu waan itti amanu, waan dubbatuu fi waan hojjetu gidduutti garaagarummaan hin jiru; fakkeessummaa irraa bilisa.",
+        "en": "Moral integrity means wholeness of character. A person of integrity aligns their inner beliefs, spoken words, and daily actions, ensuring they do what is right at all times without deceit."
+      },
+      "id": 1,
+      "correctAnswer": "C",
+      "question": {
+        "om": "Hiikni sirrii \"Guutummaa Amalaa\" (Moral Integrity) maali?",
+        "am": "የግብረ ገብ ምሉዕነት (Moral Integrity) እውነተኛ ትርጉም ምንድን ነው?",
+        "en": "What is the true meaning of moral integrity (የግብረ ገብ ምሉዕነት)?"
+      },
+      "options": {
+        "C": {
+          "en": "Acting in complete harmony with one’s moral beliefs, words, and actions",
+          "am": "አንድ ሰው በእምነቱ፣ በንግግሩ እና በተግባሩ መካከል ወጥነትና አንድነት እንዲኖረው ማድረግ",
+          "om": "Amantii keessoo, dubbii afaanii fi gocha ofii gidduutti walsimannaa uumuu"
+        },
+        "B": {
+          "om": "Yeroo barsiisaan ykn maatiin jiran qofa seera kabajanii argamuu",
+          "am": "አስተማሪ ወይም ወላጅ ሲመለከቱን ብቻ ደንቦችን አክብሮ መገኘት",
+          "en": "Obeying rules only when a teacher or parent is physically present"
+        },
+        "A": {
+          "en": "Accumulating wealth and material possessions to gain social fame",
+          "om": "Beekkamtii fi qabeenya hedduu horachuudhaan of-dhaadhessuu",
+          "am": "ማህበራዊ ዝናን ለማትረፍ ሲባል ብዙ ሀብትና ቁሳቁስ ማካበት"
+        },
+        "D": {
+          "om": "Yeroo falmii barattoota daree ofii mormanii mo'achuu",
+          "am": "በክርክር ወቅት ሁልጊዜ የክፍል ጓደኞችን በቃላት አሸንፎ መገኘት",
+          "en": "Always winning arguments against classmates during disagreements"
+        }
+      },
+      "tier": "Tier 1"
+    },
+    {
+      "explanation": {
+        "en": "Truthfulness means having the courage to speak the truth unconditionally. A truthful student admits their errors honestly rather than inventing falsehoods to escape discipline.",
+        "am": "ሀቀኝነት ማለት በማንኛውም ሁኔታ ውስጥ ለእውነት ታማኝ መሆን ነው። እውነተኛ ተማሪ ስህተት በሰራ ጊዜ ጥፋቱን በቅንነት አምኖ ይቅርታ ይጠይቃል እንጂ ሰበብ በመደርደር አይዋሽም።",
+        "om": "Dhugummaa jechuun haala kamiyyuu keessatti dhugaaf amanamaa ta'uudha. Barataan amala gaarii qabu yeroo balleesse adabbii sodaatee hin sobu; dogoggora isaa amanee dhiifama gaafata."
+      },
+      "options": {
+        "C": {
+          "am": "በጓደኞች ዘንድ ተወዳጅ ለመሆን ሲባል የቤተሰብን ምስጢር አሳልፎ መስጠት",
+          "om": "Jaalatamummaa argachuuf iccitii maatii hiriyaatti himuu",
+          "en": "reveal private family secrets to classmates to gain popularity"
+        },
+        "B": {
+          "am": "ከቅጣት ለመዳን ሲባል አልፎ አልፎ ውሸትን እንደ አማራጭ መጠቀም",
+          "om": "Adabbii jalaa milquuf jecha soba akka furmaataatti fayyadamuu",
+          "en": "tell lies to avoid being scolded by teachers or parents"
+        },
+        "A": {
+          "en": "speak the truth honestly, even when admitting a mistake brings consequences",
+          "om": "Dogoggora ofii amanuun adabbii kan hordofsiisu ta'us dhugaa dubbachuu",
+          "am": "ስህተትን ማመን ቅጣት ቢያስከትልም እንኳን ሁልጊዜ እውነትን በድፍረት መናገር"
+        },
+        "D": {
+          "om": "Yeroo faayidaan maallaqaa jiru qofa dhugaa dubbachuu",
+          "am": "የገንዘብ ጥቅም ወይም ሽልማት የሚያስገኝ ሲሆን ብቻ እውነትን መናገር",
+          "en": "speak the truth only when doing so provides a financial reward"
+        }
+      },
+      "correctAnswer": "A",
+      "id": 2,
+      "tier": "Tier 1",
+      "question": {
+        "en": "A student who possesses the virtue of truthfulness (ሀቀኝነት) will:",
+        "am": "እውነተኛ የሀቀኝነት (Truthfulness) መገለጫ ያለው ተማሪ የሚያሳየው ባህሪ የትኛው ነው?",
+        "om": "Barataan amala dhugummaa (amanamtummaa) qabu maal calaqqisiisa?"
+      }
+    },
+    {
+      "tier": "Tier 1",
+      "correctAnswer": "D",
+      "explanation": {
+        "en": "Empathy is the emotional and intellectual ability to imagine yourself in someone else's circumstances, allowing you to share their feelings and treat them with genuine compassion.",
+        "om": "Ofi bakka nama biraa kaa'anii ilaaluun miira, gaddaa fi dhiphina namootaa akka kan ofiitti hubachuudha. Dandeettiin kun namoota akka hin miineefi yeroo rakkoo akka gargaarru nu taasisa.",
+        "am": "ራስን በሌሎች ቦታ ማስቀመጥ (ርህራሄ) ማለት የሌሎች ሰዎችን ስሜትና ህመም እንደራስ አድርጎ መረዳት ነው። ይህ ችሎታ ሰዎችን እንዳንጎዳ እና ችግር ሲገጥማቸው አጋር እንድንሆን ያደርገናል።"
+      },
+      "id": 3,
+      "question": {
+        "am": "ራስን በሌሎች ሰዎች ቦታ አስቀምጦ ስሜታቸውንና ጭንቀታቸውን የመረዳት ችሎታ ምን ይባላል?",
+        "om": "Dandeettiin ofii bakka nama biraa kaa'anii miira isaanii hubachuu maal jedhama?",
+        "en": "The ability to understand another person's feelings by mentally putting yourself in their position is called:"
+      },
+      "options": {
+        "B": {
+          "om": "Ofittummaa",
+          "am": "ራስ ወዳድነት",
+          "en": "selfishness"
+        },
+        "C": {
+          "am": "አጋጣሚን መጠቀም",
+          "om": "Carraa-barbaaddummaa",
+          "en": "opportunism"
+        },
+        "D": {
+          "am": "ርህራሄ / ራስን በሌሎች ቦታ ማስቀመጥ (Empathy)",
+          "om": "Ofi bakka nama biraa kaa'anii ilaaluu (Empathy)",
+          "en": "empathy (ራስን በሌሎች ቦታ ማስቀመጥ)"
+        },
+        "A": {
+          "om": "Koora (Of-tuulummaa)",
+          "am": "ትዕቢት",
+          "en": "arrogance"
+        }
+      }
+    },
+    {
+      "id": 4,
+      "explanation": {
+        "om": "Gootummaan amalaa humna qaamaa ykn lola miti. Namoonni biraa yoo mormaniyyuu dhugaa fi qajeelummaaf kophaa dhaabbachuu fi dhiibbaa badaa diduudha.",
+        "am": "የግብረ ገብ ድፍረት ማለት አካላዊ ጥቃት ወይም ፀብ ሳይሆን፣ ሌሎች ሰዎች ባይደግፉንም እንኳ ለትክክለኛው መርህና ለእውነት ብቻችንን በጽናት የመቆም ውስጣዊ ጥንካሬ ነው።",
+        "en": "Moral courage is not physical aggression; it is the inner strength to stand up for justice, honesty, and kindness, even when facing peer pressure or disapproval."
+      },
+      "correctAnswer": "B",
+      "question": {
+        "om": "Gochoota armaan gadii keessaa \"Gootummaa Amalaa\" (Moral Courage) kan agarsiisu kami?",
+        "am": "ከሚከተሉት ድርጊቶች ውስጥ \"የግብረ ገብ ድፍረት\" (Moral Courage) መገለጫ የሆነው የትኛው ነው?",
+        "en": "Which action best demonstrates \"moral courage\" (የግብረ ገብ ድፍረት)?"
+      },
+      "options": {
+        "C": {
+          "am": "በእረፍት ሰዓት አደገኛ የሆኑ ረዣዥም ግንቦችንና ዛፎችን መውጣት",
+          "om": "Yeroo boqonnaatti dallaa ykn muka dhedheeraa yaabbachuu",
+          "en": "Climbing dangerous high walls during school break time"
+        },
+        "B": {
+          "en": "Standing up for the truth and refusing to join peers in harmful behavior",
+          "am": "ለእውነትና ለፍትህ መቆም እንዲሁም ከጓደኞች በሚመጣ መጥፎ ግፊት አለመሸነፍ",
+          "om": "Dhugaa fi haqaan dhaabbachuu fi dhiibbaa hiriyootaa diduu"
+        },
+        "A": {
+          "en": "Starting physical fights with peers to prove physical strength",
+          "om": "Humna ofii agarsiisuuf jecha hiriyoota wajjin wal-loluu",
+          "am": "የጉልበት ጥንካሬን ለማሳየት ከእኩዮች ጋር አካላዊ ፀብ መፍጠር"
+        },
+        "D": {
+          "am": "ንጹህ ሰው በሀሰት ሲከሰስ እያዩ ጉዳዩ ስለማይመለከተን ዝም ማለት",
+          "om": "Namni qulqulluun yeroo miidhamu cal'isanii ilaaluu",
+          "en": "Remaining completely silent when an innocent student is accused falsely"
+        }
+      },
+      "tier": "Tier 1"
+    },
+    {
+      "question": {
+        "en": "What does it mean to show humility (ትህትና)?",
+        "om": "Namni gad-of-qabummaa (Humility) qabu amala akkamii agarsiisa?",
+        "am": "ትህትና (Humility) ያለው ሰው ከሚከተሉት ባህሪያት የትኛውን ያሳያል?"
+      },
+      "correctAnswer": "A",
+      "id": 5,
+      "tier": "Tier 1",
+      "options": {
+        "D": {
+          "am": "ዝቅተኛ የኑሮ ደረጃ ካላቸው ሰዎች ጋር ንግግር አለማድረግ",
+          "om": "Namoota hiyyeeyyii ta'an wajjin haasa'uu diduu",
+          "en": "Refusing to speak to people who come from different economic backgrounds"
+        },
+        "A": {
+          "en": "Treating everyone with respect and not viewing yourself as superior to others",
+          "om": "Namoota hunda qixxummaadhaan kabajuu fi ofii nama irra caalchisee ilaaluu dhiisuu",
+          "am": "ሰዎችን ሁሉ በእኩልነት ማክበር እና ራስን ከሌሎች አስበልጦ አለማየት"
+        },
+        "B": {
+          "en": "Believing that you are smarter and more capable than all your classmates",
+          "om": "Barattoota daree hunda caalaa beekaa akka ta'e of-dhaadhessuu",
+          "am": "ከክፍል ተማሪዎች ሁሉ የበለጠ አዋቂና ብልህ እንደሆነ በኩራት ማመን"
+        },
+        "C": {
+          "en": "Allowing other people to mistreat you without ever defending your rights",
+          "am": "መብቱ በግፍ ሲገፈፍ እንኳን ዝም ብሎ መበደልን መምረጥ",
+          "om": "Mirgi isaa yeroo sarbamu iyyuu homaa dubbachuu dhiisuu"
+        }
+      },
+      "explanation": {
+        "en": "Humility is recognizing your own strengths and limitations while honoring the inherent dignity of others. It means rejecting boastfulness and treating everyone with modest respect.",
+        "om": "Gad-of-qabummaa jechuun ciminaa fi hanqina ofii beekanii ulfina dhala namaa kabajuudha. Namni gad-of-qabu of hin tuulu; sooreyyiis ta'ee hiyyeessa qixxummaadhaan keessummeessa.",
+        "am": "ትህትና ማለት የራስን ጠንካራና ደካማ ጎን በትክክል እያወቁ የሰዎችን ሰብዓዊ ክብር ማክበር ነው። ትሁት ሰው በትዕቢት አይወጠርም፤ ድሆችንም ሆነ ባለሀብቶችን በእኩል ክብር ያስተናግዳል።"
+      }
+    },
+    {
+      "tier": "Tier 1",
+      "question": {
+        "en": "When an individual teaches and preaches moral rules in public but acts completely contrary to them in private, they are demonstrating:",
+        "om": "Namni tokko namoota duratti waan gaarii lallabaa, dhoksaatti garuu gocha badaa kan raawwatu yoo ta'e, amalli kun maal jedhama?",
+        "am": "አንድ ሰው በመድረክ ላይ መልካም ነገርን እየሰበከ በተግባር ግን ተቃራኒውን መጥፎ ነገር የሚፈጽም ከሆነ ይህ ባህሪ ምን ይባላል?"
+      },
+      "correctAnswer": "C",
+      "id": 6,
+      "explanation": {
+        "en": "Hypocrisy occurs when there is a severe contradiction between what a person preaches and what they actually do. It is the opposite of moral integrity and consistency.",
+        "om": "Fakkeessummaa jechuun wanta afaaniin dubbatanii fi wanta hojiin raawwatan wal-faallessuudha. Namoota duratti qulqulluu fakkaatanii dhoksaatti badii hojjechuun amala guutuu dhabuudha.",
+        "am": "ግብዝነት ማለት በንግግርና በተግባር መካከል ያለው መቃረን ነው። በአደባባይ ቅንና ደግ መስሎ እየታዩ፣ በስውር ክፉ ስራ መስራት የግብረ ገብ ምሉዕነት ተቃራኒ የሆነ መጥፎ ባህሪ ነው።"
+      },
+      "options": {
+        "A": {
+          "om": "Itti-gaafatamummaa",
+          "am": "ተጠያቂነት",
+          "en": "responsibility"
+        },
+        "D": {
+          "am": "ርህራሄ",
+          "om": "Qorannoo",
+          "en": "empathy"
+        },
+        "C": {
+          "om": "Fakkeessummaa (Hypocrisy)",
+          "am": "ግብዝነት (Hypocrisy)",
+          "en": "hypocrisy (ግብዝነት)"
+        },
+        "B": {
+          "om": "Jabinna",
+          "am": "ጽናት",
+          "en": "perseverance"
+        }
+      }
+    },
+    {
+      "correctAnswer": "D",
+      "options": {
+        "B": {
+          "om": "Qorumsi xiqqoon yeroo isa qunnamu hojii dhiisee baqata",
+          "am": "ትንሽ ፈተና ሲያጋጥመው ስራውን ጥሎ ወዲያውኑ ይሸሻል",
+          "en": "runs away from duties as soon as difficulties emerge"
+        },
+        "C": {
+          "en": "expects others to clean up after their personal mess",
+          "am": "የራሱን ጥፋት ሌሎች ሰዎች እንዲያስተካክሉለት ይጠብቃል",
+          "om": "Balleessaa isaa namoonni biraa akka sirreessaniif eega"
+        },
+        "D": {
+          "en": "takes full ownership of their decisions, actions, and mistakes",
+          "om": "Murteewwan, jechoota fi dogoggora isaatiif itti-gaafatamummaa guutuu fudhata",
+          "am": "ለወሰናቸው ውሳኔዎች፣ ለቃላቱና ለስህተቶቹ ሙሉ ኃላፊነት ይወስዳል"
+        },
+        "A": {
+          "om": "Hojiin yoo jalaa bade qilleensa fi namoota biraa komata",
+          "am": "ስራው ሳይሳካ ሲቀር ሁልጊዜ ሌሎችን እና አየሩን ተወቃሽ ያደርጋል",
+          "en": "blames bad weather or other students whenever an assignment is late"
+        }
+      },
+      "question": {
+        "en": "An accountable and responsible person (ተጠያቂነት / ኃላፊነት ያለው ሰው):",
+        "om": "Namni itti-gaafatamummaa qabu (Accountable person):",
+        "am": "ኃላፊነት የሚሰማው እና ተጠያቂነት ያለው ሰው (Accountable Person):"
+      },
+      "tier": "Tier 1",
+      "id": 7,
+      "explanation": {
+        "en": "Accountability means standing by the consequences of your choices. Responsible individuals own their actions and actively correct mistakes instead of shifting blame to others.",
+        "am": "ተጠያቂነት ማለት ለራስ ድርጊትና ውሳኔ ውጤት ሙሉ ኃላፊነትን በጸጋ መቀበል ነው። ስህተት ሲፈጠር በሌሎች ላይ ሳያላክኩ በድፍረት አምኖ ማረም የተጠያቂነት ዋነኛ መገለጫ ነው።",
+        "om": "Itti-gaafatamummaa fudhachuu jechuun bu'aa gocha fi murtee ofiitiif itti-gaafatamaa ta'uudha. Dogoggora yeroo uuman namatti qabachuu dhiisanii amanuun sirreessuuf tattaafachuudha."
+      }
+    },
+    {
+      "explanation": {
+        "om": "Namni dhugaadhaan jiraatu wanti inni dhokfatu ykn dhiphina qaanessaan qabamu hin jiru. Sammuun qulqulluun ammoo ofitti-amanamummaa dhugaa fi cimaa namaaf kenna.",
+        "am": "በሀቀኝነት የሚኖር ሰው የሚደብቀው ምስጢር ወይም የሚያስፈራው የጥፋተኝነት ስሜት ስለሌለው ሁልጊዜ ቀና ብሎ በሙሉ ልብ ይራመዳል። ይህ ንጹህ ህሊና እውነተኛ በራስ መተማመንን ያጎናጽፋል።",
+        "en": "Living honestly eliminates the anxiety of hiding secrets or living in fear of exposure. A peaceful conscience produces genuine, durable self-confidence."
+      },
+      "question": {
+        "en": "How does living with moral integrity influence a student's self-confidence?",
+        "am": "በግብረ ገብ ምሉዕነት መመራት የተማሪዎችን ራስን የመተማመን ብቃት (Self-Confidence) እንዴት ይገነባል?",
+        "om": "Guutummaa amalaatiin geggeeffamuun ofitti-amanamummaa (Self-Confidence) barattootaa akkamitti ijaara?"
+      },
+      "id": 8,
+      "correctAnswer": "B",
+      "options": {
+        "A": {
+          "en": "It causes constant fear of being discovered and punished",
+          "om": "Balleessaan koo ifatti baha jedhanii yaaddoodhaan akka jiraatan taasisa",
+          "am": "ጥፋቴ ይገለጥ ይሆን በሚል የማያቋርጥ ፍርሃትና ጭንቀት ውስጥ ይጥላል"
+        },
+        "D": {
+          "am": "ከውስጣዊ ሰላምና ከስነ-ልቦና ጤንነት ጋር ምንም ዓይነት ግንኙነት የለውም",
+          "om": "Nagaa keessoo wajjin walitti-dhufeenya homaayyuu hin qabu",
+          "en": "It has no relationship whatsoever with mental peace or confidence"
+        },
+        "C": {
+          "en": "It destroys self-esteem by making the student overly proud",
+          "am": "በትዕቢት እንዲወጠሩ በማድረግ በራስ መተማመናቸውን ሙሉ በሙሉ ያጠፋል",
+          "om": "Of-tuulummaadhaan guutamanii akka of-dhaban taasisa"
+        },
+        "B": {
+          "en": "It builds high self-confidence because of a clean and peaceful conscience",
+          "am": "በንጹህ ህሊና ስለሚመራ ውስጣዊ ሰላምና ጠንካራ በራስ መተማመንን ይሰጣል",
+          "om": "Qulqullummaa sammuu waan qabaataniif nagaa keessoo fi ofitti-amanamummaa cimaa kenna"
+        }
+      },
+      "tier": "Tier 1"
+    },
+    {
+      "correctAnswer": "A",
+      "options": {
+        "D": {
+          "en": "ignoring the rights of elder citizens and community workers",
+          "om": "Manguddoota fi hojjettoota gadi-aanoof kabaja dhowwachuu",
+          "am": "የአረጋውያንን እና የሰራተኞችን ሰብዓዊ ክብር ችላ ብሎ ማለፍ"
+        },
+        "A": {
+          "am": "ሰዎችን በሀብት፣ በልብስ ወይም በማህበራዊ ደረጃቸው ሳያበላልጡ በእኩል ክብር ማየት",
+          "om": "Namoota qabeenya, uffata ykn sadarkaa jireenyaatiin osoo hin qoqqoodin kabaja wal-qixa kennuu",
+          "en": "valuing all human beings equally regardless of their wealth, clothing, or background"
+        },
+        "B": {
+          "am": "ውድ ልብስ የለበሱ እና ባለሀብት ሰዎችን ብቻ አብልጦ ማክበር",
+          "om": "Namoota uffata gati-jabeessa uffatan qofa filatanii kabajuu",
+          "en": "respecting only individuals who wear expensive shoes and imported clothes"
+        },
+        "C": {
+          "en": "giving assistance exclusively to classmates who belong to your own group",
+          "om": "Firoottan ofiitiif qofa jaalala fi deeggarsa addaa kennuu",
+          "am": "የራስ ዘመድ ለሆኑ የክፍል ተማሪዎች ብቻ ልዩ እርዳታና ፍቅር መስጠት"
+        }
+      },
+      "question": {
+        "om": "Namoota wal-qixxummaadhaan ilaaluu jechuun maal jechuudha?",
+        "am": "ሰዎችን በእኩልነት ማየት (Human Equality) ማለት ምን ማለት ነው?",
+        "en": "Practicing the principle of human equality means:"
+      },
+      "explanation": {
+        "om": "Ulfinni dhala namaa uumamaani malee qabeenyaan hin safaramu. Guutummaan amalaa nama kamiyyuu akka ilma namaatti kabajuu fi loogii malee ilaaluu gaafata.",
+        "am": "የሰው ልጅ ክብር የተፈጥሮ እንጂ በቁሳዊ ሀብት ወይም በውጫዊ ገጽታ የሚለካ አይደለም። የግብረ ገብ ምሉዕነት ያለው ሰው ለማንኛውም የሰው ልጅ እኩል ክብርና ፍትሃዊ አመለካከት አለው።",
+        "en": "Human dignity is universal. Moral integrity requires seeing every person as an equal human being, rejecting discrimination based on material wealth, birth, or social status."
+      },
+      "tier": "Tier 1",
+      "id": 9
+    },
+    {
+      "correctAnswer": "C",
+      "id": 10,
+      "explanation": {
+        "en": "Academic integrity requires doing your own learning honestly. Asking for guidance when you do not understand something shows authentic dedication to truth and education.",
+        "om": "Barnoota keessatti amanamummaa agarsiisuun beekumsa carraaqqii ofiitiin argachuudha. Hatuun of-gowwomsuu waan ta'eef, waan hin galle amanamummaadhaan gaafatanii baruun amala guutuudha.",
+        "am": "በትምህርት የአእምሮ ምሉዕነት ማሳየት ማለት እውቀትን በራስ ጥረት ማግኘት ነው። ሌሎችን ማታለል የራስን አቅም ስለሚጎዳ፣ ያልገባንን ነገር በቅንነት ጠይቆ መማር ትክክለኛ ምሉዕነት ነው።"
+      },
+      "tier": "Tier 1",
+      "options": {
+        "C": {
+          "am": "የቤት ስራን ራስ ችሎ መስራት እና ያልገባን ነገር በቅንነት አስተማሪን መጠየቅ",
+          "om": "Hojii-manee ofii ofumaan hojjechuu fi waan hin galle barsiisaa gaafachuu",
+          "en": "Completing your own homework independently and asking for help when confused"
+        },
+        "B": {
+          "am": "ጠዋት ትምህርት ከመጀመሩ በፊት የጓደኛን የቤት ስራ ደብተር ገልብጦ መስራት",
+          "om": "Ganama osoo dareen hin jalqabin koppii hojii-manee hiriyaa garagalchuu",
+          "en": "Copying a classmate's homework assignment in the morning before class"
+        },
+        "A": {
+          "om": "Qorumsa irratti hiriyaa hin qo'anneef deebii dhoksaan himuu",
+          "am": "ያላጠናን ጓደኛ በፈተና ወቅት መልስ በሹክሹክታ መንገር",
+          "en": "Whispering exam answers to a friend who did not study"
+        },
+        "D": {
+          "en": "Looking inside a textbook secretly during an unannounced classroom quiz",
+          "am": "ድንገተኛ ፈተና ሲሰጥ መጽሐፍን ተደብቆ እያገላበጡ መመለስ",
+          "om": "Qorumsa tasaa irratti kitaaba dhoksaatti bananii deebisuu"
+        }
+      },
+      "question": {
+        "en": "Which of the following is the best example of academic integrity in the classroom?",
+        "om": "Manneen barnootaa keessatti amanamummaa barnootaa (Academic Integrity) kan calaqqisiisu kami?",
+        "am": "በትምህርት ቤት ውስጥ የአካዳሚክ ምሉዕነት (Academic Integrity) መገለጫ የሆነው ድርጊት የትኛው ነው?"
+      }
+    },
+    {
+      "options": {
+        "D": {
+          "en": "Hand the wallet and money over to the school administration immediately",
+          "am": "ቦርሳውን ከነገንዘቡ ወዲያውኑ ለትምህርት ቤቱ ርዕሰ-መምህር ማስረከብ",
+          "om": "Boorsicha maallaqaa wajjin battalumatti bulchiinsa mana barumsaatti kennuu"
+        },
+        "A": {
+          "en": "Keep the money secretly and throw the empty wallet behind the classroom",
+          "am": "ገንዘቡን ወስዶ ቦርሳውን ማንም እንዳያየው ከክፍል ጀርባ መጣል",
+          "om": "Maallaqicha fudhatee boorsicha daree duubatti gatuu"
+        },
+        "B": {
+          "en": "Share the cash with friends so they promise not to report it to anyone",
+          "om": "Akka hin himneef maallaqicha hiriyoota isaatiif qooduu",
+          "am": "እንዳይናገሩበት ለቅርብ ጓደኞቹ ገንዘቡን አካፍሎ በጋራ መጠቀም"
+        },
+        "C": {
+          "om": "Abbaan badheessa guddaa hamma kennutti dhoksee tursiisuu",
+          "am": "ባለቤቱ ብዙ የገንዘብ ጉርሻ እስኪሰጠው ድረስ ደብቆ ማቆየት",
+          "en": "Wait to see if anyone offers a large cash reward before returning it"
+        }
+      },
+      "id": 11,
+      "question": {
+        "om": "Barataan Daawwit jedhamu mooraa mana barumsaa keessatti boorsaa maallaqa fi waraqaa eenyummaa qabu argate. Barataan amala guutuu qabu maal gochuu qaba?",
+        "am": "ተማሪ ዳዊት በትምህርት ቤቱ ግቢ ውስጥ ገንዘብ እና የተማሪ መታወቂያ የያዘ ቦርሳ አገኘ። የግብረ ገብ ምሉዕነት ያለው ተማሪ ምን ማድረግ አለበት?",
+        "en": "While walking in the school courtyard, Dawit finds a lost wallet containing money and a student ID card. What should a student of moral integrity do?"
+      },
+      "tier": "Tier 2",
+      "correctAnswer": "D",
+      "explanation": {
+        "en": "Integrity means doing what is right even when you could easily get away with doing wrong. Returning lost property immediately respects the owner's rights and upholds honesty.",
+        "am": "ምሉዕነት ማለት ማንም ሰው በማያየን ጊዜ እንኳን ትክክለኛውን ነገር ማድረግ ነው። የሌላውን ንብረት ወስዶ ከመጠቀም ይልቅ ለትምህርት ቤቱ አስተዳደር ማስረከብ የሞራል የበላይነትን ያሳያል።",
+        "om": "Amalli guutuun yeroo namni hin arginittillee waan sirrii hojjechuudha. Qabeenya namaa saamuurra battalummatti bakka dhimmi ilaallatutti deebisuun amanamummaa ol'aanaadha."
+      }
+    },
+    {
+      "explanation": {
+        "om": "Amalli gaariin guyyaa tokkotti hin badu. \"Waan xiqqoodha\" jedhanii sobaa fi badii xixinnootti yeroo baran, sammuun hadoodee gara badii gurguddaatti nama geessa.",
+        "am": "ስነ-ምግባር በአንድ ጀምበር አይጠፋም። \"ቀላል ናት\" ተብላ በቸልተኝነት በምትጀመር አንዲት ውሸት ወይም ማጭበርበር ህሊና ቀስ በቀስ እየደነዘዘ ሲሄድ ወደ ከፋ ጥፋትና የስነ-ምግባር ውድቀት ያመራል።",
+        "en": "Character loss is gradual. It begins with \"tiny\" lies or minor acts of cheating that go uncorrected, progressively numbing the conscience until major dishonesty feels normal."
+      },
+      "correctAnswer": "A",
+      "options": {
+        "B": {
+          "om": "Ganama tokko tasa namni hundi nama badaa ta'uuf murteessuudhaan",
+          "am": "አንድ ቀን ጠዋት ላይ ድንገት ተነስቶ ሙሉ በሙሉ መጥፎ ሰው ለመሆን በመወሰን",
+          "en": "a person wakes up one morning and instantly decides to lose their integrity"
+        },
+        "C": {
+          "om": "Manneen barnootaa hojii-manee hedduu kennuu isaaniitiin",
+          "am": "በትምህርት ቤት ብዙ የቤት ስራ እና ንባብ ስለሚሰጥ",
+          "en": "schools assign too many reading books and homework problems"
+        },
+        "D": {
+          "en": "students spend too much time participating in community sports",
+          "am": "ተማሪዎች በስፖርታዊ ውድድሮች ላይ ረጅም ሰዓት ስለሚያሳልፉ",
+          "om": "Barattoonni tapha ispoortii irratti yeroo dheeraa dabarsuudhaan"
+        },
+        "A": {
+          "en": "an individual makes small, repeated compromises with dishonesty until deceit becomes a habit",
+          "om": "Soboota fi dogoggoroota xixinnoo fakkaatanitti baruudhaan sammuun yeroo hadoodu",
+          "am": "ትናንሽ በሚመስሉ ውሸቶችና ስህተቶች እየተላመዱ በመሄድ ህሊና ሲደነዝዝ"
+        }
+      },
+      "tier": "Tier 2",
+      "id": 12,
+      "question": {
+        "om": "Manca'insi amalaa (Moral erosion) yeroo baay'ee akkamitti jalqabama?",
+        "am": "የአንድ ሰው የግብረ ገብ ምሉዕነት መሸርሸር (Moral Erosion) የሚጀምረው እንዴት ነው?",
+        "en": "Moral erosion (የግብረ ገብ መሸርሸር) usually happens because:"
+      }
+    },
+    {
+      "explanation": {
+        "am": "ማህበራዊ ትስስር የሚገነባው በመተማመን ላይ ነው። ቃሉን የሚጠብቅ፣ የማይዋሽ እና ታማኝ የሆነ ግለሰብ በጓደኞቹም ሆነ በማህበረሰቡ ዘንድ ሁልጊዜ የተከበረና ተፈላጊ ይሆናል።",
+        "om": "Hariiroon hawaasummaa amanamummaa irratti ijaarama. Namni waadaa eegu, hin sobnee fi iftoomina qabu yeroo hunda hawaasa keessatti jaalatamaa fi kabajamaa ta'a.",
+        "en": "Integrity builds social trust (ማህበራዊ ትስስር). When people see that your actions match your words, they naturally respect you and form deep, enduring relationships with you."
+      },
+      "options": {
+        "D": {
+          "en": "You will automatically receive monetary rewards from neighborhood merchants",
+          "om": "Daldaltoota naannoo hunda irraa kennaa tolaa akka argatu godha",
+          "am": "በአካባቢው ካሉ ነጋዴዎች በሙሉ ነፃ ስጦታ እንዲሰጠው ያደርጋል"
+        },
+        "A": {
+          "en": "Classmates will fear you and obey all your verbal commands",
+          "am": "ሰዎች እሱን እንዲፈሩትና ትዕዛዙን ያለማመንታት እንዲቀበሉ ያደርጋል",
+          "om": "Namoonni hundi akka isa sodaataniifi ajaja isaa akka fudhatan taasisa"
+        },
+        "B": {
+          "am": "ቃሉ ታማኝ በመሆኑ በጓደኞቹና በህብረተሰቡ ዘንድ ዘላቂ አመኔታን ያተርፋል",
+          "om": "Jechi isaa amanamaa waan ta'eef amanamummaa fi kabaja waaraa horata",
+          "en": "Friends and community members will trust your words and rely on your promises"
+        },
+        "C": {
+          "en": "You will be exempted from taking regular school examinations",
+          "am": "ከማንኛውም ዓይነት የትምህርት ቤት ፈተና ነፃ ያደርገዋል",
+          "om": "Qorumsa mana barumsaa hunda irraa bilisa isa taasisa"
+        }
+      },
+      "id": 13,
+      "tier": "Tier 2",
+      "correctAnswer": "B",
+      "question": {
+        "am": "አንድ ሰው በግብረ ገብ ምሉዕነት ሲመራ በማህበራዊ ግንኙነቱ ላይ የሚያገኘው ዋነኛ ጥቅም ምንድን ነው?",
+        "om": "Namni amala guutuu qabu hariiroo hawaasummaa keessatti bu'aan inni argatu maali?",
+        "en": "What is the primary interpersonal benefit of living with consistent moral integrity?"
+      }
+    },
+    {
+      "correctAnswer": "C",
+      "id": 14,
+      "options": {
+        "D": {
+          "en": "hide the broken glass shards under a storage cabinet so no one notices",
+          "am": "የተሰበረውን ብርጭቆ ማንም እንዳያየው ከካቢኔ ስር መደበቅ",
+          "om": "Caccabaa burcuqqichaa saanduqa jala dhoksuu"
+        },
+        "A": {
+          "om": "Osoo namni hin argin kutaadhaa ariitiin baatee mi'ichi durumaan cabeera jechuu",
+          "am": "ክፍሉን ለቃ በፍጥነት በመውጣት እቃው አስቀድሞ እንደተሰበረ ማስመሰል",
+          "en": "quietly leave the room and pretend that the beaker was already broken"
+        },
+        "B": {
+          "en": "blame the student who was seated closest to the laboratory shelf",
+          "am": "ከመደርደሪያው አጠገብ የተቀመጠውን ሌላ ተማሪ ጥፋተኛ ማድረግ",
+          "om": "Barataa biraa isa mi'a cina taa'e balleessaa gochuu"
+        },
+        "C": {
+          "am": "ስህተቷን ለአስተማሪዋ በግልጽ በመናገር ይቅርታ መጠየቅና ለማጽዳት መተባበር",
+          "om": "Balleessaa ishee barsiisaatti himtee dhiifama gaafachuu fi qulqulleessuuf gargaaruu",
+          "en": "report the accident to the science teacher, apologize, and offer to help clean up"
+        }
+      },
+      "question": {
+        "en": "Helen accidentally broke a glass beaker in the science lab while rushing to her desk. Nobody saw the incident. Helen should:",
+        "om": "Heelan kutaa yaalii (Lab) keessatti osoo hin beekin mi'a burcuqqoo cabsiti; namni arge garuu hin jiru. Barattiin amala guutuu qabdu maal gooti?",
+        "am": "ሄለን በቤተ-ሙከራ (Lab) ውስጥ በስህተት የብርጭቆ እቃ ሰበረች፤ ማንም ሰው ያየው አልነበረም። የግብረ ገብ ምሉዕነት ያላት ተማሪ ምን ታደርጋለች?"
+      },
+      "explanation": {
+        "en": "Accountability and honesty require admitting accidents openly. A student of integrity takes ownership of their mistakes and helps clean up the damage without fear.",
+        "om": "Itti-gaafatamummaan balleessaa ofii amanuu gaafata. Osoo namni hin argin dogoggora ofii beekanii dhiifama gaafachuun amala bilchaataa ta'uu agarsiisa.",
+        "am": "ተጠያቂነትና ሀቀኝነት ስህተትን በድፍረት መጋፈጥን ይጠይቃሉ። ማንም ሳያያት ስህተቷን አምና ይቅርታ መጠየቋና ጥፋቱን ለማስተካከል መነሳቷ እውነተኛ የግብረ ገብ ብስለትን ያሳያል።"
+      },
+      "tier": "Tier 2"
+    },
+    {
+      "question": {
+        "am": "የአንድን ሰው ሰብዓዊ ክብር በቁሳዊ ሀብቱ ብቻ መለካት ከስነ-ምግባር አንፃር ስህተት የሆነው ለምንድን ነው?",
+        "om": "Ulfina namaa qabeenya qofaan safaruun gama amalaatiin maaliif dogoggora ta'a?",
+        "en": "Why is it ethically flawed to evaluate a person’s worth based on their material wealth?"
+      },
+      "id": 15,
+      "options": {
+        "D": {
+          "am": "ሀብት ጊዜያዊ ሲሆን የሰው ልጅ ክብር ግን የተፈጥሮ እና የማይለወጥ በመሆኑ",
+          "om": "Qabeenyi yeroo kan darbu yoo ta'u, ulfinni dhala namaa garuu uumamaa fi kan hin jijjiiramne waan ta'eef",
+          "en": "Because material wealth is temporary, while human dignity is inherent and equal"
+        },
+        "A": {
+          "en": "Because rich people always have better moral character than poor people",
+          "am": "ሀብታም ሰዎች ሁልጊዜ ከድሆች የተሻለ ስነ-ምግባር ስላላቸው",
+          "om": "Namoonni sooreyyiin yeroo hunda hiyyeeyyii caalaa amala gaarii waan qabaniif"
+        },
+        "B": {
+          "en": "Because poor people never care about their community’s welfare",
+          "am": "ድሃ ሰዎች ስለ ማህበረሰባቸው ደህንነት ፈጽሞ ስለማያስቡ",
+          "om": "Hiyyeeyyiin waa'ee hawaasa isaanii waan hin yaannee fi"
+        },
+        "C": {
+          "en": "Because material wealth is permanent and can never be lost during disasters",
+          "om": "Qabeenyi yeroo balaa kan hin banne waan ta'eef",
+          "am": "ቁሳዊ ሀብት በአደጋ ጊዜ ፈጽሞ ሊጠፋ የማይችል ቋሚ ነገር ስለሆነ"
+        }
+      },
+      "correctAnswer": "D",
+      "explanation": {
+        "om": "Qabeenyi har'a jiraatee bor baduu danda'a. Ulfinni dhala namaa garuu hin jijjiiramu. Qabeenyaan nama wal-caalchisuun amala dhabdummaa dha.",
+        "am": "ቁሳዊ ሀብት ዛሬ ኖሮ ነገ ሊጠፋ የሚችል ጊዜያዊ አጋጣሚ ነው። የሰው ልጅ ሰብዓዊ ክብር ግን በማንኛውም ሁኔታ ውስጥ ሊገፈፍ የማይችል የእኩልነት መብት ነው። ሰውን በገንዘቡ ማበላለጥ የሞራል ድህነት ነው።",
+        "en": "Financial status changes with life circumstances, but the worth of a human soul never changes. Judging people by wealth ignores their character and violates the principle of human equality."
+      },
+      "tier": "Tier 2"
+    },
+    {
+      "correctAnswer": "A",
+      "tier": "Tier 2",
+      "options": {
+        "B": {
+          "en": "agree to lie immediately, because true friendship requires lying for your friends",
+          "om": "Hiriyaa ta'uun aarsaa waan gaafatuuf battalumatti sobuufii",
+          "am": "እውነተኛ ጓደኝነት መስዋዕትነት ስለሚጠይቅ ወዲያውኑ መዋሸት"
+        },
+        "C": {
+          "om": "Barsiisaa sobuuf maallaqa ykn kennaa hiriyaa irraa fudhachuu",
+          "am": "ለአስተዳደሩ ውሸት ለመናገር ከጓደኛህ ገንዘብ ወይም ስጦታ መቀበል",
+          "en": "ask for money or gifts in exchange for telling the lie to the school director"
+        },
+        "D": {
+          "en": "shout at your friend publicly in the middle of the school assembly to humiliate them",
+          "am": "ጓደኛህን ለማሳፈር በሰልፍ መሃል ጮክ ብለህ ማዋረድ",
+          "om": "Hiriyaa ofii saalfachiisuuf jecha saalaqii dura dhaabanii arrabsuu"
+        },
+        "A": {
+          "en": "politely refuse to lie, explain that lying harms both of you, and encourage them to be honest",
+          "am": "መዋሸት ሁለታችሁንም እንደሚጎዳ በትህትና በማስረዳት ከመዋሸት መቆጠብ",
+          "om": "Sobuun lamaan keessanuu akka miidhu kabajaan ibsuudhaan sobuu diduu"
+        }
+      },
+      "question": {
+        "am": "የቅርብ ጓደኛህ ከትምህርት ቤት ቀርቶ እንድትዋሽለት ቢለምንህ፣ ትክክለኛው የግብረ ገብ ምላሽ ምን መሆን አለበት?",
+        "om": "Hiriyaan kee mana barumsaa irraa hafee akka sobdumtiif yoo si kadhate, deebiin amalaa sirriin maali?",
+        "en": "If your closest friend asks you to tell a lie to cover up for them skipping classes, your best moral response is to:"
+      },
+      "id": 16,
+      "explanation": {
+        "en": "True friendship never demands that you sacrifice your moral integrity. Refusing to lie protects your conscience and genuinely helps your friend confront reality and mature.",
+        "om": "Jaalalli dhugaa hiriyaa wajjin yakka hojjechuu miti. Sobuun miidhaa akka qabu hubachiisanii dhugaatti akka deebi'u gorsuun michummaa dhugaadha.",
+        "am": "እውነተኛ ወዳጅነት ጓደኛን በመጥፎ መንገድ መተባበር አይደለም። መዋሸት ሁለቱንም ወደ ከፋ ጥፋት ስለሚመራ፣ በእርጋታ እምቢ በማለት እውነትን እንዲጋፈጥ መምከር እውነተኛ ወዳጅነት ነው።"
+      }
+    },
+    {
+      "question": {
+        "am": "በባህሪው ወጥነት (Consistency) ያለው ሰው መገለጫ የትኛው ነው?",
+        "om": "Namni amala isaa irratti dhaabbatummaa (Consistency) qabu akkamitti beekama?",
+        "en": "A person who demonstrates behavioral consistency (ወጥነት / ኢ-ተለዋዋጭነት):"
+      },
+      "id": 17,
+      "tier": "Tier 2",
+      "explanation": {
+        "am": "ወጥነት ማለት በየትኛውም ቦታና ጊዜ የማይለዋወጥ አንድ አይነት ማንነት መኖር ነው። ሰው ሲያየን መልአክ፣ ሰው ሲርቀን አጥፊ መሆን ሳይሆን በማንኛውም ስፍራ በጎ መሆንን ያመለክታል።",
+        "om": "Dhaabbatummaa jechuun iddoo hundatti nama tokko ta'uudha. Namoota duratti qajeelaa, qophaatti ammoo hammeenya hojjechuu dhiisanii yeroo hunda gaarii ta'uu dha.",
+        "en": "Consistency means you are the same person everywhere. You do not put on an ethical mask for the public while practicing cruelty, dishonesty, or selfishness behind closed doors."
+      },
+      "correctAnswer": "C",
+      "options": {
+        "A": {
+          "en": "changes their personality and morals depending on who is watching them",
+          "am": "እንደ ተመልካቹ ሁኔታ ባህሪውንና መርሆቹን የሚቀያይር",
+          "om": "Akka ilaaltuutti amala fi ilaalcha isaa kan jijjiiru"
+        },
+        "D": {
+          "am": "አዳዲስ እውነታዎች ሲቀርቡለት ሀሳቡን ፈጽሞ የማይቀይር ግትር",
+          "om": "Dhugaan haaraan yeroo dhiyaatuuf ilaalcha isaa jijjiiruu kan dide",
+          "en": "refuses to ever learn new ideas or change their mind when presented with facts"
+        },
+        "C": {
+          "en": "maintains the exact same honest and respectful behavior in solitude as in public",
+          "am": "ብቻውን ሲሆንም ሆነ በሰው ፊት አንድ ዓይነት መልካም ስነ-ምግባር የሚያሳይ",
+          "om": "Qophaa isaas ta'ee namoota duratti amala gaarii walfakkaataa kan agarsiisu"
+        },
+        "B": {
+          "en": "acts politely in front of teachers, but behaves rudely toward younger children at home",
+          "om": "Barsiisaa duratti gaarii ta'ee, mana keessatti garuu quxisuu kan miidhu",
+          "am": "አስተማሪ ፊት ቅን የሚመስል፣ ቤት ውስጥ ግን ታናናሾቹን የሚበድል"
+        }
+      }
+    },
+    {
+      "correctAnswer": "B",
+      "tier": "Tier 2",
+      "question": {
+        "om": "Saaraan barattuu kophee ciccite uffattee kophaa boossu argite. Saaraan garaa-laafummaa (Empathy) agarsiisuuf maal gochuu qabdi?",
+        "am": "ተማሪ ሳራ የተቀደደ ጫማ ያደረገች ተማሪ በእረፍት ሰዓት ተገልላ ብቻዋን ስታለቅስ አየች። ሳራ ርህራሄን በተግባር ለማሳየት ምን ማድረግ አለባት?",
+        "en": "Sara sees a quiet classmate wearing torn shoes and sitting isolated at lunchtime. Applying empathy, Sara should:"
+      },
+      "explanation": {
+        "en": "Empathy allows Sara to realize how isolated and self-conscious her classmate might feel. Reaching out with gentle companionship restores dignity and provides compassionate comfort.",
+        "am": "ርህራሄ በተግባር የሚገለጸው የተጎዳን ሰው ስሜት ተረድቶ በፍቅርና በማጽናናት አጋርነትን በማሳየት ነው። ማግለልና ማፌዝ የጨካኝነት ምልክት ሲሆን፣ ወዳጅ መሆን ግን የሞራል ልዕልና ነው።",
+        "om": "Garaa-laafummaan miidhamuu namaa arganii bira darbuu osoo hin taane, cinaa dhaabbatanii jajjabeessuu fi kabaja namaaf kennuudhaan mul'ata."
+      },
+      "id": 18,
+      "options": {
+        "B": {
+          "am": "አጠገቧ በመቀመጥ ማጽናናት፣ ማነጋገር እና ወዳጃዊ ድጋፍ መስጠት",
+          "om": "Cinaa ishee teessee jajjabeessuu, haasofsiisuu fi gargaarsa michummaa kennuu",
+          "en": "sit with the classmate, engage in friendly conversation, and offer supportive companionship"
+        },
+        "C": {
+          "om": "Barattoonni hiyyeeyyiin kophaa ta'uu waan barbaadaniif dhiistee darbuu",
+          "am": "ድሃ ተማሪዎች ብቻቸውን መሆን ስለሚመርጡ ሙሉ በሙሉ ችላ ማለት",
+          "en": "ignore the student completely, assuming poor students prefer to sit alone"
+        },
+        "D": {
+          "am": "አዲስ ጫማ ወዲያውኑ መግዛት እንዳለባት በጩኸት መናገር",
+          "om": "Battalumatti kophee haaraa bitachuu akka qabdu itti iyyuu",
+          "en": "tell the student loudly that they should buy brand-new shoes immediately"
+        },
+        "A": {
+          "en": "take a photo of the shoes and show it to other students to make them laugh",
+          "om": "Suuraa kaastee barattoonni akka itti kolfaniif miidiyaa irratti maxxansuu",
+          "am": "ፎቶ አንስታ ሌሎች ተማሪዎች እንዲስቁባት በማህበራዊ ሚዲያ ማጋራት"
+        }
+      }
+    },
+    {
+      "explanation": {
+        "om": "Qabeenyi seeraan ala argame nagaa sammuu hin kennu. Namoonni akkasii miira keessoo isaanii isa dhiphataa fi manca'aa ta'e qabeenyaan uwwisuuf carraaqu.",
+        "am": "ስነ-ምግባር የሌለው ሀብት ውስጣዊ ሰላምን አይሰጥም። በህገ-ወጥ መንገድ የተገኘ ገንዘብ የሚያስከትለውን የህሊና ጸጸትና ባዶነት በውጫዊ ጉራ እና የቅንጦት እቃዎች ለመሸፈን ይሞክራሉ።",
+        "en": "When individuals sacrifice honesty and justice for illicit gain, they experience internal shame and emptiness. Many attempt to cover this void by showing off superficial possessions."
+      },
+      "options": {
+        "D": {
+          "en": "Because they attempt to mask an internal moral void and inner guilt with external status",
+          "am": "በውስጣቸው የሚሰማቸውን የጥፋተኝነት ስሜትና የሞራል ባዶነት በቁሳቁስ ለመሸፈን",
+          "om": "Miira dharraa fi qaanessaa keessoo isaanii qabeenya alaan dhoksuuf"
+        },
+        "A": {
+          "om": "Mi'i gati-jabeessi amala guutuu ofumaan waan kennuuf",
+          "am": "የቅንጦት እቃዎች በራሳቸው የግብረ ገብ ምሉዕነትን ስለሚያጎናጽፉ",
+          "en": "Because luxury goods automatically grant high moral integrity to whoever buys them"
+        },
+        "B": {
+          "am": "መንግስት የቅንጦት እቃዎችን እንዲገዙ በህግ ስለሚያስገድዳቸው",
+          "om": "Mootummaan akka bitatan dirqisiisaa waan ta'eef",
+          "en": "Because government regulations require corrupt people to buy luxury items"
+        },
+        "C": {
+          "om": "Addunyaa ammayyaa keessatti qabeenyaa fi amalli tokkuma waan ta'eef",
+          "am": "በዘመናዊው ዓለም ሀብት እና ስነ-ምግባር ፍጹም አንድ ዓይነት በመሆናቸው",
+          "en": "Because wealth and moral character are identical concepts in modern society"
+        }
+      },
+      "question": {
+        "en": "Why do corrupt individuals who lack moral integrity often spend lavishly on flashy luxury goods?",
+        "am": "በህገ-ወጥ መንገድ ሀብት ያካበቱና ምሉዕነት የጎደላቸው ሰዎች ውድ ቁሳቁሶችን ለጉራ የሚያሳዩት ለምንድን ነው?",
+        "om": "Namoonni seeraan ala qabeenya horatanii fi amala guutuu hin qabne maaliif mi'a gati-jabeessa of-dhaadhessuuf itti fayyadamu?"
+      },
+      "id": 19,
+      "tier": "Tier 2",
+      "correctAnswer": "D"
+    },
+    {
+      "correctAnswer": "A",
+      "options": {
+        "D": {
+          "am": "የሌሎችን ፊርማ በማጭበርበር ያልተጠናቀቀ የተሰረቀ ስራ ያቀርባል",
+          "om": "Mallattoo miseensotaa saamee hojii seeraan ala hatame barsiisatti dhiyeessuu",
+          "en": "forge the signatures of the team members and submit an incomplete, copied paper"
+        },
+        "A": {
+          "en": "take shared responsibility for the schedule, communicate with the teacher, and help the team catch up",
+          "om": "Itti-gaafatamummaa waloo fudhachuun barsiisaa mariisisuu fi garee gargaaruu",
+          "am": "እንደ መሪነቱ የጋራ ኃላፊነት በመውሰድ ከአስተማሪው ጋር ተነጋግሮ ክፍተቱን ያስተካክላል"
+        },
+        "B": {
+          "om": "Miseensonni dhibaa'oo akka ta'an barsiisatti himuun akka ari'ataman gaafachuu",
+          "am": "አባላቱ ሰነፎች እንደሆኑ ለአስተማሪው ነግሮ ከትምህርት ቤት እንዲባረሩ ይጠይቃል",
+          "en": "tell the teacher that the other students are lazy and ask that they be expelled from school"
+        },
+        "C": {
+          "om": "Hojicha dhiisee bahuudhaan hariiroo garee waliin qabu kutee biraa deemuu",
+          "am": "ስራውን ጥሎ በመውጣት ከቡድኑ አባላት ጋር ግንኙነቱን ያቋርጣል",
+          "en": "abandon the project entirely and refuse to speak to the group members again"
+        }
+      },
+      "explanation": {
+        "en": "True leadership is grounded in accountability and teamwork. An ethical leader does not humiliate or abandon their team, but steps forward to solve problems collaboratively.",
+        "om": "Geggeessummaan dhugaa itti-gaafatamummaa fudhachuudha. Miseensota saalfachiisuu dhiisanii, rakkoo jiru barsiisaatti himanii furmaata waliin barbaaduun amala guutuudha.",
+        "am": "ትክክለኛ መሪነት ኃላፊነትን በድፍረት መውሰድ ነው። አባላትን በአደባባይ ማሳጣት ሳይሆን፣ ችግሩን በቅንነት አስረድቶ ቡድኑ ስራውን እንዲያጠናቅቅ ማገዝ የመሪነት ምሉዕነት ነው።"
+      },
+      "tier": "Tier 2",
+      "id": 20,
+      "question": {
+        "om": "Hojii garee keessatti rakkoo miseensota mudateen yoo hojiin harkifate, geggeessaan gaariin maal godha?",
+        "am": "በቡድን ስራ ወቅት አንዳንድ አባላት ባጋጠማቸው ችግር ስራው ቢዘገይ፣ መልካም የቡድን መሪ ምን ያደርጋል?",
+        "en": "When a group project is delayed because some members encountered difficulties, an ethical team leader will:"
+      }
+    },
+    {
+      "tier": "Tier 3",
+      "id": 21,
+      "correctAnswer": "B",
+      "question": {
+        "am": "በውድድር ወይም በፈተና ወቅት በማጭበርበር ማሸነፍ፣ በክብር ከመሸነፍ የከፋ ጉዳት የሚያመጣው ለምንድን ነው?",
+        "om": "Qorumsa ykn dorgommii irratti malaan-maltummaan mo'achuun, kabajaan mo'amuu caalaa maaliif badaa ta'a?",
+        "en": "In competitive sports or academics, why is achieving a win through cheating far worse than losing honorably?"
+      },
+      "explanation": {
+        "om": "Hatamanii mo'achuun injifannoo sobaati; sammuu ofiitti qaanessaa uuma, dandeettii dhugaa nama dhabsiisa. Kabajaan mo'amuun garuu ofitti-amanamummaa eega, jabaatanii akka hojjetaniif kaka'umsa ta'a.",
+        "am": "በማጭበርበር የተገኘ ድል ከንቱ ነው። ሰው ቢያጨበጭብም ህሊና እውነቱን ስለሚያውቅ ውስጣዊ በራስ መተማመንን ያጠፋል፤ እውነተኛ እውቀትንም ይነጥቃል። በክብር መሸነፍ ግን ለቀጣይ ጥረት ብርታት ይሆናል።",
+        "en": "An unearned victory achieved through fraud is hollow; it leaves the individual feeling like a fraud inside and stalls genuine skill development. Losing honorably preserves self-respect and motivates real growth."
+      },
+      "options": {
+        "A": {
+          "am": "በክብር መሸነፍ ከተወዳዳሪዎች የገንዘብ ካሳ ስለሚያስገኝ",
+          "om": "Kabajaan mo'amuun kaffaltii maallaqaa waan argamsiisuuf",
+          "en": "Because losing honorably allows you to demand a monetary refund from organizers"
+        },
+        "D": {
+          "en": "Because teachers only award certificates of achievement to losing competitors",
+          "om": "Barsiisoonni badhaasa kan kennan warra mo'amaniif qofa waan ta'eef",
+          "am": "አስተማሪዎች ሽልማት የሚሰጡት ሁልጊዜ ለተሸናፊዎች ብቻ ስለሆነ"
+        },
+        "C": {
+          "en": "Because modern technology makes it impossible for cheaters to ever win a match",
+          "am": "ዘመናዊ ቴክኖሎጂ አጭበርባሪዎች ሁልጊዜ እንዲሸነፉ ስለሚያደርግ",
+          "om": "Teeknooloojiin ammayyaa namoota hatoota yeroo hunda waan mo'achiisuuf"
+        },
+        "B": {
+          "en": "Because cheating destroys self-respect, weakens real competence, and builds a life on deception",
+          "om": "Malaan-maltummaan mo'achuun kabaja ofii waan dhabsiisuu fi dandeettii dhugaa waan ajjeesuuf",
+          "am": "በማጭበርበር ማሸነፍ የራስ ክብርን ስለሚያሳጣና ስብዕናን በውሸት ላይ ስለሚገነባ"
+        }
+      }
+    },
+    {
+      "correctAnswer": "C",
+      "options": {
+        "D": {
+          "en": "government employees are required to take formal integrity training courses",
+          "om": "Hojjettoonni mootummaa leenjii amalaa akka fudhatan yeroo godhaman",
+          "am": "የመንግስት ሰራተኞች የስነ-ምግባር ስልጠናዎችን እንዲወስዱ ሲገደዱ"
+        },
+        "A": {
+          "en": "communities have too many schools and libraries teaching moral philosophy",
+          "om": "Manneen barnoota amalaa fi manneen kitaabaa naannichatti yoo heddummaatan",
+          "am": "የስነ-ምግባር ትምህርት ቤቶችና ቤተ-መጻሕፍት በአካባቢው በብዛት ሲከፈቱ"
+        },
+        "B": {
+          "am": "ህጎች በሁሉም ዜጎች ላይ በእኩልነትና ያለ አድልዎ ተግባራዊ ሲደረጉ",
+          "om": "Seerri lammiilee hunda irratti wal-qixxummaadhaan yoo hojjetame",
+          "en": "laws are enforced strictly and impartially against all citizens equally"
+        },
+        "C": {
+          "en": "citizens become silent bystanders lacking moral courage, and leaders lack ethical limits",
+          "om": "Lammiileen gootummaa amalaa dhabanii yeroo cal'isanii fi geggeessitoonni daangaa amalaa yeroo dhaban",
+          "am": "ዜጎች የግብረ ገብ ድፍረት አጥተው ዝምተኛ ሲሆኑ እና መሪዎች የሞራል ገደብ ሲያጡ"
+        }
+      },
+      "id": 22,
+      "tier": "Tier 3",
+      "question": {
+        "en": "Systemic corruption flourishes within a society primarily when:",
+        "am": "በአንድ ማህበረሰብ ውስጥ ሙስናና ብልሹ አሰራር ስር ሰዶ የሚስፋፋው በዋነኝነት በምን ምክንያት ነው?",
+        "om": "Hawaasa tokko keessatti malaan-maltummaan kan babal'atu yeroo baay'ee maaliifi?"
+      },
+      "explanation": {
+        "en": "Corruption thrives when the public loses the courage to question injustice and leaders disconnect their authority from moral responsibility. A healthy society requires vigilant, principled citizens.",
+        "om": "Badiin kan babal'atu warri gaariin cal'isanii yeroo ilaalanidha. Lammiileen dhugaa dubbachuu sodaatanii fi geggeessitoonni amala dhabnaan hawaasni ni manca'a.",
+        "am": "ሙስናና ግፍ የሚስፋፉት አጥፊዎች ብቻ ስለበዙ ሳይሆን፣ መልካም ሰዎች ድምጻቸውን አጥፍተው ዝም ሲሉና የግብረ ገብ ድፍረት ሲያጡ ነው። ዜጎች እውነትን ሲፈሩ ማህበረሰብ ይፈርሳል።"
+      }
+    },
+    {
+      "correctAnswer": "A",
+      "explanation": {
+        "en": "People of integrity do not pretend to be all-knowing. Acknowledging mistakes or gaps in knowledge is an act of honesty that opens the mind to authentic learning, personal improvement, and truth.",
+        "am": "\"አላውቅም\" ብሎ በቅንነት ማመን የሞራል ብስለት ነው። የማያውቁትን እንደሚያውቁ አድርጎ መመካት አላዋቂነትን የሚያረዝም ሲሆን፣ አላዋቂነትን አምኖ መቀበል ግን ወደ እውነተኛ እውቀትና ጥበብ ይመራል።",
+        "om": "\"Hin beeku\" jedhanii amanuun bilchina amalaati. Waan hin beekne beeka jedhanii of-dhaadhessuun wallaalummaa tursiisa; hanqina ofii amanuun ammoo gara beekumsaatti nama geessa."
+      },
+      "tier": "Tier 3",
+      "options": {
+        "D": {
+          "en": "Because humility guarantees that a person will never make an error in judgment",
+          "om": "Gad-of-qabummaan namni tokko murtee keessatti akka hin dogoggorre wabii waan kennuuf",
+          "am": "ትህትና አንድ ሰው በፍጹም በውሳኔው እንዳይሳሳት ዋስትና ስለሚሰጥ"
+        },
+        "A": {
+          "om": "Waan hin beekne amanuun dhugaaf bitamuu fi barumsaaf karaa waan banuuf",
+          "am": "የማያውቁትን ማመን ለእውነት ተገዢ ለመሆንና ያለማቋረጥ ለመማር በር ስለሚከፍት",
+          "en": "Because acknowledging what you do not know allows you to seek truth honestly and learn continuously"
+        },
+        "B": {
+          "om": "Waan hunda beeka jechuun geggeessaa dogoggora hin qabne waan nama taasisuuf",
+          "am": "ሁሉንም ነገር አውቃለሁ ብሎ ማስመሰል ስህተት የማያደርግ መሪ ስለሚያደርግ",
+          "en": "Because pretending to know everything makes you an infallible community leader"
+        },
+        "C": {
+          "en": "Because students who admit ignorance are excused from all moral obligations",
+          "am": "አለማወቁን የሚያምን ተማሪ ከማንኛውም የሞራል ግዴታ ነፃ ስለሚሆን",
+          "om": "Barataan hin beeku jedhe dirqama amalaa hunda irraa bilisa waan ta'uuf"
+        }
+      },
+      "id": 23,
+      "question": {
+        "en": "Why is genuine intellectual humility (ትህትና) essential for developing moral integrity?",
+        "am": "እውነተኛ የአእምሮ ትህትና (Intellectual Humility) ለግብረ ገብ ምሉዕነት ግንባታ አስፈላጊ የሆነው ለምንድን ነው?",
+        "om": "Gad-of-qabummaan sammuu (Intellectual Humility) guutummaa amalaatiif maaliif barbaachisa?"
+      }
+    },
+    {
+      "options": {
+        "D": {
+          "en": "Children become cynical, mistrustful, and conclude that moral values are merely deceptive tools",
+          "am": "ልጆች በስነ-ምግባር እሴቶች ላይ እምነት በማጣት ተጠራጣሪና ግብዝ እንዲሆኑ ያደርጋቸዋል",
+          "om": "Ijoolleen ulaagaalee amalaa irratti abdii kutatanii madaallii dhaboo fi fakkeessitoota ta'u"
+        },
+        "A": {
+          "am": "ልጆቹ ወዲያውኑ ታማኝ የሆኑ የህዝብ አገልጋይ እንዲሆኑ ያደርጋቸዋል",
+          "om": "Ijoolleen battalumatti tajaajiltoota uummataa amanamoo ta'u",
+          "en": "Children immediately become highly motivated moral leaders and civil servants"
+        },
+        "B": {
+          "en": "Children develop complete immunity to peer pressure and social anxiety",
+          "am": "ልጆች ከማንኛውም ዓይነት መጥፎ የእኩዮች ግፊት ሙሉ በሙሉ ነፃ ይሆናሉ",
+          "om": "Ijoolleen dhiibbaa hiriyootaa irraa guutummaatti bilisa ta'u"
+        },
+        "C": {
+          "en": "Children learn that speaking the truth always results in instant financial wealth",
+          "om": "Dhugaa dubbachuun yeroo hunda badhaasa maallaqaa akka fidu barsiisa",
+          "am": "እውነት መናገር ሁልጊዜ ከፍተኛ ሀብት እንደሚያስገኝ ያስተምራቸዋል"
+        }
+      },
+      "question": {
+        "om": "Maatiin ykn geggeessitoonni waan barsiisan hojiin yoo hin agarsiifne (fakkeessitoota yoo ta'an) ijoollee irratti miidhaan fidu maali?",
+        "am": "ወላጆች ወይም መሪዎች የሚያስተምሩትን በገቢር የማይፈጽሙ ከሆነ (ግብዝ ሲሆኑ) በልጆች ላይ የሚፈጥረው የረጅም ጊዜ አደጋ ምንድን ነው?",
+        "en": "What long-term psychological impact occurs when children observe severe hypocrisy in their parents or teachers?"
+      },
+      "tier": "Tier 3",
+      "id": 24,
+      "explanation": {
+        "en": "When authority figures preach virtue while practicing deceit, children lose their trust in ethical principles. They conclude that morality is just a performance, which damages their moral development.",
+        "om": "Ijoolleen dubbii caalaa gocha irraa baru. Yeroo guddoonni dubbiin gaarii fakkaatanii gochaan faallaa ta'an, ijoolleen naamusa irratti abdii kutatanii gara fakkeessummaatti deemu.",
+        "am": "ልጆች የሚማሩት ከሚሰሙት ንግግር ይልቅ ከአዋቂዎች ተግባር ነው። መሪዎችና ወላጆች በንግግራቸውና በተግባራቸው የማይጣጣሙ ሲሆኑ፣ ልጆች ለስነ-ምግባር ደንቦች ያላቸው አክብሮት ይሸረሸራል።"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "tier": "Tier 3",
+      "options": {
+        "C": {
+          "en": "By taking sides with the larger crowd regardless of who is factually right",
+          "am": "ትክክለኛውን እውነት ሳያጣሩ ሁልጊዜ ብዙሃኑ ወደደገፈው ወገን በማዘንበል",
+          "om": "Dhugaa osoo hin qoratin yeroo hunda gara garee namoota baay'eetti jallachuun"
+        },
+        "B": {
+          "om": "Of-tuulummaa dhiisanii dogoggora amanuu fi haqaan furmaata barbaaduuf ija-jabinna waan kennuuf",
+          "am": "ከግል ኩራት ይልቅ ፍትህን በማስቀደም ስህተትን ለማመንና ለእውነት ለመቆም በማስቻል",
+          "en": "By daring to speak objectively, admit faults, and prioritize justice over injured pride"
+        },
+        "A": {
+          "om": "Gareen lachuu hamma tokko mo'amutti humnaan akka wal-miidhan jajjabeessuun",
+          "am": "ሁለቱም ወገኖች አንደኛው እስኪሸነፍ ድረስ አካላዊ ጥቃት እንዲጠቀሙ በማበረታታት",
+          "en": "By encouraging both parties to use physical force until one side surrenders"
+        },
+        "D": {
+          "en": "By spreading rumors secretly so the opposing parties stop speaking to each other",
+          "om": "Gareewwan akka hin haasofne oduu sobaa duubaan facaasuun",
+          "am": "ተጋጣሚ ወገኖች እንዳይነጋገሩ በማድረግ በስተጀርባ አሉባልታ በማሰራጨት"
+        }
+      },
+      "id": 25,
+      "question": {
+        "en": "How does practicing moral courage help de-escalate potential violence during heated community or school disputes?",
+        "am": "የግብረ ገብ ድፍረት በትምህርት ቤትም ሆነ በማህበረሰብ ውስጥ የሚነሱ ግጭቶች እንዳይባባሱ የሚረዳው እንዴት ነው?",
+        "om": "Gootummaan amalaa wal-dhabdeen manneen barnootaa keessatti akka hin babal'anne akkamitti gargaara?"
+      },
+      "correctAnswer": "B",
+      "explanation": {
+        "en": "It takes profound moral courage to swallow personal pride, admit partial blame, and insist on calm, objective fairness. This principled bravery halts the cycle of vengeance and restores peace.",
+        "om": "Wal-dhabdeen kan babal'atu of-tuulummaadhaani. Gootummaan amalaa of-dhaadhessuu dhiisanii dogoggora ofii amanuu fi nagaaf dursa kennuuf nama dandeessisa.",
+        "am": "ግጭት የሚባባሰው በግትርነትና በስሜታዊነት ነው። የግብረ ገብ ድፍረት ያለው ሰው የግል ክብሩን ወደ ጎን በመተው ጥፋቱን አምኖ ይቅርታ ለመጠየቅና ለፍትሃዊ እርቅ ራሱን ያዘጋጃል።"
+      }
+    },
+    {
+      "explanation": {
+        "om": "Jaalatamummaan nama gammachiisuuf jecha akka qilleensaatti jijjiirama. Guutummaan amalaa garuu namoonni yoo mormaniyyuu dhugaa fi haqarra jabaatanii dhaabbachuu gaafata.",
+        "am": "ተወዳጅነት የሰዎችን ይሁንታ ለማግኘት የሚደረግ ጥረት በመሆኑ እንደ አየሩ ሁኔታ ይለዋወጣል። የግብረ ገብ ምሉዕነት ግን ሰዎች ቢጠሉንም እንኳ ለማይለወጥ እውነትና መርህ በጽናት መቆም ነው።",
+        "en": "Popularity seeks the approval of the majority, which can shift with convenience or prejudice. Integrity answers to universal moral truth, requiring an individual to do right even when the majority chooses wrong."
+      },
+      "options": {
+        "B": {
+          "en": "Popularity guarantees a clear conscience, while integrity often causes intense guilt",
+          "om": "Jaalatamummaan sammuu qulqulluu kenna; amalli garuu yaaddoo uuma",
+          "am": "ተወዳጅነት ንጹህ ህሊናን ይሰጣል፤ ምሉዕነት ግን ሁልጊዜ የጥፋተኝነት ስሜትን ያመጣል"
+        },
+        "C": {
+          "en": "Popularity often depends on pleasing the crowd, whereas integrity adheres to truth even when standing alone",
+          "om": "Jaalatamummaan nama gammachiisuuf jedhee jijjiirama; amalli garuu qophaas yoo ta'e dhugaaf dhaabbachuu dha",
+          "am": "ተወዳጅነት ሰዎችን ለማስደሰት ሲባል ይለዋወጣል፤ ምሉዕነት ግን ብቻንም ቢሆን ለእውነት መቆም ነው"
+        },
+        "D": {
+          "en": "There is no difference; whatever the majority of people approve of is always morally right",
+          "om": "Lachuunuu tokkuma; wanti uummanni baay'een deeggare yeroo hunda amala sirriidha",
+          "am": "ሁለቱም ፍጹም አንድ ናቸው፤ ብዙሃኑ ህዝብ የደገፈው ነገር ሁልጊዜ ትክክለኛ ስነ-ምግባር ነው"
+        },
+        "A": {
+          "en": "Popularity is based on timeless principles, while integrity is based on fleeting trends",
+          "am": "ተወዳጅነት በማይለወጡ መርሆች ላይ ይመሰረታል፤ ምሉዕነት ግን በጊዜያዊ ፍላጎት ላይ ይወሰናል",
+          "om": "Jaalatamummaan qajeeltoowwan bara baraa irratti hundaa'a; amalli garuu yeroo irratti hundaa'a"
+        }
+      },
+      "question": {
+        "am": "\"በሰዎች ዘንድ ተወዳጅ መሆን\" (Popularity) እና \"የግብረ ገብ ምሉዕነት\" (Integrity) ያላቸው መሠረታዊ ልዩነት ምንድን ነው?",
+        "om": "\"Namoota biratti jaalatamaa ta'uu\" (Popularity) fi \"Guutummaa Amalaa\" (Integrity) gidduu garaagarummaan jiru maali?",
+        "en": "Which statement best contrasts \"social popularity\" with \"ethical integrity\"?"
+      },
+      "tier": "Tier 3",
+      "id": 26,
+      "correctAnswer": "C"
+    },
+    {
+      "options": {
+        "D": {
+          "en": "The government shuts down local markets to prevent fair commercial trade",
+          "am": "ፍትሃዊ ንግድ እንዳይካሄድ መንግስት ገበያዎችን ሙሉ በሙሉ ይዘጋል",
+          "om": "Mootummaan daldalli akka hin geggeeffamne gabaa hunda cufa"
+        },
+        "A": {
+          "en": "Waste, theft, and surveillance costs decrease, while trust and productive cooperation flourish",
+          "am": "ስርቆት፣ ብክነትና የክትትል ወጪዎች ይቀንሳሉ፤ መተማመንና ምርታማነት ያድጋሉ",
+          "om": "Hanni, qisaasamaa fi baasiin eegumsaa ni hir'ata; amanamummaa fi oomishtummaan ni dabala"
+        },
+        "B": {
+          "om": "Hojjettoonni wal-gargaaruu dhiisanii mi'a hojii wal-dhowwatu",
+          "am": "ሰራተኞች እርስ በርሳቸው መተባበርን አቁመው የስራ እቃዎችን መነፋፈግ ይጀምራሉ",
+          "en": "Workers stop cooperating and refuse to share mechanical tools with one another"
+        },
+        "C": {
+          "en": "Businesses are forced to spend all their earnings hiring private security guards",
+          "am": "ድርጅቶች ገቢያቸውን በሙሉ የግል ጠባቂዎችን ለመቅጠር ብቻ ያውሉታል",
+          "om": "Dhaabbileen galii isaanii hunda eegdota qacaruuf qofa oolchu"
+        }
+      },
+      "correctAnswer": "A",
+      "explanation": {
+        "am": "ታማኝነት ባለበት አካባቢ ንብረት አይሰረቅም፣ ጊዜ በከንቱ አይባክንም። ሰዎች ባለመተማመን ምክንያት የሚያወጡት ከፍተኛ የቁጥጥርና የጥበቃ ወጪ ስለሚቀር ኢኮኖሚው በፍጥነት ያድጋል።",
+        "om": "Amanamummaan yoo jiraate hanni fi qisaasamni hin jiru. Baasiin to'annoof bahu waan hir'atuuf, daldallii fi diinagdeen saffisaan guddata.",
+        "en": "When employees and managers act with integrity, businesses waste less time on policing dishonesty and fraud. Mutual trust accelerates transactions, improves service quality, and boosts economic prosperity."
+      },
+      "question": {
+        "am": "በአንድ የስራ ቦታ ወይም ማህበረሰብ ውስጥ የግብረ ገብ ምሉዕነት ሲሰፍን የሚገኘው ቀጥተኛ ኢኮኖሚያዊ ጥቅም ምንድን ነው?",
+        "om": "Bakka hojiitti guutummaan amalaa yoo jiraate bu'aan diinagdee kallattiin argamu maali?",
+        "en": "What is the direct economic consequence when a community establishes high levels of moral integrity in the workplace?"
+      },
+      "tier": "Tier 3",
+      "id": 27
+    },
+    {
+      "question": {
+        "en": "From an ethical perspective, how does cultivating deep empathy actively prevent interpersonal cruelty and bullying?",
+        "om": "Miirri garaa-laafummaa (Empathy) namni tokko nama biraa akka hin miine akkamitti ittisa?",
+        "am": "ጥልቅ የሆነ የርህራሄ ስሜት (Empathy) አንድ ሰው ሌሎችን እንዳይበድልና እንዳያጠቃ የሚከላከለው እንዴት ነው?"
+      },
+      "id": 28,
+      "options": {
+        "C": {
+          "en": "It ensures that victims of bullying never report bad behavior to teachers",
+          "om": "Barattoonni miidhaman barsiisatti akka hin himne gochuun",
+          "am": "የተበደሉ ተማሪዎች የበደላቸውን ሰው ለአስተማሪ ፈጽሞ እንዳይናገሩ በማድረግ"
+        },
+        "B": {
+          "om": "Nama tokko daree keessatti nama kamiyyuu caalaa humna qabeessa gochuun",
+          "am": "አንድን ሰው በክፍል ውስጥ ካሉ ሌሎች ተማሪዎች በሙሉ በጉልበት የበለጠ ጠንካራ በማድረግ",
+          "en": "It makes a person physically stronger than everyone else in the classroom"
+        },
+        "A": {
+          "om": "Hattoonni namoota salphaatti miidhamuu danda'an akka adda baasaniif gargaaruun",
+          "am": "ጉልበተኞች በቀላሉ ሊያጠቋቸው የሚችሏቸውን ደካሞች ለይተው እንዲያውቁ በማድረግ",
+          "en": "It allows bullies to identify which classmates are easiest to intimidate"
+        },
+        "D": {
+          "en": "It enables an individual to vividly foresee the emotional agony of the victim, making cruelty repulsive to the conscience",
+          "am": "ድርጊቱ በሌላው ሰው ላይ የሚያስከትለውን ስቃይ በህሊና አስቀድሞ በማሳየት ጭካኔን ስለሚከለክል",
+          "om": "Miidhaan sun nama biraa irratti dhiibbaa akkamii akka uumu sammuutti waan agarsiisuuf"
+        }
+      },
+      "correctAnswer": "D",
+      "explanation": {
+        "en": "Cruelty thrives on detachment. When you truly empathize with someone, you feel how deeply insults and exclusion hurt. This emotional connection makes bullying intolerable to your moral conscience.",
+        "am": "ሰው ሌላውን የሚበድለው ስቃዩ ሳይሰማው ሲቀር ነው። ራስን በሌላው ቦታ ማስቀመጥ ግን የምናደርሰው ስድብ ወይም ጥቃት በሰውየው ልብ ውስጥ የሚፈጥረውን ቁስል በህሊናችን እንድናየው በማድረግ እጃችንን ከክፋት ይይዛል።",
+        "om": "Namni miidhaa nama biraa yoo hin hubanne salphaatti nama miidha. Garaa-laafummaan garuu dhukkubbii nama sanaa akka kan ofiitti akka ilaallu gochuun hammeenya irraa nu dhowwa."
+      },
+      "tier": "Tier 3"
+    },
+    {
+      "explanation": {
+        "en": "A person who acts decently only because the police or a teacher is watching has no internal moral compass. Moral integrity is self-governed: you do the right thing because it is just, even if no law enforcement is present.",
+        "om": "Poolisii sodaatanii seera eeguun amala keessoo miti. Guutummaan amalaa garuu namni osoo hin jirre fedhii keessootiin waan sirrii ta'e raawwachuudha.",
+        "am": "ፖሊስ ወይም አስተማሪ ሲያየን ብቻ ህግ ማክበር የፍርሃት ውጤት ነው። የግብረ ገብ ምሉዕነት ግን ፖሊስም ሆነ አስተማሪ በሌለበት፣ ማንም በማያየን ስፍራ ሁሉ ትክክለኛውን ነገር ከውስጣዊ እምነት በመነሳት በፈቃደኝነት መፈጸም ነው።"
+      },
+      "tier": "Tier 3",
+      "options": {
+        "C": {
+          "en": "There is no distinction; people who fear police officers always have high moral integrity",
+          "am": "በመካከላቸው ምንም ልዩነት የለም፤ ፖሊስን የሚፈራ ሰው ሁልጊዜ ከፍተኛ ምሉዕነት አለው",
+          "om": "Garaagarummaa homaayyuu hin qaban; namni poolisii sodaatu amala qaba"
+        },
+        "B": {
+          "en": "Fear-based obedience depends on external detection and punishment; integrity is self-directed and driven by inner conviction",
+          "am": "የፍርሃት ታዛዥነት በሰው እይታና በቅጣት ላይ የተመሰረተ ነው፤ ምሉዕነት ግን ከውስጣዊ እምነት ይመነጫል",
+          "om": "Sodaan seera kabajuun eegumsa alaa irratti kan hundaa'e yoo ta'u, amalli garuu amantii keessootiin murtaa'a"
+        },
+        "A": {
+          "om": "Seera kabajuun sammuu qulqulluu barbaada; amalli garuu adabbii sodaachuu dha",
+          "am": "ህግን ማክበር ንጹህ ህሊናን ይጠይቃል፤ ምሉዕነት ግን ቅጣትን በመፍራት ላይ የተመሰረተ ነው",
+          "en": "Legal obedience requires a good conscience, while integrity requires paying fines"
+        },
+        "D": {
+          "om": "Seera kabajuun ga'eessotaaf qofa; amalli garuu barattoota kutaa 6ffaaf qofa",
+          "am": "ህግን ማክበር ለአዋቂዎች ብቻ ነው፤ የግብረ ገብ ምሉዕነት ግን ለ6ኛ ክፍል ተማሪዎች ብቻ ነው",
+          "en": "Obeying the law is only for adults, while moral integrity is only for elementary students"
+        }
+      },
+      "id": 29,
+      "correctAnswer": "B",
+      "question": {
+        "en": "What is the fundamental difference between simply obeying the law out of fear versus possessing genuine moral integrity?",
+        "om": "Seera sodaadhaaf kabajuu fi \"Guutummaa Amalaatiin\" geggeeffamuu gidduu garaagarummaan maali?",
+        "am": "ህግን ከፍርሃት የተነሳ ከማክበር እና በእውነተኛ \"የግብረ ገብ ምሉዕነት\" ከመመራት መካከል ያለው ልዩነት ምንድን ነው?"
+      }
+    },
+    {
+      "question": {
+        "en": "What is the ultimate philosophical test of an individual's moral integrity?",
+        "am": "የአንድ ሰው እውነተኛ የግብረ ገብ ምሉዕነት የሚፈተነው በየትኛው ሁኔታ ውስጥ ነው?",
+        "om": "Qorumsi dhugaa kan guutummaa amalaa nama tokkoo ittiin madaalamu isa kami?"
+      },
+      "correctAnswer": "C",
+      "tier": "Tier 3",
+      "id": 30,
+      "options": {
+        "C": {
+          "en": "Choosing to do what is morally right when nobody is watching and when doing so brings zero material reward",
+          "am": "ማንም ሰው በማያየው ሁኔታ ውስጥ እና ምንም ቁሳዊ ጥቅም በማይገኝበት ጊዜ ትክክለኛውን ነገር በመፈጸም",
+          "om": "Bakka namni hin jirreetti fi faayidaan dhabametti waan sirrii ta'e hojjechuu"
+        },
+        "B": {
+          "om": "Namoonni hundi balleessaa akka hin qabne akka amanan gochuu",
+          "am": "በማህበረሰቡ ውስጥ ያሉ ሰዎችን በሙሉ ምንም ጥፋት እንደሌለበት በማሳመን",
+          "en": "Convincing everyone in your community that you are completely blameless"
+        },
+        "A": {
+          "om": "Badhaasa barnootaa fi koobaa ispoortii hedduu naannichatti mo'achuu",
+          "am": "በአካባቢው ከፍተኛውን የትምህርትና የስፖርት ዋንጫዎች በማሸነፍ",
+          "en": "Winning the highest number of academic prizes and sports trophies in the region"
+        },
+        "D": {
+          "en": "Becoming the most wealthy and influential merchant in the regional capital",
+          "am": "በከተማው ውስጥ እጅግ ባለሀብትና ተደማጭነት ያለው ነጋዴ በመሆን",
+          "om": "Magaalaa keessatti daldalaa sooreyyii fi beekamaa ta'uu"
+        }
+      },
+      "explanation": {
+        "en": "The purest test of character is private conduct. Doing what is right when there is no applause, no audience, and no material payoff proves that virtue itself is your guiding principle.",
+        "om": "Eenyummaan nama tokkoo kan beekamu bakka namni hin jirreetti waan inni hojjetuuni. Bakka namni hin argineetti fi badhaasni hin jirreetti dhugaaf dhaabbachuun safartuu amala guutuuti.",
+        "am": "የሰው እውነተኛ ማንነት የሚታወቀው ማንም ሰው በማያየው ስውር ስፍራ በሚያደርገው ተግባር ነው። ጭብጨባ፣ ሽልማት ወይም ውዳሴ በሌለበት ሰዓት እንኳን ለእውነትና ለቅንነት መቆም የላቀው የግብረ ገብ ምሉዕነት ማረጋገጫ ነው።"
+      }
+    }
+  ]
+}

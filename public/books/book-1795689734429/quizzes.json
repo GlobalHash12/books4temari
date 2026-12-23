@@ -1,0 +1,1114 @@
+{
+  "ch-1795689295893-3": [
+    {
+      "correctAnswer": "A",
+      "tier": "Tier 1",
+      "question": {
+        "om": "Naamusni (Ethics) damee barnootaa isa kam irratti xiyyeeffata?",
+        "am": "ስነ-ምግባር (Ethics) የሚባለው የትምህርት ዘርፍ በዋነኝነት የሚያጠናው የትኛውን ነው?",
+        "en": "Ethics is best defined as a field of study that focuses on:"
+      },
+      "explanation": {
+        "en": "Ethics is the branch of philosophy that establishes reasonable guidelines, moral principles, and standards to evaluate whether human actions and character traits are right or wrong.",
+        "om": "Naamusni damee falaasamaa kan amala dhala namaa qoratuudha; gochi tokko sirrii yookiin dogoggora ta'uu isaa madaaluuf qajeelfama nuuf kenna.",
+        "am": "ስነ-ምግባር የሰው ልጆች በዕለት ተዕለት ኑሯቸው ምን ማድረግ እንዳለባቸው፣ የትኛው ድርጊት ተገቢና ፍትሃዊ እንደሆነ ወይም ተገቢ እንዳልሆነ የሚመዝን የፍልስፍና ዘርፍ ነው።"
+      },
+      "options": {
+        "A": {
+          "om": "Gochaalee dhala namaa keessatti isa sirrii fi dogoggoraa, gaarii fi badaa adda baasuu",
+          "am": "በሰው ልጆች ድርጊት ውስጥ ትክክልና ስህተት፣ ጥሩና መጥፎ የሆነውን መለየት",
+          "en": "determining what is morally right and wrong, good and bad in human conduct"
+        },
+        "D": {
+          "en": "enforcing military obedience during international territorial conflicts",
+          "am": "በጦርነት ወቅት ወታደራዊ ትዕዛዛትን ያለማመንታት መፈጸም",
+          "om": "Yeroo waraanaa ajaja waraanaa utuu hin gaafatin raawwachuu"
+        },
+        "C": {
+          "en": "memorizing the physical geographical borders of sovereign countries",
+          "am": "የሉዓላዊ ሀገራትን የድንበር ስፋት በካርታ ላይ መለካት",
+          "om": "Daangaa lafa biyyoota addunyaa kaartaa irratti safaruu"
+        },
+        "B": {
+          "om": "Galii dinagdee biyyaa shallaguu fi baankota daldalaa geggeessuu",
+          "am": "የሀገሪቱን ኢኮኖሚያዊ ገቢ ማሳደግና የባንክ ስራዎችን መምራት",
+          "en": "calculating national economic income and managing commercial banks"
+        }
+      },
+      "id": 1
+    },
+    {
+      "explanation": {
+        "en": "Vices are the direct opposite of virtues. They are corrupt habits and immoral dispositions—such as dishonesty, selfishness, greed, and cowardice—that damage personal character and disrupt social harmony.",
+        "om": "Amaloonni badaafi fokkisaan (vices) faallaa amala gaariiti. Fakeenyaaf sobni, sassanni, dabeessummaafi ofittummaan hawaasa keessatti amala badaa jedhamu.",
+        "am": "ነውሮች (Vices) የበጎ ምግባራት (Virtues) ተቃራኒ ሲሆኑ፣ እንደ ውሸት፣ ስግብግብነት፣ ፍርሃትና ራስ ወዳድነት ያሉ ግለሰብንና ማህበረሰብን የሚያበላሹ መጥፎ ልማዶች ናቸው።"
+      },
+      "options": {
+        "B": {
+          "am": "የሞራል ህጎች",
+          "om": "Seerota amalaa",
+          "en": "moral laws"
+        },
+        "C": {
+          "en": "vices",
+          "om": "Amaloota badaa / Fokkisaa (Vices)",
+          "am": "ነውሮች ወይም መጥፎ ልማዶች (Vices)"
+        },
+        "D": {
+          "en": "ethical principles",
+          "om": "Qajeelfamoota haqa qabeessa",
+          "am": "ፍትሃዊ መመሪያዎች"
+        },
+        "A": {
+          "en": "civic virtues",
+          "om": "Naamusawwan lammummaa",
+          "am": "የዜግነት ስነ-ምግባራት"
+        }
+      },
+      "tier": "Tier 1",
+      "correctAnswer": "C",
+      "question": {
+        "en": "Negative character traits, moral flaws, and destructive habits that harm individuals and communities are called:",
+        "am": "ግለሰቦችንም ሆነ ማህበረሰብን የሚጎዱ መጥፎ የባህሪ ልማዶችና የስነ-ምግባር ጉድለቶች ምን ተብለው ይጠራሉ?",
+        "om": "Amaloota badoofi gochaalee fokkisaa nama dhuunfaafi hawaasa miidhan maal jedhamu?"
+      },
+      "id": 2
+    },
+    {
+      "id": 3,
+      "explanation": {
+        "om": "Nahaanni (compassion) miidhamas ta'ee dhiphina namootaa hubachuun garaa laafuufi gargaarsa gochuuf fedhii qabaachuudha.",
+        "am": "ርህራሄ የሌሎችን ችግርና ህመም በጥልቀት በመረዳት ያዘኑትን የማጽናናትና የተቸገሩትን በቅንነት ለመርዳት የማሰብ መልካም የሰብዕና መገለጫ ነው።",
+        "en": "Compassion is empathetic understanding paired with kindness. It involves recognizing another person's emotional distress or physical pain and actively wanting to alleviate their suffering."
+      },
+      "correctAnswer": "B",
+      "tier": "Tier 1",
+      "question": {
+        "en": "The ability to understand another person's feelings from within their own perspective—often described as \"putting oneself in another's shoes\"—is:",
+        "am": "የሌላውን ሰው ስሜትና ችግር እንደራስ አድርጎ መረዳት ወይም \"በሌላው ሰው ጫማ ውስጥ ራስን መተካት\" የሚባለው በጎ ምግባር የትኛው ነው?",
+        "om": "Miiraafi dhiphina nama biraa akka ofiitti hubachuu, yookiin \"kophee nama biraa keessa of kaa'anii ilaaluun\" amala gaarii isa kami?"
+      },
+      "options": {
+        "B": {
+          "en": "compassion",
+          "am": "ርህራሄ (Compassion)",
+          "om": "Nahaata / Garaa-laafummaa (Compassion)"
+        },
+        "C": {
+          "en": "self-discipline",
+          "om": "Of-to'annoo (Self-discipline)",
+          "am": "ራስን መግዛት (Self-discipline)"
+        },
+        "D": {
+          "om": "Gootummaa (Courage)",
+          "am": "ጀግንነት (Courage)",
+          "en": "courage"
+        },
+        "A": {
+          "om": "Hubannoo / Oogummaa (Prudence)",
+          "am": "አርቆ አሳቢነት (Prudence)",
+          "en": "prudence"
+        }
+      }
+    },
+    {
+      "tier": "Tier 1",
+      "options": {
+        "A": {
+          "en": "are saved permanently in secret national vaults without being used",
+          "om": "Maallaqichi kuufamee saanduqa dhuunfaa keessa akka taa'uuf",
+          "am": "ገንዘቡ ተሰብስቦ በግል ካዝና ውስጥ እንዲቀመጥ ስለሚፈለግ"
+        },
+        "D": {
+          "en": "provide funds for public infrastructure like roads, clinics, and schools",
+          "om": "Tajaajiloota hawaasummaa kan akka manneen barnootaa, daandiifi keellaa fayyaa ijaaruuf",
+          "am": "እንደ ትምህርት ቤት፣ መንገድና ጤና ጣቢያ ያሉ የህዝብ አገልግሎቶችን ለመገንባት"
+        },
+        "C": {
+          "om": "Maallaqichi baankota biyya alaatiif akka ergamuuf",
+          "am": "ገንዘቡ ለውጭ ሀገር ባንኮች በእርዳታ መልክ እንዲላክ",
+          "en": "are distributed equally to foreign commercial banks"
+        },
+        "B": {
+          "om": "Daldaltoonni dhuunfaa dorgomaa akka hin qabaanne gochuuf",
+          "am": "የግል ነጋዴዎች ተወዳዳሪ እንዳይኖራቸው ለማድረግ",
+          "en": "allow private business corporations to eliminate competition"
+        }
+      },
+      "correctAnswer": "D",
+      "question": {
+        "om": "Lammiileen itti-gaafatamummaan dhaga'amu gibira sirrii mootummaaf kan kaffalaniif sababa maaliitiif?",
+        "am": "ኃላፊነት የሚሰማቸው ዜጎች ለሀገራቸው ትክክለኛውን ግብር የሚከፍሉት በዋነኝነት በምን ምክንያት ነው?",
+        "en": "Responsible citizens pay fair taxes to the government primarily because tax revenues:"
+      },
+      "id": 4,
+      "explanation": {
+        "am": "ግብር መንግስት የህዝብ መገልገያ የሆኑትን መሰረተ ልማቶች (መንገዶች፣ ሆስፒታሎች፣ ትምህርት ቤቶችና የውሃ አቅርቦት) እንዲገነባ እና ማህበራዊ አገልግሎት እንዲሰጥ የሚያስችል ህጋዊ የዜግነት ግዴታ ነው።",
+        "om": "Gibira kaffaluun tajaajiloota bu'uuraa kan akka daandii, bishaan qulqulluu, hospitaalaafi manneen barnootaa lammiileef ijaaruuf dandeessisa.",
+        "en": "Taxes are mandatory civic contributions that provide the state with the financial resources necessary to deliver public goods and essential community services, including education, healthcare, clean water, and roads."
+      }
+    },
+    {
+      "tier": "Tier 1",
+      "question": {
+        "en": "Honesty in daily life is characterized by:",
+        "am": "ሀቀኝነት (Honesty) በዕለት ተዕለት ህይወት ውስጥ በምን ይገለጻል?",
+        "om": "Amanamummaan (Honesty) jireenya guyyaa guyyaa keessatti akkamitti ibsama?"
+      },
+      "correctAnswer": "A",
+      "options": {
+        "B": {
+          "en": "doing whatever is convenient to escape personal responsibility",
+          "om": "Itti-gaafatamummaa jalaa miliquuf tooftaalee mijatoo fayyadamuu",
+          "am": "ከግል ተጠያቂነት ለመሸሽ አቋራጭ መንገዶችን በመጠቀም"
+        },
+        "C": {
+          "en": "agreeing with everything friends say, even when they break rules",
+          "om": "Yeroo hiriyaan seera cabsu callisanii ilaaluu",
+          "am": "ጓደኞች ህግ ሲጥሱ እንኳን አይቶ እንዳላየ በማለፍ"
+        },
+        "D": {
+          "en": "accumulating personal wealth by concealing financial transactions",
+          "am": "የገንዘብ እንቅስቃሴዎችን በመደበቅ የግል ሀብትን በማካበት",
+          "om": "Maallaqa dhoksuun qabeenya dhuunfaa garmalee kuufachuu"
+        },
+        "A": {
+          "om": "Jechaafi gochaan dhugaa ta'uu, akkasumas soba, hannaafi gowwoomsuu irraa fagaachuu",
+          "am": "በንግግርም ሆነ በተግባር እውነተኛ በመሆን እንዲሁም ከመዋሸት፣ ከመስረቅና ከማታለል በመቆጠብ",
+          "en": "being truthful, sincere, and refusing to lie, cheat, or steal"
+        }
+      },
+      "explanation": {
+        "om": "Amanamummaa jechuun yeroo hundumaa dhugaa dubbachuu, qabeenya namaa saamuufi qorumsa irratti hatuu irraa of qusachuudha.",
+        "am": "ሀቀኝነት ማለት ሁልጊዜም እውነትን መናገር፣ በስራና በትምህርት አለማጭበርበር፣ የሰውን ንብረት አለመንካትና በታማኝነት መመላለስ ነው።",
+        "en": "Honesty is the habit of truthfulness in words and integrity in actions. It requires rejecting deception, fraud, theft, and bribery in all social, academic, and professional environments."
+      },
+      "id": 5
+    },
+    {
+      "options": {
+        "C": {
+          "en": "courage",
+          "am": "ጀግንነት / ወኔ (Courage)",
+          "om": "Gootummaa / Ija-jabinna (Courage)"
+        },
+        "B": {
+          "en": "nepotism",
+          "om": "Loogummaa / Firummaa (Nepotism)",
+          "am": "አድልዎ (Nepotism)"
+        },
+        "A": {
+          "om": "Dantaa-dhabdummaa (Apathy)",
+          "am": "ቸልተኝነት (Apathy)",
+          "en": "apathy"
+        },
+        "D": {
+          "en": "prudence",
+          "om": "Hubannoo (Prudence)",
+          "am": "አርቆ አሳቢነት (Prudence)"
+        }
+      },
+      "correctAnswer": "C",
+      "question": {
+        "en": "The determination to work hard, face painful challenges, and persevere despite obstacles or previous failures is known as:",
+        "om": "Rakkooleefi gufuun yoo jiraatellee osoo abdii hin kutatin cimee hojjechuufi carraaquun maal jedhama?",
+        "am": "አስቸጋሪ ሁኔታዎችና መሰናክሎች ቢያጋጥሙም ተስፋ ሳይቆርጡ በጽናት ጠንክሮ መስራት ምን ይባላል?"
+      },
+      "tier": "Tier 1",
+      "explanation": {
+        "om": "Gootummaan sodaa mo'achuun wanta sirrii ta'e hojjechuufi gufuuleen yoo mudatan illee irra-deddeebiin yaaluun milkaa'inaaf qabsaa'uudha.",
+        "am": "ጀግንነት ፍርሃትንና ፈተናዎችን በመጋፈጥ መልካም ግብ ላይ ለመድረስ የሚደረግ ጽናት ነው። ውድቀት ቢያጋጥም እንኳን ተስፋ ባለመቁረጥ እንደገና መሞከርን ይጠይቃል።",
+        "en": "Courage is the moral and physical bravery to confront difficult, frightening, or painful circumstances rather than retreating. It is reflected in persistence and resilience through repeated setbacks."
+      },
+      "id": 6
+    },
+    {
+      "correctAnswer": "D",
+      "explanation": {
+        "am": "አርቆ አሳቢነት ወይም ብልህነት (Prudence) ውሳኔ ከማሳለፍ በፊት ሊመጡ የሚችሉ መልካምና መጥፎ ውጤቶችን በጥሞና መርምሮ ጥንቃቄ የተሞላበት እርምጃ መውሰድ ነው።",
+        "om": "Hubannoon (prudence) murtoo dabarsuun dura bu'aa gocha keenyaa beekuufi wantoota balaa qaban irraa of qusachuudha.",
+        "en": "Prudence is practical reasoning and sound judgment. A prudent person calculates consequences, avoids unnecessary dangers, and aligns short-term actions with long-term goals."
+      },
+      "question": {
+        "en": "Practical wisdom that involves examining potential risks, looking at future outcomes, and pausing before taking action is:",
+        "am": "አንድን ድርጊት ከመፈጸም በፊት ሊያስከትል የሚችለውን አደጋና የረጅም ጊዜ ውጤት በጥንቃቄ ማመዛዘን ምን ይባላል?",
+        "om": "Gocha tokko raawwachuun dura bu'aa fi miidhaa inni gara fuulduraatti fidu xiinxaluun of-eeggannoo gochuun maal jedhama?"
+      },
+      "tier": "Tier 1",
+      "id": 7,
+      "options": {
+        "A": {
+          "en": "generosity",
+          "om": "Arjummaa (Generosity)",
+          "am": "ለጋስነት (Generosity)"
+        },
+        "D": {
+          "en": "prudence",
+          "om": "Hubannoo / Oogummaa qabatamaa (Prudence)",
+          "am": "አርቆ አሳቢነት / ብልህነት (Prudence)"
+        },
+        "C": {
+          "om": "Dabeessummaa (Cowardice)",
+          "am": "ፈሪነት (Cowardice)",
+          "en": "cowardice"
+        },
+        "B": {
+          "am": "ጭፍን ጥላቻ (Prejudice)",
+          "om": "Loogummaa (Prejudice)",
+          "en": "prejudice"
+        }
+      }
+    },
+    {
+      "options": {
+        "A": {
+          "am": "ጎረቤትን በደቦ ሲያግዙ ክፍያ እንዲሰጥ ማስገደድ",
+          "om": "Ollaaf yeroo hojjetan dirqamaan kaffaltii gaafachuu",
+          "en": "demand payment whenever assisting a neighbor with farm work"
+        },
+        "D": {
+          "en": "force other students to give away their academic supplies",
+          "om": "Barattoonni meeshaa barnootaa isaanii dirqamaan akka kennan gochuu",
+          "am": "ተማሪዎች የትምህርት መሳሪያዎቻቸውን በግድ እንዲሰጡ ማድረግ"
+        },
+        "C": {
+          "om": "Qabeenya ofii qananii dhuunfaa qofaaf oolchuu",
+          "am": "የግል ገንዘብን ለቅንጦት ዕቃዎች ብቻ ማዋል",
+          "en": "spend all personal money exclusively on private luxury items"
+        },
+        "B": {
+          "en": "expend time, physical effort, and resources selflessly for the benefit of others",
+          "am": "የራስን ጊዜ፣ ጉልበትና ሀብት ለሌሎች ሰዎች ጥቅም በፈቃደኝነት መስጠት",
+          "om": "Yeroo, humnaafi qabeenya ofii faayidaa nama biraatiif arjoomuu"
+        }
+      },
+      "id": 8,
+      "correctAnswer": "B",
+      "question": {
+        "en": "Generosity is the moral disposition to:",
+        "om": "Arjummaan (Generosity) amala akkamiiti?",
+        "am": "ለጋስነት (Generosity) ማለት ምን ማለት ነው?"
+      },
+      "explanation": {
+        "am": "ለጋስነት ማለት ያለንን እውቀት፣ ጉልበት፣ ጊዜ ወይም ቁሳቁስ ካለምንም የግል ጥቅም ፍላጎት የተቸገሩ ወገኖችን ለመደገፍ በሙሉ ልብ ማካፈል ነው።",
+        "om": "Arjummaan beekumsa, yeroo, humnaafi qabeenya ofii namoota rakkatan gargaaruuf fedhiin qooduudha.",
+        "en": "Generosity is the unselfish willingness to share one's material assets, intellectual talents, and physical energy to uplift others and strengthen community solidarity."
+      },
+      "tier": "Tier 1"
+    },
+    {
+      "correctAnswer": "A",
+      "explanation": {
+        "am": "እውነተኛ ራስን መግዛት ከውስጣዊ የህሊና ጥንካሬ ይመነጫል። ማንም ሰው በማያየን ወይም በማያስገድደን ጊዜ እንኳን ትክክለኛውን ነገር በራስ ተነሳሽነት መተግበር ነው።",
+        "om": "Of-to'annoon amala keessaa madduudha; utuu namni hin argin yookiin osoo humnaan hin dirqisifamin wanta sirrii ta'e raawwachuudha.",
+        "en": "True self-discipline arises from within. It means regulating one's own desires, managing impulses, and adhering to ethical standards through personal conviction, without external coercion."
+      },
+      "id": 9,
+      "question": {
+        "en": "Self-discipline entails behaving in accordance with acceptable moral rules:",
+        "om": "Of-to'annoon (Self-discipline) kan calaqqisu yoomi?",
+        "am": "ራስን መግዛት (Self-discipline) የሚባለው በጎ ምግባር የሚገለጸው መቼ ነው?"
+      },
+      "tier": "Tier 1",
+      "options": {
+        "C": {
+          "om": "Badhaasni yookiin kaffaltiin maallaqaa yoo waadaa galameef qofa",
+          "am": "የገንዘብ ክፍያ ወይም ሽልማት እንደሚሰጠው ቃል ሲገባለት ብቻ",
+          "en": "strictly when promised an immediate cash reward"
+        },
+        "B": {
+          "en": "only when a police officer or school principal is physically present",
+          "om": "Hojii-gaggeessaan yookiin poolisiin bakka jirutti qofa",
+          "am": "የትምህርት ቤት ርዕሰ መምህር ወይም ፖሊስ በአጠገቡ ሲኖር ብቻ"
+        },
+        "A": {
+          "om": "Namni tokko seera jiru fedhii isaatiin osoo namni hin dirqisiisin yoo kabaju",
+          "am": "አንድ ሰው ተቀባይነት ያላቸውን ህጎች በራሱ ተነሳሽነትና ያለማንም አስገዳጅነት ሲያከብር",
+          "en": "freely on one’s own initiative without needing outside force or control"
+        },
+        "D": {
+          "en": "because one fears public physical punishment from peers",
+          "om": "Adabbii sodaachuun qofa yoo hojjetame",
+          "am": "የህዝብ ቅጣትን ወይም የጓደኞችን ዛቻ በመፍራት ብቻ"
+        }
+      }
+    },
+    {
+      "question": {
+        "en": "The virtue of fairness requires decision-makers to:",
+        "om": "Haqummaan (Fairness) murtii kennitoota irraa maal barbaada?",
+        "am": "ፍትሃዊነት (Fairness) ውሳኔ ሰጪዎችን ምን እንዲያደርጉ ይጠይቃል?"
+      },
+      "id": 10,
+      "correctAnswer": "C",
+      "options": {
+        "D": {
+          "en": "make arbitrary choices based on personal emotional mood swings",
+          "am": "በስሜታዊነትና በወቅታዊ ስሜት ላይ ተመስርተው እንዲወስኑ",
+          "om": "Miira dhuunfaa irratti hundaa'anii murtii jijjiiruu"
+        },
+        "A": {
+          "en": "favor close family members over more qualified candidates",
+          "am": "ብቁ ለሆኑት ሰዎች ሳይሆን ለቅርብ ዘመዶች ቅድሚያ እንዲሰጡ",
+          "om": "Namoota dandeettii qaban osoo hin taane firootaaf dursi akka kennamu"
+        },
+        "B": {
+          "am": "ሰዎች ቢፈልጉም ባይፈልጉም ለሁሉም ሰው እኩል ነገር እንዲያከፋፍሉ",
+          "om": "Fedhii isaanii osoo hin ilaalin namoota hundaaf qooda wal-qixa kennuu",
+          "en": "distribute identical resources to everyone regardless of whether they need them"
+        },
+        "C": {
+          "en": "evaluate situations objectively and treat individuals equitably without bias",
+          "am": "ሁኔታዎችን ያለአድልዎና በግልጽ መስፈርት ብቻ መዝነው ሰዎችን በእኩልነት እንዲያስተናግዱ",
+          "om": "Haala jiru wal-dhaabdee malee madaaluun namoota dandeettiifi seeraan keessummeessuu"
+        }
+      },
+      "tier": "Tier 1",
+      "explanation": {
+        "am": "ፍትሃዊነት ማለት ሰዎችን በዘር፣ በሃይማኖት ወይም በዝምድና ሳያዳሉ በስራቸውና በችሎታቸው ብቻ በትክክለኛ ሚዛን ማስተናገድ ነው።",
+        "om": "Haqummaa jechuun osoo saba, amantiifi firummaa hin ilaalin dandeettiifi qajeelfama sirrii irratti hundaa'uun nama hunda madaaluudha.",
+        "en": "Fairness involves impartiality and justice. It means evaluating disputes and allocating opportunities based on genuine merit, objective criteria, and equitable principles, free from personal favoritism or prejudice."
+      }
+    },
+    {
+      "correctAnswer": "B",
+      "question": {
+        "en": "What is the second step in the systematic five-step ethical decision-making model?",
+        "om": "Adeemsa murtii naamusaawaa keessatti tarkaanfiin lammaffaan (Step 2) maali?",
+        "am": "በአምስቱ የስነ-ምግባር ውሳኔ አሰጣጥ ደረጃዎች ውስጥ ሁለተኛው እርምጃ የትኛው ነው?"
+      },
+      "explanation": {
+        "om": "Tarkaanfiin 1ffaan rakkoo adda baasuu yoo ta'u, tarkaanfiin 2ffaan immoo murtoon sun eenyu fa'a akka miidhu ykn fayyadu (qooda-fudhattoota) beekuudha.",
+        "am": "የመጀመሪያው እርምጃ ችግሩን መለየት ሲሆን፣ ሁለተኛው እርምጃ ደግሞ ውሳኔው በማን ላይ ተጽዕኖ እንደሚያሳድር (ባለድርሻ አካላትን) ማወቅና መብቶቻቸውን ማመዛዘን ነው።",
+        "en": "After defining the central ethical dilemma in Step 1, Step 2 requires identifying all stakeholders—the individuals, groups, or institutions impacted by the decision—and analyzing their legitimate interests and rights."
+      },
+      "id": 11,
+      "tier": "Tier 2",
+      "options": {
+        "A": {
+          "om": "Tarii filannoo saffisaa ta'e battalatti hojiirra oolchuu",
+          "am": "ፈጣኑን አማራጭ ወዲያውኑ መርጦ መተግበር",
+          "en": "Select and execute the fastest possible alternative immediately"
+        },
+        "D": {
+          "en": "Write a public letter defending personal choices",
+          "om": "Xalayaa murtii dhuunfaa deggaru uummataaf barreessuu",
+          "am": "የግል ውሳኔን የሚከላከል ደብዳቤ ለህዝብ ማሰራጨት"
+        },
+        "C": {
+          "om": "Geggeessitoota walitti qabuun adabbii maallaqaa murteessuu",
+          "am": "የህብረተሰብ መሪዎችን ሰብስቦ የገንዘብ ቅጣት መጣል",
+          "en": "Gather community leaders to impose financial penalties"
+        },
+        "B": {
+          "om": "Qooda-fudhattootaafi fedhii isaanii adda baasuu",
+          "am": "ባለድርሻ አካላትንና ፍላጎቶቻቸውን ለይቶ ማወቅ",
+          "en": "Identify stakeholders and determine how they will be affected"
+        }
+      }
+    },
+    {
+      "explanation": {
+        "am": "የባህሪ ስነ-ምግባር ትኩረት የሚያደርገው \"ህጉ ምን ይላል?\" በሚለው ላይ ብቻ ሳይሆን \"መልካም ሰብዕና ያለው ሰው በዚህ ሁኔታ ምን ያደርጋል?\" በሚለው የስብዕና ግንባታ ላይ ነው።",
+        "om": "Barnoonni amala gaarii \"seera qofa kabaji\" osoo hin taane, \"nama akkamii ta'uu qabda?\" gaaffii jedhuuf amala gaarii horachuu irratti xiyyeeffata.",
+        "en": "Virtue ethics focuses on the moral character of the person (the agent). It asserts that by cultivating good habits and moral dispositions, an individual will consistently make ethical choices across all situations."
+      },
+      "question": {
+        "om": "Barnoonni amala gaarii (Virtue Ethics) seera qofa hordofuu irraa maaliin adda baha?",
+        "am": "የባህሪ ስነ-ምግባር (Virtue Ethics) ህግን ብቻ ከመከተል ስነ-ምግባር የሚለየው በዋነኝነት በምንድን ነው?",
+        "en": "Unlike rule-based ethical systems that focus strictly on obeying commands, virtue ethics primarily emphasizes:"
+      },
+      "id": 12,
+      "tier": "Tier 2",
+      "options": {
+        "C": {
+          "en": "obeying orders blindly without ever questioning authority",
+          "om": "Seera jiru utuu hin madaalin fudhachuun",
+          "am": "ህጎችን ሳያመዛዝኑ በጭፍን በመቀበል"
+        },
+        "B": {
+          "en": "avoiding all social interactions to eliminate conflicts",
+          "am": "ከሰዎች ጋር ምንም አይነት ግንኙነት ባለመፍጠር",
+          "om": "Hariiroo hawaasummaa cusuudhaan"
+        },
+        "A": {
+          "am": "ፈጣን የገንዘብ ትርፍ የሚያስገኘውን ውሳኔ በማስቀደም",
+          "om": "Bu'aa maallaqaa saffisaan argamsiisu irratti xiyyeeffachuun",
+          "en": "calculating which decision produces the quickest financial profit"
+        },
+        "D": {
+          "om": "Amalaafi naamusni nama dhuunfaa gaarii akka ta'u ijaaruu irratti xiyyeeffachuun",
+          "am": "ግለሰቡ መልካም ባህሪ እንዲኖረው በማነጽ ላይ በማተኮሩ",
+          "en": "developing an upright moral character so that one naturally acts well"
+        }
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "options": {
+        "A": {
+          "om": "Kontirobaandii",
+          "am": "ኮንትሮባንድ",
+          "en": "contraband"
+        },
+        "D": {
+          "om": "Hirmaannaa hawaasaa",
+          "am": "ህዝባዊ ተሳትፎ",
+          "en": "public participation"
+        },
+        "C": {
+          "en": "civic volunteerism",
+          "om": "Tajaajila tola ooltummaa",
+          "am": "የዜግነት በጎ ፈቃደኝነት"
+        },
+        "B": {
+          "en": "progressive taxation",
+          "am": "ፍትሃዊ ግብር",
+          "om": "Gibira sirrii"
+        }
+      },
+      "id": 13,
+      "correctAnswer": "A",
+      "tier": "Tier 2",
+      "question": {
+        "am": "ህጋዊ የጉምሩክ ቀረጥ ሳይከፈል የንግድ ዕቃዎችን በድብቅ ድንበር አቋርጦ ወደ ሀገር ውስጥ ማስገባት ምን ይባላል?",
+        "om": "Meeshaalee daldalaa osoo buufata gumuruukaa hin kaffalin daangaa ceesisuun gara biyyaatti galchuun maal jedhama?",
+        "en": "Transporting commercial goods across international boundaries secretly to evade lawful government customs duties is known as:"
+      },
+      "explanation": {
+        "en": "Contraband refers to the unlawful smuggling of goods into or out of a country without declaring them or paying statutory import/export taxes, which harms national economic development.",
+        "om": "Kontirobaandiin daldala seeraan alaa kan dinagdee biyyaa miidhuufi galii mootummaa hir'isuudha.",
+        "am": "ኮንትሮባንድ የሀገርን ኢኮኖሚ የሚጎዳ፣ ህጋዊ የገበያ ውድድርን የሚያዛባ እና የመንግስትን የታክስ ገቢ የሚያሳጣ ህገ-ወጥ የንግድ እንቅስቃሴ ነው።"
+      }
+    },
+    {
+      "question": {
+        "en": "Which of the following is classified as a destructive vice rather than a moral virtue?",
+        "om": "Kanneen armaan gadii keessaa amala badaa (vice) kan ta'e isa kami?",
+        "am": "ከሚከተሉት ውስጥ የበጎ ምግባር ተቃራኒ የሆነው የስነ-ምግባር ጉድለት (ነውር) የትኛው ነው?"
+      },
+      "explanation": {
+        "om": "Dabeessummaan faallaa gootummaa yoo ta'u, wanta sirrii ta'e gochuu sodaachuun baqachuu agarsiisa.",
+        "am": "ፈሪነት ትክክለኛውን ነገር ከማድረግ መሸሽ እና ለፍትህ አለመቆም ሲሆን፣ ይህም የጀግንነት ተቃራኒ የሆነ መጥፎ ባህሪ ነው።",
+        "en": "Cowardice is a moral defect characterized by running away from duty, avoiding rightful challenges out of fear, and failing to stand up for justice. Generosity, prudence, and compassion are core moral virtues."
+      },
+      "correctAnswer": "C",
+      "options": {
+        "C": {
+          "om": "Dabeessummaa / Soddommaa",
+          "am": "ፈሪነት",
+          "en": "Cowardice"
+        },
+        "B": {
+          "en": "Prudence",
+          "am": "አርቆ አሳቢነት",
+          "om": "Hubannoo"
+        },
+        "A": {
+          "om": "Arjummaa",
+          "am": "ለጋስነት",
+          "en": "Generosity"
+        },
+        "D": {
+          "en": "Compassion",
+          "am": "ርህራሄ",
+          "om": "Garaa-laafummaa"
+        }
+      },
+      "id": 14,
+      "tier": "Tier 2"
+    },
+    {
+      "options": {
+        "A": {
+          "en": "successful leader of democratic institutions\"",
+          "om": "Geggeessaa dimokiraasii cimaa",
+          "am": "የተዋጣለት የዲሞክራሲ መሪ"
+        },
+        "D": {
+          "om": "Gorsaa ogeessa",
+          "am": "ጥበበኛ መካሪ",
+          "en": "master of practical wisdom\""
+        },
+        "C": {
+          "om": "Eegduu qabeenya uummataa",
+          "am": "የህዝብ ንብረት ጠባቂ",
+          "en": "guardian of public property\""
+        },
+        "B": {
+          "en": "menace to society\"",
+          "om": "Balaa hawaasaa (Menace to society)",
+          "am": "ለህብረተሰብ አደጋ"
+        }
+      },
+      "id": 15,
+      "correctAnswer": "B",
+      "explanation": {
+        "om": "Namni beekumsa qabaatee naamusas ta'ee amala gaarii yoo hin qabaanne, beekumsa isaatti fayyadamee malaamaltummaa fi badii guddaa waan raawwatuuf hawaasaaf balaadha.",
+        "am": "የተማረ ሰው መልካም ስነ-ምግባር ከሌለው እውቀቱን ለህዝብ ማጭበርበር፣ ለሙስና እና ለሀገር ጥፋት ሊያውለው ስለሚችል ለህብረተሰቡ ትልቅ አደጋ ይሆናል።",
+        "en": "Roosevelt emphasized that intellectual training without ethical development creates dangerous individuals (\"a menace to society\") who can use their sharp intellects to deceive others, embezzle public funds, and cause widespread social harm."
+      },
+      "tier": "Tier 2",
+      "question": {
+        "om": "Teewoodor Ruuzveelti \"Nama tokko sammuu qofa barsiisanii amala yoo hin barsiifne nama akkamii uumuudha\" jedhe?",
+        "am": "ቴዎዶር ሩዝቬልት \"አንድን ሰው ያለ ስነ-ምግባር በእውቀት ብቻ ማስተማር ________ ማፍራት ነው\" ሲል አስጠንቅቋል።",
+        "en": "Theodore Roosevelt famously warned that \"to educate a man in mind and not in morals is to educate a:"
+      }
+    },
+    {
+      "tier": "Tier 2",
+      "id": 16,
+      "explanation": {
+        "am": "በቂ መረጃ ያለው ህዝብ መንግስትን በትክክል መገምገም፣ ተጠያቂ ማድረግ እና በምርጫ ወቅት ምክንያታዊ ውሳኔ መወሰን ይችላል።",
+        "om": "Odeeffannoo dhugaa qabaachuun lammiileen filannoo sirrii akka filataniifi mootummaa akka to'atan dandeessisa.",
+        "en": "Media literacy and staying informed are vital civic duties. Well-informed citizens understand public issues, hold elected representatives accountable, and vote wisely during elections."
+      },
+      "question": {
+        "om": "Lammiileen miidiyaa amansiisaa irraa odeeffannoo argachuun isaanii dimokiraasiif akkamitti gumaacha?",
+        "am": "ዜጎች ተዓማኒ ከሆነ የመገናኛ ብዙሃን መረጃን ማግኘታቸው ዲሞክራሲን እንዴት ይጠቅማል?",
+        "en": "Staying informed on social, economic, and political issues through credible media empowers citizens to:"
+      },
+      "options": {
+        "D": {
+          "am": "የመንግስትን አሰራር ገምግመው ትክክለኛ የዲሞክራሲ ውሳኔ እንዲሰጡ ያስችላል",
+          "om": "Hojii mootummaa madaaluun murtii sirrii akka kennan dandeessisa",
+          "en": "evaluate government performance and make informed democratic decisions"
+        },
+        "A": {
+          "en": "avoid interacting with neighbors from diverse cultural backgrounds",
+          "om": "Namoota aadaa biraa qaban waliin akka hin mariyanne godha",
+          "am": "ከተለያዩ ባህሎች ከመጡ ሰዎች ጋር እንዳይገናኙ ያደርጋል"
+        },
+        "B": {
+          "om": "Oduu sobaa miidiyaa irratti akka facaasan gargaara",
+          "am": "በማህበራዊ ሚዲያ ላይ ያልተረጋገጡ ወሬዎችን እንዲያሰራጩ ይረዳል",
+          "en": "spread unverified rumors on social media platforms"
+        },
+        "C": {
+          "om": "Mala itti gibira jalaa miliqan barsiisa",
+          "am": "ግብር እንዳይከፍሉ ዘዴዎችን ያሳያል",
+          "en": "evade municipal property taxes without detection"
+        }
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "id": 17,
+      "correctAnswer": "A",
+      "options": {
+        "B": {
+          "en": "every citizen pays the exact same flat fee regardless of poverty or wealth",
+          "om": "Dureessis hiyyeessis maallaqa wal-qixa ta'e kaffalu",
+          "am": "ድሀውም ሀብታሙም እኩል መጠን ያለው ገንዘብ ይከፍላል"
+        },
+        "C": {
+          "om": "Qonnaan bultoota qofatu kaffala, daldaltoonni bilisa",
+          "am": "ገበሬዎች ብቻ ግብር ከፍለው የከተማ ነጋዴዎች ነፃ ይሆናሉ",
+          "en": "only rural farmers pay taxes while urban corporations are entirely exempt"
+        },
+        "D": {
+          "am": "ሰዎች ወደ ጤና ጣቢያ በሄዱበት ዓመት ብቻ ግብር ይከፍላሉ",
+          "om": "Waggaa hospitaala deeman qofa gibirri kaffalama",
+          "en": "citizens pay taxes only during years when they personally visit a hospital"
+        },
+        "A": {
+          "am": "ከፍተኛ ገቢ ያላቸው ዜጎች እንደ አቅማቸው መጠን ከፍ ያለ ግብር ይከፍላሉ",
+          "om": "Namoonni galii guddaa qaban dandeettii isaaniitiin gibira caalu kaffalu",
+          "en": "citizens with higher incomes pay a higher amount of tax according to their ability"
+        }
+      },
+      "explanation": {
+        "en": "Tax fairness requires progressive proportionality: those who earn more contribute proportionally more to public revenues, ensuring equity and funding essential services for the entire nation.",
+        "om": "Gibira madaalawaa jechuun namni galii olaanaa argatu galii isaarratti hundaa'ee caalaatti gumaacha jechuudha.",
+        "am": "ተመጣጣኝ የግብር ስርዓት ማለት ብዙ ገቢ ያለው ሰው በገቢው ልክ ከፍ ያለ ግብር፣ አነስተኛ ገቢ ያለው ደግሞ አነስተኛ ግብር የሚከፍልበት ፍትሃዊ አካሄድ ነው።"
+      },
+      "question": {
+        "en": "In public finance, a fair tax policy typically follows the principle of proportionality, which means:",
+        "om": "Sirni gibiraa madaalawaa (proportional) ta'uu qaba jechuun maal jechuudha?",
+        "am": "ፍትሃዊ የግብር ስርዓት ተመጣጣኝ (Proportional) መሆን አለበት ሲባል ምን ማለት ነው?"
+      },
+      "tier": "Tier 2"
+    },
+    {
+      "question": {
+        "am": "በትምህርት ቤት ውስጥ የርህራሄ (Compassion) ምሳሌ ሊሆን የሚችለው የትኛው ነው?",
+        "om": "Mana barumsaa keessatti gochi garaa-laafummaa (compassion) kam fa'a?",
+        "en": "Which of the following represents an active demonstration of compassion within a school setting?"
+      },
+      "correctAnswer": "B",
+      "tier": "Tier 2",
+      "explanation": {
+        "en": "Compassion involves practical kindness and empathy. Supporting a sick classmate with study notes and emotional comfort directly reflects care for the well-being of others.",
+        "om": "Barataa gaddetti ykn dhukkubsatetti dhihaachuun gargaarsa gochuun mallattoo garaa-laafummaati.",
+        "am": "የተቸገረን፣ ያዘነን ወይም የታመመን የክፍል ጓደኛ መደገፍና ስሜቱን መጋራት እውነተኛ የርህራሄ መገለጫ ነው።"
+      },
+      "options": {
+        "D": {
+          "en": "Hiding a friend's textbook so that they receive a lower grade",
+          "am": "የጓደኛ ውጤት ዝቅ እንዲል ደብተሩን መደበቅ",
+          "om": "Qabxiin isaa akka gadi bu'u dabtara hiriyaa dhoksuu"
+        },
+        "A": {
+          "en": "Mocking a student who stumbles while giving an oral presentation",
+          "am": "ፈተና ላይ ውጤቱ ዝቅተኛ የሆነን ተማሪ ማሾፍ",
+          "om": "Barataa qorumsa irratti qabxii gadi aanaa fidetti qoosaa gochuu"
+        },
+        "B": {
+          "om": "Hiriyaa dhukkubsate ykn gaddite jajjabeessuufi gargaaruu",
+          "am": "የታመመን ወይም ያዘነን የክፍል ጓደኛ ማጽናናትና ማገዝ",
+          "en": "Offering comfort and homework notes to a classmate recovering from illness"
+        },
+        "C": {
+          "en": "Demanding a fee to share library books with peers",
+          "am": "የመማሪያ መጽሐፍትን ለጓደኛ ለማበደር ገንዘብ መጠየቅ",
+          "om": "Kitaaba ergifachuuf hiriyaa irraa maallaqa gaafachuu"
+        }
+      },
+      "id": 18
+    },
+    {
+      "tier": "Tier 2",
+      "correctAnswer": "C",
+      "id": 19,
+      "question": {
+        "am": "በስነ-ምግባር ውሳኔ አሰጣጥ አራተኛው ደረጃ (Step 4) ላይ ምን ይከናወናል?",
+        "om": "Tarkaanfii 4ffaa (Step 4) adeemsa murtii kennuu keessatti maaltu raawwatama?",
+        "en": "During Step 4 of the ethical decision-making model, an individual must:"
+      },
+      "options": {
+        "D": {
+          "en": "destroy all recorded evidence related to the underlying problem",
+          "om": "Ragaalee rakkoo sanaan walqabatan hunda barbadeessuu",
+          "am": "ከችግሩ ጋር የተያያዙ መረጃዎችን በሙሉ ማጥፋት"
+        },
+        "A": {
+          "am": "ሁሉንም አማራጮች ችላ በማለት ወደ አእምሮ የመጣውን የመጀመሪያ ሀሳብ መተግበር",
+          "om": "Filannoowwan jiran hunda tuffachuun yaada dura dhufetti fayyadamuu",
+          "en": "ignore all alternative solutions and pick the first thought that comes to mind"
+        },
+        "B": {
+          "en": "punish anyone who disagrees with their personal worldview",
+          "om": "Namoota yaada biraa qaban hunda adabuu",
+          "am": "የተለየ ሀሳብ ያላቸውን ሰዎች በሙሉ መቅጣት"
+        },
+        "C": {
+          "om": "Ciminaafi hanqina filannoowwan hunda madaaluu",
+          "am": "የእያንዳንዱን አማራጭ ጠንካራና ደካማ ጎን ማመዛዘን",
+          "en": "weigh the strengths, weaknesses, and moral consequences of each alternative"
+        }
+      },
+      "explanation": {
+        "om": "Tarkaanfii kana irratti filannoowwan jiran keessaa kamiitu bu'aa gaarii fida, kamiitu miidhaa qaba jedhamee madaalama.",
+        "am": "በአራተኛው ደረጃ ላይ የቀረቡት የተለያዩ የመፍትሔ አማራጮች የሚያስከትሉት ውጤት ተመዝኖ የተሻለውና ፍትሃዊው ይመረጣል።",
+        "en": "Step 4 is the evaluation stage. It requires examining each proposed alternative against ethical principles to determine which course of action produces the most just, fair, and beneficial result."
+      }
+    },
+    {
+      "tier": "Tier 2",
+      "id": 20,
+      "question": {
+        "am": "አንድ ተማሪ በትምህርት ቤት ግቢ ውስጥ የወደቀ ውድ ስልክ አግኝቶ ለትምህርት ቤቱ አስተዳደር ማስረከቡ የየትኛው በጎ ምግባር ማሳያ ነው?",
+        "om": "Barataan tokko bilbila mana barumsaatti gategame argee hogganaa mana barumsaatti kennuun isaa amala isa kam agarsiisa?",
+        "en": "A student who finds a misplaced mobile phone on a school bench and hands it directly to the school administration demonstrates:"
+      },
+      "explanation": {
+        "om": "Qabeenya namaa dhuunfachuuf yaaluu dhiisanii abbaaf akka deebi'u gochuun amanamummaa olaanaadha.",
+        "am": "የሰውን ንብረት አለመፈለግና ለባለቤቱ እንዲመለስ ማድረግ ታላቅ ሀቀኝነት እና የታማኝነት መገለጫ ነው።",
+        "en": "Returning lost property to its rightful owner demonstrates honesty, respect for others' belongings, and refusal to benefit from deception or theft."
+      },
+      "options": {
+        "B": {
+          "en": "a lack of personal ambition",
+          "om": "Faayidaa ofii wallaaluu",
+          "am": "የራስ ጥቅም አለማወቅ"
+        },
+        "C": {
+          "en": "civic apathy toward public safety",
+          "am": "ቸልተኝነት",
+          "om": "Dantaa-dhabdummaa"
+        },
+        "D": {
+          "om": "Amanamummaa fi naamusa gaarii",
+          "am": "ሀቀኝነት እና የሞራል ጥንካሬ",
+          "en": "honesty and moral integrity"
+        },
+        "A": {
+          "en": "cowardice and fear of technology",
+          "om": "Dabeessummaafi teeknooloojii sodaachuu",
+          "am": "የፈሪነትና የቴክኖሎጂ ፍርሃት"
+        }
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "correctAnswer": "A",
+      "options": {
+        "D": {
+          "en": "Because rules should change randomly depending on who is in charge",
+          "om": "Seerri fedhii geggeessitootaa irratti hundaa'ee jijjiiramuu waan qabuuf",
+          "am": "ህጎች እንደ መሪዎቹ ፍላጎት በዘፈቀደ መቀያየር ስላለባቸው"
+        },
+        "A": {
+          "en": "Because true fairness relies on equity and merit, which requires recognizing differing needs",
+          "om": "Haqummaan dhugaa fedhiifi dandeettii adda addaa hubachuu waan barbaaduuf",
+          "am": "እውነተኛ ፍትሃዊነት እንደየፍላጎቱና እንደየብቃቱ ማስተናገድን የሚጠይቅ በመሆኑ"
+        },
+        "B": {
+          "en": "Because wealthy citizens should always be granted special legal privileges",
+          "om": "Dureeyyiif mirgi addaa yeroo hunda kennamuu waan qabuuf",
+          "am": "ባለሀብቶች ሁልጊዜም የተለየ መብት ሊሰጣቸው ስለሚገባ"
+        },
+        "C": {
+          "en": "Because fairness applies only during court trials and never in daily life",
+          "om": "Haqummaan mana murtii keessatti qofa malee jireenya keessatti waan hin hojjenneef",
+          "am": "ፍትሃዊነት በፍርድ ቤት እንጂ በዕለት ተዕለት ኑሮ ስለማይሰራ"
+        }
+      },
+      "tier": "Tier 3",
+      "id": 21,
+      "explanation": {
+        "am": "ፍትሃዊነት (Equity) ማለት ለሁሉም ሰው ተመሳሳይ ነገር መስጠት ብቻ አይደለም፤ ለምሳሌ የታመመውንና ጤነኛውን ሰው እኩል መድሃኒት መስጠት ኢ-ፍትሃዊ ነው። ፍትሃዊነት የእያንዳንዱን ሰው እውነተኛ ፍላጎትና ብቃት ያገናዝባል።",
+        "om": "Haqummaan (equity) nama dhukkubsateefi fayyaa qabuuf qoricha wal-qixa kennuu miti; haqummaan fedhii namaa irratti hundaa'ee murtii sirrii kennuu barbaada.",
+        "en": "Fairness is not identical to uniform distribution. Treating a sick patient and a healthy person identically by giving them the same medicine is equal, but unfair. True fairness means evaluating cases on merit, providing support according to real need, and acting without bias."
+      },
+      "question": {
+        "en": "Why is the claim that \"fairness means treating every person identically in every situation\" ethically flawed?",
+        "om": "\"Haqummaa jechuun haala hundumaa keessatti nama hundaaf wantuma tokko wal-qixa kennuudha\" ilaalchi jedhu maaliif sirrii hin taane?",
+        "am": "\"ፍትሃዊነት ማለት ለሁሉም ሰው በየትኛውም ሁኔታ ፍጹም ተመሳሳይ ነገር መስጠት ነው\" የሚለው አባባል ስህተት የሆነው ለምንድን ነው?"
+      }
+    },
+    {
+      "tier": "Tier 3",
+      "options": {
+        "B": {
+          "en": "honesty and civic trustworthiness",
+          "am": "ሀቀኝነትን እና የህዝብ አደራን",
+          "om": "Amanamummaa fi amantaa uummataa"
+        },
+        "C": {
+          "am": "የአካል ብቃትን",
+          "om": "Jabina qaamaa",
+          "en": "physical agility"
+        },
+        "D": {
+          "am": "ዓለም አቀፍ የንግድ ውሎችን",
+          "om": "Waliigaltee daldala addunyaa",
+          "en": "international trade treaties"
+        },
+        "A": {
+          "en": "athletic courage",
+          "om": "Gootummaa ispoortii",
+          "am": "የስፖርት ጀግንነትን"
+        }
+      },
+      "question": {
+        "en": "When public officials accept bribes or divert public building materials to their private homes, they engage in corruption, which is a direct violation of:",
+        "om": "Qondaaltonni mootummaa maallaqa ykn meeshaalee uummataa faayidaa dhuunfaaf yoo oolchan malaammaltummaa raawwatu; kun qajeelfama isa kam cabsuudha?",
+        "am": "የመንግስት ባለስልጣናት የህዝብን ገንዘብ ወይም ንብረት ለግል ጥቅማቸው ሲያውሉ ሙስና ይፈጽማሉ፤ ይህ ተግባር የየትኛውን መርህ መጣስ ነው?"
+      },
+      "id": 22,
+      "explanation": {
+        "en": "Corruption is an abuse of entrusted power for private gain. It represents an extreme breakdown of honesty, integrity, and civic duty, depriving the community of resources needed for development.",
+        "om": "Malaammaltummaan amantaa uummataafi itti-gaafatamummaa cabsuudha; kunis amanamummaa dhabuu agarsiisa.",
+        "am": "ሙስና በህዝብ የተሰጠን ኃላፊነትና አደራ አላግባብ ለግል ጥቅም ማዋል ሲሆን፣ ይህም ዋነኛ የስነ-ምግባር ብልሹነትና የሀቀኝነት መጥፋት ነው።"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "tier": "Tier 3",
+      "correctAnswer": "C",
+      "question": {
+        "om": "Hojii tola-ooltummaa Abeebech Gobeenaa keessatti amalli \"Hubannoo/Oogummaa\" (Prudence) akkamitti mul'ate?",
+        "am": "በታዋቂዋ በጎ አድራጊ አበበች ጎበና ስራዎች ውስጥ ከርህራሄ በተጨማሪ \"አርቆ አሳቢነት\" (Prudence) የታየው በምን ተግባሯ ነው?",
+        "en": "In the humanitarian work of Abebech Gobena, how was the virtue of prudence demonstrated alongside her deep compassion?"
+      },
+      "explanation": {
+        "en": "Prudence is practical wisdom with long-term foresight. Abebech Gobena recognized that providing food and shelter was not enough; she built schools, clinics, and vocational centers so children could grow into productive, self-sufficient citizens.",
+        "om": "Abeebech Gobeenaan nyaata qofa kennuun gahaa akka hin taane hubattee, daa'imman of danda'anii akka guddataniif barnootaafi ogummaa irratti hojjechuun ishee hubannoo olaanaadha.",
+        "am": "አበበች ጎበና ለህፃናቱ ምግብና መጠለያ መስጠት ብቻ በቂ እንዳልሆነ ተረድታ፣ ለወደፊት ህይወታቸው ራሳቸውን ችለው እንዲኖሩ ትምህርት ቤቶችንና የሙያ ማሰልጠኛዎችን ማቋቋሟ ትልቅ አርቆ አሳቢነት ነው።"
+      },
+      "options": {
+        "B": {
+          "en": "She required all children to work in commercial factories to pay for food",
+          "am": "ልጆቹ እንዲሰሩ በማድረግ የምግብ ወጪያቸውን እንዲሸፍኑ በማስገደዷ",
+          "om": "Daa'imman gatii nyaataa akka kaffalaniif warshaa keessa akka hojjetan dirqisiisuun"
+        },
+        "C": {
+          "en": "She established schools and vocational workshops so orphans became self-reliant adults",
+          "am": "ልጆቹ ራሳቸውን እንዲችሉ ትምህርት ቤቶችንና የሙያ ማሰልጠኛዎችን በማቋቋሟ",
+          "om": "Daa'imman gara fuulduraatti of danda'anii akka jiraataniif manneen barnootaafi ogummaa hundeessuun"
+        },
+        "D": {
+          "am": "የህክምና ክትባቶች ለህፃናቱ እንዳይሰጡ በመከልከሏ",
+          "om": "Talaalliin yaalaa daa'immaniif akka hin kennamne dhowwuu isheen",
+          "en": "She refused to allow anyone in Wollo to receive medical vaccinations"
+        },
+        "A": {
+          "om": "Maallaqni koo dhumuu danda'a jettee waggaa tokko booda gargaarsa dhaabuu isheen",
+          "am": "ገንዘቧ እንዳያልቅ በማሰብ ከአንድ ዓመት በኋላ ማሳደጊያውን በመዝጋቷ",
+          "en": "She closed the orphanage after one year to preserve her personal finances"
+        }
+      },
+      "id": 23
+    },
+    {
+      "explanation": {
+        "am": "የግል ንፅህናና ጤና የግል ስነ-ምግባር ሲሆኑ፣ በማህበረሰብ ልማትና ውይይት ላይ መሳተፍ ግን ቀጥተኛ የዜግነት ስነ-ምግባር (Civic Virtue) ነው።",
+        "om": "Marii misooma hawaasaa irratti hirmaachuun naamusa lammummaa uummataaf gumaachuudha.",
+        "en": "Civic virtues relate to a citizen's duties toward the state and the public good. Engaging in public meetings, debating civic challenges, and voting are public civic virtues, whereas personal health habits are private practices."
+      },
+      "correctAnswer": "D",
+      "tier": "Tier 3",
+      "id": 24,
+      "options": {
+        "C": {
+          "en": "Brushing one's teeth twice daily to maintain personal dental hygiene",
+          "om": "Guyyaatti yeroo lama ilkaan qulqulleeffachuu",
+          "am": "ጥርስን በቀን ሁለት ጊዜ መቦረሽ"
+        },
+        "B": {
+          "am": "ከመተኛት በፊት መጽሐፍትን ማንበብ",
+          "om": "Rafuun dura asoosama dhuunfaa dubbisuu",
+          "en": "Reading a fictional novel quietly at home before bed"
+        },
+        "A": {
+          "om": "Fayyaa qaamaa eeggachuuf soorata madaalawaa soorachuu",
+          "am": "ጤናን ለመጠበቅ የተመጣጠነ ምግብ መመገብ",
+          "en": "Choosing to eat nutritious food to maintain physical health"
+        },
+        "D": {
+          "en": "Participating in a town hall meeting to debate community water management",
+          "om": "Walgahii marii bishaanii fi misooma gandaa irratti hirmaachuu",
+          "am": "በአካባቢ የውሃ አስተዳደር ውይይት ላይ በንቃት መሳተፍ"
+        }
+      },
+      "question": {
+        "en": "Which of the following activities is an expression of a civic virtue rather than a purely private moral virtue?",
+        "am": "ከሚከተሉት ተግባራት ውስጥ ከግል ስነ-ምግባር ይልቅ \"የዜግነት ስነ-ምግባር\" (Civic Virtue) መገለጫ የሆነው የትኛው ነው?",
+        "om": "Gochaalee armaan gadii keessaa amala dhuunfaa osoo hin taane \"Naamusa Lammummaa\" (Civic Virtue) kan ta'e isa kami?"
+      }
+    },
+    {
+      "question": {
+        "om": "Bakka bu'aan kutaa carraa barnootaa barattoota lamaaf kennamu keessatti, obboloota isaa qabxii gadi aanaa qaban dhiisee, barattoota hiyyeeyyii qabxii olaanaa qaban filate. Murtoon kun maal calaqqisiisa?",
+        "am": "አንድ የክፍል መሪ ለትምህርት እድል የሚላኩ ሁለት ተማሪዎችን በሚመርጥበት ጊዜ ውጤታቸው ዝቅተኛ የሆኑ የራሱን ወንድሞች ትቶ፣ ከፍተኛ ውጤት ያላቸውን ድሀ ተማሪዎች መረጠ። ይህ ውሳኔ ምንን ያሳያል?",
+        "en": "A class representative must select two students for an educational scholarship. The representative selects two high-performing classmates from low-income families instead of their own siblings who scored lower. This decision reflects:"
+      },
+      "id": 25,
+      "tier": "Tier 3",
+      "options": {
+        "A": {
+          "am": "አድልዎና ዘመድ አዝማድነትን ያሸነፈ እውነተኛ ፍትሃዊነትን",
+          "om": "Loogummaafi firummaa kan mo'ate haqummaa dhugaa",
+          "en": "impartial fairness overcoming favoritism and nepotism"
+        },
+        "D": {
+          "en": "a violation of family obligations",
+          "om": "Seera maatii cabsuu",
+          "am": "የቤተሰብ ህግጋትን መጣስን"
+        },
+        "C": {
+          "om": "Dandeettii hoogganummaa dhabuu",
+          "am": "ደካማ የአመራር ብቃትን",
+          "en": "an inability to make firm leadership choices"
+        },
+        "B": {
+          "en": "cowardice in dealing with close relatives",
+          "om": "Maatii gargaaruu diduu",
+          "am": "ቤተሰብን የመርዳት ፍላጎት ማጣትን"
+        }
+      },
+      "correctAnswer": "A",
+      "explanation": {
+        "en": "Impartiality requires awarding public benefits based on merit and objective criteria rather than family relationships. By prioritizing merit over nepotism, the student leader demonstrates true fairness.",
+        "om": "Firummaa dhiisanii dandeettiifi qabxii irratti hundaa'uun murteessuun haqummaa olaanaadha.",
+        "am": "እውነተኛ ፍትሃዊነት ማለት የራስን ዘመዶች ወይም ጓደኞች ሳያዳሉ በብቃትና በትክክለኛ መስፈርት ብቻ መወሰን ነው።"
+      }
+    },
+    {
+      "explanation": {
+        "en": "Laws can punish crimes after they occur, but virtue ethics addresses the root cause of prejudice inside people's hearts. By instilling compassion, tolerance, and respect for diversity, it dismantles discrimination from within.",
+        "om": "Seeronni erga yeroon darbee adabuu danda'u; amalli gaariin garuu keessa namaa jijjiiree akka namoonni wal hin miine godha.",
+        "am": "ህጎች ወንጀል ከተሰራ በኋላ የሚቀጡ ሲሆኑ፣ የባህሪ ስነ-ምግባር ግን የሰዎችን አስተሳሰብ ከውስጥ በማነጽ እርስ በርስ እንዲከባበሩና አድልዎ እንዳይፈጽሙ ያደርጋል።"
+      },
+      "tier": "Tier 3",
+      "correctAnswer": "C",
+      "id": 26,
+      "options": {
+        "A": {
+          "en": "It forces the government to abolish the national constitution",
+          "am": "መንግስት ህገ-መንግስቱን እንዲሰርዝ ስለሚያስገድድ",
+          "om": "Mootummaan heera biyyaa akka diigu waan dirqisiisuuf"
+        },
+        "D": {
+          "en": "It guarantees that all citizens earn identical commercial salaries",
+          "om": "Lammiileen hundi mindaa wal-qixa akka argatan waan taasisuuf",
+          "am": "ሁሉም ዜጎች እኩል ደመወዝ እንዲያገኙ ዋስትና ስለሚሰጥ"
+        },
+        "C": {
+          "en": "It transforms internal character by fostering mutual respect, empathy, and equal dignity",
+          "om": "Keessa sammuu namaa jijjiiruun kabaja waloo fi wal-qixxummaa waan uumuuf",
+          "am": "የሰዎችን ውስጣዊ አስተሳሰብ በመለወጥ የጋራ መከባበርንና ሰብአዊ ክብርን ስለሚገነባ"
+        },
+        "B": {
+          "am": "የፖሊስና የፍርድ ቤት አስፈላጊነትን ሙሉ በሙሉ ስለሚያስቀር",
+          "om": "Mana murtii fi poolisoota waan balleessuuf",
+          "en": "It eliminates the need for courts, police stations, and criminal laws"
+        }
+      },
+      "question": {
+        "om": "Naamusni amala gaarii (virtue ethics) miidhaalee hawaasummaa kanneen akka loogummaa sabaafi miidhaa koorniyaa dhabamsiisuuf maaliif bu'uura ta'a?",
+        "am": "የባህሪ ስነ-ምግባር እንደ ጎሰኝነት፣ ጾታዊ ጥቃትና ጭቆና ያሉ ማህበራዊ ክፋቶችን ለማጥፋት ዋነኛ መሳሪያ ነው የሚባለው ለምንድን ነው?",
+        "en": "Why is virtue ethics considered essential for eliminating societal evils such as tribalism, gender discrimination, and oppression?"
+      }
+    },
+    {
+      "tier": "Tier 3",
+      "correctAnswer": "B",
+      "question": {
+        "en": "A student pauses before sending an angry message online, realizing that it could damage a classmate's reputation and lead to school disciplinary action. This pause demonstrates:",
+        "om": "Barataan tokko ergaa nama arrabsu miidiyaa hawaasaa irratti barreessuuf jedhee, maqaa hiriyaa akka xureessuufi adabbii akka fidu hubatee dhiise. Gochi kun maal calaqqisiisa?",
+        "am": "አንድ ተማሪ ማህበራዊ ሚዲያ ላይ የስድብ መልዕክት ከመጻፉ በፊት ቆም ብሎ በማሰብ፣ ድርጊቱ የጓደኛውን ስም እንደሚያጠፋና እሱንም እንደሚያስቀጣው ተገንዝቦ ተወው። ይህ ድርጊት የየትኛው በጎ ምግባር ማሳያ ነው?"
+      },
+      "explanation": {
+        "om": "Oogummaan miidhaa gochi keenya gara fuulduraatti geessisu beekuun of to'achuudha.",
+        "am": "አርቆ አሳቢነት ማለት ከመናገር ወይም ከመተግበር በፊት የሚመጣውን ውጤት በማመዛዘን የጥፋት እርምጃ እንዳይወሰድ ራስን መቆጣጠር ነው።",
+        "en": "Prudence involves exercising restraint and evaluating the consequences of one's actions before doing something that causes regret or harm."
+      },
+      "id": 27,
+      "options": {
+        "A": {
+          "en": "apathy",
+          "am": "ቸልተኝነት",
+          "om": "Dantaa-dhabdummaa"
+        },
+        "D": {
+          "om": "Gowwoomsaa",
+          "am": "አታላይነት",
+          "en": "deceit"
+        },
+        "C": {
+          "en": "cowardice",
+          "om": "Dabeessummaa",
+          "am": "ፈሪነት"
+        },
+        "B": {
+          "en": "prudence",
+          "am": "አርቆ አሳቢነት (Prudence)",
+          "om": "Hubannoo / Oogummaa (Prudence)"
+        }
+      }
+    },
+    {
+      "options": {
+        "B": {
+          "en": "Running quickly across a busy highway through heavy traffic",
+          "am": "መኪና በሚበዛበት አውራ ጎዳና ላይ በፍጥነት መሮጥ",
+          "om": "Daandii konkolaataan baay'atu irratti fiiguu"
+        },
+        "C": {
+          "en": "Diving into a deep river during a flash flood without knowing how to swim",
+          "om": "Utuu daakuu hin beekin laga seenuu",
+          "am": "ዋና ሳይችሉ ወደ ጥልቅ ወንዝ ውስጥ መዝለል"
+        },
+        "D": {
+          "am": "በብዙሃኑ ዘንድ ተወዳጅ የሆኑ ተማሪዎች አንድን ተማሪ ሲበድሉ አይቶ በድፍረት መከላከል",
+          "om": "Barattoonni beekamoon yeroo hiriyaa miidhan ija-jabinaan dhugaa bahee falmuu",
+          "en": "Speaking up to defend an unfairly accused classmate against a popular peer group"
+        },
+        "A": {
+          "en": "Climbing a tall tree on a dare to impress neighborhood friends",
+          "om": "Hiriyaan akka dinqisiifatuuf mukeen dhaabbatan irra ol bahuu",
+          "am": "ጓደኞችን ለማስደመም ረጃጅም ዛፎች ላይ መውጣት"
+        }
+      },
+      "question": {
+        "om": "Gochaalee armaan gadii keessaa \"Gootummaa Naamusaa\" (Moral Courage) kan agarsiisu isa kami?",
+        "am": "ከሚከተሉት ሁኔታዎች ውስጥ ከቀላል አካላዊ ድፍረት ይልቅ \"የሞራል ጀግንነትን\" (Moral Courage) የሚያሳየው የትኛው ነው?",
+        "en": "Which scenario best illustrates moral courage rather than mere physical courage?"
+      },
+      "correctAnswer": "D",
+      "tier": "Tier 3",
+      "id": 28,
+      "explanation": {
+        "om": "Gootummaan naamusaa jibba ykn dhiibbaa hiriyaa osoo hin sodaatin wanta haqaa ta'eef falmuudha.",
+        "am": "የሞራል ጀግንነት ማለት በሰዎች ዘንድ መጠላትን ወይም መገለልን ሳይፈሩ ለእውነት፣ ለፍትህና ለተበደሉ ሰዎች በድፍረት መቆም ነው።",
+        "en": "Moral courage is the willingness to stand up for justice, truth, and human dignity despite the risk of social rejection, mockery, or loss of popularity. The other options involve physical risk or reckless daring."
+      }
+    },
+    {
+      "id": 29,
+      "options": {
+        "D": {
+          "om": "Kitaaba qofa dubbisuun osoo hojiirra hin oolchin",
+          "am": "መጽሐፍትን በማንበብ ብቻና በተግባር ባለማዋል",
+          "en": "Solely by reading about ethical rules without ever putting them into practice"
+        },
+        "A": {
+          "am": "በተከታታይ ልምምድ፣ መልካም ድርጊቶችን በማዘውተር እና መልካም ሰዎችን አርአያ በማድረግ",
+          "om": "Shaakala walirraa hin cinneen, amala gaarii hojiirra oolchuufi fakkeenyummaa hordofuun",
+          "en": "Through continuous habituation, regular practice, and emulating virtuous role models"
+        },
+        "B": {
+          "en": "Automatically by inheriting them through biological genetics from birth",
+          "am": "በውርስ ከወላጆች በደም በሚተላለፍ ጀነቲክስ ብቻ",
+          "om": "Dhalootaan dhiigaan waan darbuuf carraan qofa"
+        },
+        "C": {
+          "am": "ከፋይናንስ ተቋማት የምስክር ወረቀት በመግዛት",
+          "om": "Baankii keessaa waraqaa ragaa bitachuudhaan",
+          "en": "By purchasing official virtue certificates from financial institutions"
+        }
+      },
+      "explanation": {
+        "om": "Amalli gaariin akka ogummaatti shaakalaan, guyyaa guyyaan hojjechuufi namoota gaarii fakkeenya godhachuun gabbata.",
+        "am": "በጎ ምግባር በልምምድ የሚዳብር ባህሪ ነው። መልካም ስራዎችን ደጋግሞ በመስራትና መልካም ሰዎችን በመምሰል በሂደት የሚገነባ እንጂ በተፈጥሮ ብቻ ዝም ብሎ የሚገኝ አይደለም።",
+        "en": "Aristotle taught that moral virtues are not born within us automatically. They are acquired like a craft or skill—through repeated action, consistent daily practice, and imitating upright role models until good actions become second nature."
+      },
+      "question": {
+        "en": "According to classical philosophers such as Aristotle, how does a person acquire moral virtues?",
+        "om": "Akka falaasama Aristootilitti, namni amala gaarii akkamitti horachuu danda'a?",
+        "am": "እንደ አርስቶትል ያሉ ጥንታዊ ፈላስፎች አስተምህሮ፣ አንድ ሰው በጎ ምግባራትን የሚያገኘው በምን መንገድ ነው?"
+      },
+      "correctAnswer": "A",
+      "tier": "Tier 3"
+    },
+    {
+      "options": {
+        "C": {
+          "am": "ትምህርት ቤቶች የቤት ስራ እንዲያበዙ ያደርጋል",
+          "om": "Manneen barnootaa hojii manaa akka baay'isan godha",
+          "en": "It forces schools to increase homework assignments for students"
+        },
+        "B": {
+          "am": "የህዝብ ውሳኔን ለሙሰኞች በመተው የመንግስትን ተጠያቂነት ያጠፋል",
+          "om": "Murtee uummataa namoota malaammaltootaaf dhiisuun itti-gaafatamummaa balleessa",
+          "en": "It leaves public decisions to corrupt individuals and eliminates accountability"
+        },
+        "A": {
+          "en": "It encourages too many citizens to run for parliamentary office",
+          "om": "Lammiileen hedduun paarlaamaaf akka dorgoman taasisa",
+          "am": "በጣም ብዙ ዜጎች ለፓርላማ እንዲወዳደሩ ያደርጋል"
+        },
+        "D": {
+          "en": "It causes national tax revenues to double overnight",
+          "om": "Galii gibira biyyaa battalatti dachaan dabala",
+          "am": "የሀገሪቱን የግብር ገቢ በአንድ ጀምበር በእጥፍ ያሳድጋል"
+        }
+      },
+      "id": 30,
+      "tier": "Tier 3",
+      "explanation": {
+        "en": "When citizens become indifferent and stop participating in public affairs, corrupt officials face no oversight or accountability. Democracy requires an engaged, vigilant public to protect civil liberties and ensure fair governance.",
+        "am": "ህዝቡ ሀገራዊና አካባቢያዊ ጉዳዮች ሲያመልጡት ዝም ካለ፣ ስልጣን ላይ ያሉ አካላት ያለተጠያቂነት እንዲሰሩና ሙስና እንዲስፋፋ በር ይከፍታል።",
+        "om": "Uummanni yoo dantaa dhabe, namoonni malaammaltoonni to'annaa tokko malee qabeenya uummataa barbadeessu."
+      },
+      "correctAnswer": "B",
+      "question": {
+        "om": "Lammiileen dhimma biyyaa irratti dantaa dhabuun (Civic Apathy) dimokiraasii akkamitti miidha?",
+        "am": "የዜጎች ቸልተኝነትና በህዝባዊ ጉዳዮች ላይ አለመሳተፍ (Civic Apathy) ዲሞክራሲን እንዴት ይጎዳል?",
+        "en": "How does widespread civic apathy (indifference) directly undermine a democratic society?"
+      }
+    }
+  ]
+}

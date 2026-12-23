@@ -1,0 +1,1669 @@
+{
+  "ch-1795669241208-4": [
+    {
+      "question": {
+        "am": "In descriptive writing, an open market that is crowded, energetic, and full of noisy commercial activity is best described as:",
+        "om": "In descriptive writing, an open market that is crowded, energetic, and full of noisy commercial activity is best described as:",
+        "en": "In descriptive writing, an open market that is crowded, energetic, and full of noisy commercial activity is best described as:"
+      },
+      "id": 1,
+      "correctAnswer": "A",
+      "explanation": {
+        "om": "The adjective \"bustling\" describes a place that is full of lively movement, crowds, and continuous energetic activity. \"Settled\" means permanently established, \"hopeless\" means without promise, and \"impure\" means contaminated.",
+        "am": "The adjective \"bustling\" describes a place that is full of lively movement, crowds, and continuous energetic activity. \"Settled\" means permanently established, \"hopeless\" means without promise, and \"impure\" means contaminated.",
+        "en": "The adjective \"bustling\" describes a place that is full of lively movement, crowds, and continuous energetic activity. \"Settled\" means permanently established, \"hopeless\" means without promise, and \"impure\" means contaminated."
+      },
+      "tier": "Tier 1",
+      "options": {
+        "D": {
+          "om": "impure",
+          "am": "impure",
+          "en": "impure"
+        },
+        "A": {
+          "en": "bustling",
+          "om": "bustling",
+          "am": "bustling"
+        },
+        "B": {
+          "om": "settled",
+          "am": "settled",
+          "en": "settled"
+        },
+        "C": {
+          "en": "hopeless",
+          "om": "hopeless",
+          "am": "hopeless"
+        }
+      }
+    },
+    {
+      "correctAnswer": "C",
+      "tier": "Tier 1",
+      "explanation": {
+        "om": "The subject \"the municipal health inspector\" is third-person singular (he/she). In the Simple Present Tense, third-person singular verbs must take the inflectional suffix \"-s\" or \"-es\" (visits).",
+        "am": "The subject \"the municipal health inspector\" is third-person singular (he/she). In the Simple Present Tense, third-person singular verbs must take the inflectional suffix \"-s\" or \"-es\" (visits).",
+        "en": "The subject \"the municipal health inspector\" is third-person singular (he/she). In the Simple Present Tense, third-person singular verbs must take the inflectional suffix \"-s\" or \"-es\" (visits)."
+      },
+      "options": {
+        "B": {
+          "am": "visiting",
+          "om": "visiting",
+          "en": "visiting"
+        },
+        "C": {
+          "om": "visits",
+          "am": "visits",
+          "en": "visits"
+        },
+        "D": {
+          "am": "are visiting",
+          "om": "are visiting",
+          "en": "are visiting"
+        },
+        "A": {
+          "om": "visit",
+          "am": "visit",
+          "en": "visit"
+        }
+      },
+      "id": 2,
+      "question": {
+        "om": "Complete the sentence with the correct Simple Present form: \"The municipal health inspector ________ local food stores every Friday.\"",
+        "am": "Complete the sentence with the correct Simple Present form: \"The municipal health inspector ________ local food stores every Friday.\"",
+        "en": "Complete the sentence with the correct Simple Present form: \"The municipal health inspector ________ local food stores every Friday.\""
+      }
+    },
+    {
+      "id": 3,
+      "tier": "Tier 1",
+      "explanation": {
+        "en": "In standard spoken English, auxiliary-initial (Yes/No) questions take a rising intonation contour (↗) at the end to invite confirmation or denial from the listener.",
+        "om": "In standard spoken English, auxiliary-initial (Yes/No) questions take a rising intonation contour (↗) at the end to invite confirmation or denial from the listener.",
+        "am": "In standard spoken English, auxiliary-initial (Yes/No) questions take a rising intonation contour (↗) at the end to invite confirmation or denial from the listener."
+      },
+      "question": {
+        "am": "Which terminal pitch movement should a speaker use when asking a standard Yes/No question such as: \"Do you own a domestic garden?\"",
+        "om": "Which terminal pitch movement should a speaker use when asking a standard Yes/No question such as: \"Do you own a domestic garden?\"",
+        "en": "Which terminal pitch movement should a speaker use when asking a standard Yes/No question such as: \"Do you own a domestic garden?\""
+      },
+      "options": {
+        "D": {
+          "en": "Rising intonation (↗)",
+          "am": "Rising intonation (↗)",
+          "om": "Rising intonation (↗)"
+        },
+        "A": {
+          "en": "Steady level tone (→)",
+          "om": "Steady level tone (→)",
+          "am": "Steady level tone (→)"
+        },
+        "B": {
+          "om": "Whispered tone (—)",
+          "am": "Whispered tone (—)",
+          "en": "Whispered tone (—)"
+        },
+        "C": {
+          "om": "Falling intonation (↘)",
+          "am": "Falling intonation (↘)",
+          "en": "Falling intonation (↘)"
+        }
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "tier": "Tier 1",
+      "explanation": {
+        "om": "\"Adulterated\" means made impure, substandard, or tainted by deliberately adding inferior, foreign, or harmful ingredients.",
+        "am": "\"Adulterated\" means made impure, substandard, or tainted by deliberately adding inferior, foreign, or harmful ingredients.",
+        "en": "\"Adulterated\" means made impure, substandard, or tainted by deliberately adding inferior, foreign, or harmful ingredients."
+      },
+      "options": {
+        "A": {
+          "en": "precious",
+          "om": "precious",
+          "am": "precious"
+        },
+        "D": {
+          "om": "pleasant",
+          "am": "pleasant",
+          "en": "pleasant"
+        },
+        "C": {
+          "en": "settled",
+          "am": "settled",
+          "om": "settled"
+        },
+        "B": {
+          "am": "adulterated",
+          "om": "adulterated",
+          "en": "adulterated"
+        }
+      },
+      "question": {
+        "om": "When food suppliers illegally mix cheap, inferior substances into pure edible oil to make dishonest profits, the oil becomes:",
+        "am": "When food suppliers illegally mix cheap, inferior substances into pure edible oil to make dishonest profits, the oil becomes:",
+        "en": "When food suppliers illegally mix cheap, inferior substances into pure edible oil to make dishonest profits, the oil becomes:"
+      },
+      "correctAnswer": "B",
+      "id": 4
+    },
+    {
+      "question": {
+        "en": "Choose the correct tag question for the statement: \"The public library is open today, ________?\"",
+        "am": "Choose the correct tag question for the statement: \"The public library is open today, ________?\"",
+        "om": "Choose the correct tag question for the statement: \"The public library is open today, ________?\""
+      },
+      "correctAnswer": "A",
+      "id": 5,
+      "tier": "Tier 1",
+      "explanation": {
+        "en": "The statement is affirmative and uses the auxiliary verb \"is\" with the neuter subject \"the public library\" (it). Following the rule of polarity reversal, the tag must be negative: \"isn't it?\"",
+        "om": "The statement is affirmative and uses the auxiliary verb \"is\" with the neuter subject \"the public library\" (it). Following the rule of polarity reversal, the tag must be negative: \"isn't it?\"",
+        "am": "The statement is affirmative and uses the auxiliary verb \"is\" with the neuter subject \"the public library\" (it). Following the rule of polarity reversal, the tag must be negative: \"isn't it?\""
+      },
+      "options": {
+        "A": {
+          "en": "isn't it?",
+          "om": "isn't it?",
+          "am": "isn't it?"
+        },
+        "D": {
+          "en": "hasn't it?",
+          "am": "hasn't it?",
+          "om": "hasn't it?"
+        },
+        "C": {
+          "om": "doesn't it?",
+          "am": "doesn't it?",
+          "en": "doesn't it?"
+        },
+        "B": {
+          "en": "is it?",
+          "om": "is it?",
+          "am": "is it?"
+        }
+      }
+    },
+    {
+      "id": 6,
+      "tier": "Tier 1",
+      "explanation": {
+        "om": "\"Back up\" in computing means to make a copy of digital data. \"Back away\" means to retreat physically, and \"back down\" means to concede in an argument.",
+        "am": "\"Back up\" in computing means to make a copy of digital data. \"Back away\" means to retreat physically, and \"back down\" means to concede in an argument.",
+        "en": "\"Back up\" in computing means to make a copy of digital data. \"Back away\" means to retreat physically, and \"back down\" means to concede in an argument."
+      },
+      "correctAnswer": "C",
+      "options": {
+        "B": {
+          "en": "back down",
+          "am": "back down",
+          "om": "back down"
+        },
+        "C": {
+          "en": "back up",
+          "om": "back up",
+          "am": "back up"
+        },
+        "D": {
+          "en": "act out",
+          "om": "act out",
+          "am": "act out"
+        },
+        "A": {
+          "en": "back away",
+          "om": "back away",
+          "am": "back away"
+        }
+      },
+      "question": {
+        "am": "Which phrasal verb means to create a duplicate copy of important computer files to prevent data loss?",
+        "om": "Which phrasal verb means to create a duplicate copy of important computer files to prevent data loss?",
+        "en": "Which phrasal verb means to create a duplicate copy of important computer files to prevent data loss?"
+      }
+    },
+    {
+      "options": {
+        "A": {
+          "en": "When",
+          "am": "When",
+          "om": "When"
+        },
+        "D": {
+          "om": "Where",
+          "am": "Where",
+          "en": "Where"
+        },
+        "C": {
+          "en": "Who",
+          "om": "Who",
+          "am": "Who"
+        },
+        "B": {
+          "am": "Why",
+          "om": "Why",
+          "en": "Why"
+        }
+      },
+      "explanation": {
+        "am": "\"Where\" is the interrogative pronoun used specifically to target spatial positions, geographical sites, and destinations.",
+        "om": "\"Where\" is the interrogative pronoun used specifically to target spatial positions, geographical sites, and destinations.",
+        "en": "\"Where\" is the interrogative pronoun used specifically to target spatial positions, geographical sites, and destinations."
+      },
+      "id": 7,
+      "question": {
+        "am": "Which interrogative word is used to inquire about a physical location or geographical place?",
+        "om": "Which interrogative word is used to inquire about a physical location or geographical place?",
+        "en": "Which interrogative word is used to inquire about a physical location or geographical place?"
+      },
+      "correctAnswer": "D",
+      "tier": "Tier 1"
+    },
+    {
+      "correctAnswer": "B",
+      "options": {
+        "A": {
+          "en": "plays",
+          "am": "plays",
+          "om": "plays"
+        },
+        "D": {
+          "om": "play",
+          "am": "play",
+          "en": "play"
+        },
+        "C": {
+          "en": "is playing",
+          "am": "is playing",
+          "om": "is playing"
+        },
+        "B": {
+          "en": "are playing",
+          "om": "are playing",
+          "am": "are playing"
+        }
+      },
+      "tier": "Tier 1",
+      "question": {
+        "om": "Complete the sentence using the Present Continuous Tense: \"Look at those teenagers! They ________ soccer on the community pitch right now.\"",
+        "am": "Complete the sentence using the Present Continuous Tense: \"Look at those teenagers! They ________ soccer on the community pitch right now.\"",
+        "en": "Complete the sentence using the Present Continuous Tense: \"Look at those teenagers! They ________ soccer on the community pitch right now.\""
+      },
+      "explanation": {
+        "en": "The plural subject \"They\" takes the auxiliary \"are,\" followed by the present participle (playing), forming \"are playing\" for an action occurring right now.",
+        "om": "The plural subject \"They\" takes the auxiliary \"are,\" followed by the present participle (playing), forming \"are playing\" for an action occurring right now.",
+        "am": "The plural subject \"They\" takes the auxiliary \"are,\" followed by the present participle (playing), forming \"are playing\" for an action occurring right now."
+      },
+      "id": 8
+    },
+    {
+      "correctAnswer": "A",
+      "tier": "Tier 1",
+      "options": {
+        "D": {
+          "am": "physical exercise performed in an athletic stadium",
+          "om": "physical exercise performed in an athletic stadium",
+          "en": "physical exercise performed in an athletic stadium"
+        },
+        "A": {
+          "en": "a tranquil state of calm free from noise and disturbance",
+          "om": "a tranquil state of calm free from noise and disturbance",
+          "am": "a tranquil state of calm free from noise and disturbance"
+        },
+        "B": {
+          "en": "the speed of automotive transport on a highway",
+          "om": "the speed of automotive transport on a highway",
+          "am": "the speed of automotive transport on a highway"
+        },
+        "C": {
+          "am": "the amount of money spent on rental housing",
+          "om": "the amount of money spent on rental housing",
+          "en": "the amount of money spent on rental housing"
+        }
+      },
+      "id": 9,
+      "explanation": {
+        "am": "\"Peace and quiet\" is a binomial idiom describing calm, tranquility, and complete freedom from stressful noise or disruption.",
+        "om": "\"Peace and quiet\" is a binomial idiom describing calm, tranquility, and complete freedom from stressful noise or disruption.",
+        "en": "\"Peace and quiet\" is a binomial idiom describing calm, tranquility, and complete freedom from stressful noise or disruption."
+      },
+      "question": {
+        "om": "The idiomatic phrase \"peace and quiet\" refers to:",
+        "am": "The idiomatic phrase \"peace and quiet\" refers to:",
+        "en": "The idiomatic phrase \"peace and quiet\" refers to:"
+      }
+    },
+    {
+      "id": 10,
+      "explanation": {
+        "am": "In English, short answers to polar questions repeat the auxiliary verb used in the question (\"Do you...?\"). The correct affirmative short answer is \"Yes, I do.\"",
+        "om": "In English, short answers to polar questions repeat the auxiliary verb used in the question (\"Do you...?\"). The correct affirmative short answer is \"Yes, I do.\"",
+        "en": "In English, short answers to polar questions repeat the auxiliary verb used in the question (\"Do you...?\"). The correct affirmative short answer is \"Yes, I do.\""
+      },
+      "question": {
+        "am": "Select the correct natural short response to the question: \"Do you enjoy living in an urban apartment?\"",
+        "om": "Select the correct natural short response to the question: \"Do you enjoy living in an urban apartment?\"",
+        "en": "Select the correct natural short response to the question: \"Do you enjoy living in an urban apartment?\""
+      },
+      "options": {
+        "B": {
+          "en": "Yes, I enjoy.",
+          "om": "Yes, I enjoy.",
+          "am": "Yes, I enjoy."
+        },
+        "C": {
+          "en": "Yes, I do.",
+          "am": "Yes, I do.",
+          "om": "Yes, I do."
+        },
+        "D": {
+          "am": "Yes, I like.",
+          "om": "Yes, I like.",
+          "en": "Yes, I like."
+        },
+        "A": {
+          "am": "Yes, I am.",
+          "om": "Yes, I am.",
+          "en": "Yes, I am."
+        }
+      },
+      "correctAnswer": "C",
+      "tier": "Tier 1"
+    },
+    {
+      "tier": "Tier 1",
+      "explanation": {
+        "en": "The phrasal verb \"act out\" means to represent or perform an event, idea, or story through physical actions and dramatic gestures.",
+        "am": "The phrasal verb \"act out\" means to represent or perform an event, idea, or story through physical actions and dramatic gestures.",
+        "om": "The phrasal verb \"act out\" means to represent or perform an event, idea, or story through physical actions and dramatic gestures."
+      },
+      "correctAnswer": "D",
+      "id": 11,
+      "question": {
+        "am": "When students perform a written narrative on stage using physical movements, gestures, and dialogue, they:",
+        "om": "When students perform a written narrative on stage using physical movements, gestures, and dialogue, they:",
+        "en": "When students perform a written narrative on stage using physical movements, gestures, and dialogue, they:"
+      },
+      "options": {
+        "A": {
+          "om": "act up",
+          "am": "act up",
+          "en": "act up"
+        },
+        "D": {
+          "om": "act out the story",
+          "am": "act out the story",
+          "en": "act out the story"
+        },
+        "C": {
+          "en": "add up",
+          "om": "add up",
+          "am": "add up"
+        },
+        "B": {
+          "am": "act on",
+          "om": "act on",
+          "en": "act on"
+        }
+      }
+    },
+    {
+      "options": {
+        "B": {
+          "en": "does not drink",
+          "om": "does not drink",
+          "am": "does not drink"
+        },
+        "C": {
+          "am": "is not drink",
+          "om": "is not drink",
+          "en": "is not drink"
+        },
+        "D": {
+          "en": "not drinks",
+          "am": "not drinks",
+          "om": "not drinks"
+        },
+        "A": {
+          "en": "do not drink",
+          "om": "do not drink",
+          "am": "do not drink"
+        }
+      },
+      "tier": "Tier 1",
+      "question": {
+        "om": "Complete the negative Simple Present statement: \"He ________ coffee in the evening because it keeps him awake.\"",
+        "am": "Complete the negative Simple Present statement: \"He ________ coffee in the evening because it keeps him awake.\"",
+        "en": "Complete the negative Simple Present statement: \"He ________ coffee in the evening because it keeps him awake.\""
+      },
+      "id": 12,
+      "explanation": {
+        "en": "For third-person singular subjects (He, She, It), the negative Simple Present is constructed using \"does not (doesn't) + base verb\" (does not drink).",
+        "am": "For third-person singular subjects (He, She, It), the negative Simple Present is constructed using \"does not (doesn't) + base verb\" (does not drink).",
+        "om": "For third-person singular subjects (He, She, It), the negative Simple Present is constructed using \"does not (doesn't) + base verb\" (does not drink)."
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "explanation": {
+        "en": "\"Because\" is a subordinating conjunction of cause and reason that explains why the speaker prefers countryside living.",
+        "om": "\"Because\" is a subordinating conjunction of cause and reason that explains why the speaker prefers countryside living.",
+        "am": "\"Because\" is a subordinating conjunction of cause and reason that explains why the speaker prefers countryside living."
+      },
+      "id": 13,
+      "correctAnswer": "A",
+      "question": {
+        "om": "\"I prefer countryside living ________ the natural scenery is beautiful and the air is pure.\" Which linking word completes this sentence?",
+        "am": "\"I prefer countryside living ________ the natural scenery is beautiful and the air is pure.\" Which linking word completes this sentence?",
+        "en": "\"I prefer countryside living ________ the natural scenery is beautiful and the air is pure.\" Which linking word completes this sentence?"
+      },
+      "tier": "Tier 1",
+      "options": {
+        "C": {
+          "en": "but",
+          "am": "but",
+          "om": "but"
+        },
+        "B": {
+          "en": "although",
+          "om": "although",
+          "am": "although"
+        },
+        "A": {
+          "om": "because",
+          "am": "because",
+          "en": "because"
+        },
+        "D": {
+          "en": "however",
+          "om": "however",
+          "am": "however"
+        }
+      }
+    },
+    {
+      "options": {
+        "B": {
+          "om": "don't you?",
+          "am": "don't you?",
+          "en": "don't you?"
+        },
+        "C": {
+          "en": "do you?",
+          "om": "do you?",
+          "am": "do you?"
+        },
+        "D": {
+          "am": "did you?",
+          "om": "did you?",
+          "en": "did you?"
+        },
+        "A": {
+          "am": "aren't you?",
+          "om": "aren't you?",
+          "en": "aren't you?"
+        }
+      },
+      "correctAnswer": "C",
+      "explanation": {
+        "am": "The statement is negative (\"don't like\") with the auxiliary \"do.\" The tag question must be affirmative: \"do you?\"",
+        "om": "The statement is negative (\"don't like\") with the auxiliary \"do.\" The tag question must be affirmative: \"do you?\"",
+        "en": "The statement is negative (\"don't like\") with the auxiliary \"do.\" The tag question must be affirmative: \"do you?\""
+      },
+      "tier": "Tier 1",
+      "id": 14,
+      "question": {
+        "am": "Supply the correct tag question: \"You don't like crowded markets, ________?\"",
+        "om": "Supply the correct tag question: \"You don't like crowded markets, ________?\"",
+        "en": "Supply the correct tag question: \"You don't like crowded markets, ________?\""
+      }
+    },
+    {
+      "correctAnswer": "D",
+      "tier": "Tier 1",
+      "explanation": {
+        "am": "To \"reside\" means to have one's permanent home or principal residence in a specified place.",
+        "om": "To \"reside\" means to have one's permanent home or principal residence in a specified place.",
+        "en": "To \"reside\" means to have one's permanent home or principal residence in a specified place."
+      },
+      "options": {
+        "D": {
+          "en": "live or dwell",
+          "om": "live or dwell",
+          "am": "live or dwell"
+        },
+        "A": {
+          "en": "travel",
+          "om": "travel",
+          "am": "travel"
+        },
+        "B": {
+          "om": "construct",
+          "am": "construct",
+          "en": "construct"
+        },
+        "C": {
+          "en": "trade",
+          "om": "trade",
+          "am": "trade"
+        }
+      },
+      "question": {
+        "en": "The formal verb \"reside\" is closest in meaning to:",
+        "am": "The formal verb \"reside\" is closest in meaning to:",
+        "om": "The formal verb \"reside\" is closest in meaning to:"
+      },
+      "id": 15
+    },
+    {
+      "options": {
+        "C": {
+          "om": "aren't I?",
+          "am": "aren't I?",
+          "en": "aren't I?"
+        },
+        "B": {
+          "en": "amn't I?",
+          "om": "amn't I?",
+          "am": "amn't I?"
+        },
+        "A": {
+          "om": "am I?",
+          "am": "am I?",
+          "en": "am I?"
+        },
+        "D": {
+          "en": "don't I?",
+          "om": "don't I?",
+          "am": "don't I?"
+        }
+      },
+      "question": {
+        "en": "Choose the correct tag question for the first-person statement: \"I am the appointed class representative for the environmental project, ________?\"",
+        "om": "Choose the correct tag question for the first-person statement: \"I am the appointed class representative for the environmental project, ________?\"",
+        "am": "Choose the correct tag question for the first-person statement: \"I am the appointed class representative for the environmental project, ________?\""
+      },
+      "id": 16,
+      "explanation": {
+        "om": "In standard English, the contracted negative tag for \"I am\" is the irregular form \"aren't I?\" because \"amn't I\" does not exist in standard grammar.",
+        "am": "In standard English, the contracted negative tag for \"I am\" is the irregular form \"aren't I?\" because \"amn't I\" does not exist in standard grammar.",
+        "en": "In standard English, the contracted negative tag for \"I am\" is the irregular form \"aren't I?\" because \"amn't I\" does not exist in standard grammar."
+      },
+      "correctAnswer": "C",
+      "tier": "Tier 2"
+    },
+    {
+      "options": {
+        "C": {
+          "en": "act up",
+          "om": "act up",
+          "am": "act up"
+        },
+        "B": {
+          "en": "allow of",
+          "am": "allow of",
+          "om": "allow of"
+        },
+        "A": {
+          "en": "allow for",
+          "am": "allow for",
+          "om": "allow for"
+        },
+        "D": {
+          "en": "add on",
+          "am": "add on",
+          "om": "add on"
+        }
+      },
+      "explanation": {
+        "en": "The phrasal verb \"allow for\" means to take into consideration, plan for, or factor in potential future difficulties or delays.",
+        "am": "The phrasal verb \"allow for\" means to take into consideration, plan for, or factor in potential future difficulties or delays.",
+        "om": "The phrasal verb \"allow for\" means to take into consideration, plan for, or factor in potential future difficulties or delays."
+      },
+      "correctAnswer": "A",
+      "tier": "Tier 2",
+      "question": {
+        "om": "\"When planning a trip across the capital during peak rush hours, commuters must ________ severe transit delays.\"",
+        "am": "\"When planning a trip across the capital during peak rush hours, commuters must ________ severe transit delays.\"",
+        "en": "\"When planning a trip across the capital during peak rush hours, commuters must ________ severe transit delays.\""
+      },
+      "id": 17
+    },
+    {
+      "id": 18,
+      "options": {
+        "C": {
+          "om": "Farmers cultivate sometimes vegetables near the river.",
+          "am": "Farmers cultivate sometimes vegetables near the river.",
+          "en": "Farmers cultivate sometimes vegetables near the river."
+        },
+        "B": {
+          "om": "Urban commuters frequently encounter long transport queues.",
+          "am": "Urban commuters frequently encounter long transport queues.",
+          "en": "Urban commuters frequently encounter long transport queues."
+        },
+        "A": {
+          "am": "The municipal tap water usually is clean.",
+          "om": "The municipal tap water usually is clean.",
+          "en": "The municipal tap water usually is clean."
+        },
+        "D": {
+          "en": "We visit always our relatives during the harvest festival.",
+          "om": "We visit always our relatives during the harvest festival.",
+          "am": "We visit always our relatives during the harvest festival."
+        }
+      },
+      "correctAnswer": "B",
+      "question": {
+        "am": "Which sentence demonstrates the CORRECT word order for an adverb of frequency?",
+        "om": "Which sentence demonstrates the CORRECT word order for an adverb of frequency?",
+        "en": "Which sentence demonstrates the CORRECT word order for an adverb of frequency?"
+      },
+      "explanation": {
+        "en": "Adverbs of frequency (frequently, usually, always, sometimes) must be placed directly before the main lexical verb (frequently encounter), or immediately after the verb to be.",
+        "am": "Adverbs of frequency (frequently, usually, always, sometimes) must be placed directly before the main lexical verb (frequently encounter), or immediately after the verb to be.",
+        "om": "Adverbs of frequency (frequently, usually, always, sometimes) must be placed directly before the main lexical verb (frequently encounter), or immediately after the verb to be."
+      },
+      "tier": "Tier 2"
+    },
+    {
+      "question": {
+        "en": "Complete the question targeting a countable quantity: \"________ public health clinics are there in your sub-city?\"",
+        "om": "Complete the question targeting a countable quantity: \"________ public health clinics are there in your sub-city?\"",
+        "am": "Complete the question targeting a countable quantity: \"________ public health clinics are there in your sub-city?\""
+      },
+      "tier": "Tier 2",
+      "explanation": {
+        "en": "\"How many\" is used to ask questions about plural countable nouns (public health clinics), whereas \"how much\" is used for uncountable quantities or costs.",
+        "om": "\"How many\" is used to ask questions about plural countable nouns (public health clinics), whereas \"how much\" is used for uncountable quantities or costs.",
+        "am": "\"How many\" is used to ask questions about plural countable nouns (public health clinics), whereas \"how much\" is used for uncountable quantities or costs."
+      },
+      "correctAnswer": "D",
+      "id": 19,
+      "options": {
+        "A": {
+          "en": "How much",
+          "am": "How much",
+          "om": "How much"
+        },
+        "D": {
+          "en": "How many",
+          "am": "How many",
+          "om": "How many"
+        },
+        "C": {
+          "en": "How far",
+          "om": "How far",
+          "am": "How far"
+        },
+        "B": {
+          "en": "How long",
+          "am": "How long",
+          "om": "How long"
+        }
+      }
+    },
+    {
+      "question": {
+        "en": "In which of the following sentences is the Present Continuous Tense used to express a PRE-ARRANGED FUTURE PLAN?",
+        "am": "In which of the following sentences is the Present Continuous Tense used to express a PRE-ARRANGED FUTURE PLAN?",
+        "om": "In which of the following sentences is the Present Continuous Tense used to express a PRE-ARRANGED FUTURE PLAN?"
+      },
+      "options": {
+        "A": {
+          "en": "Listen! The town crier is speaking in the village square.",
+          "om": "Listen! The town crier is speaking in the village square.",
+          "am": "Listen! The town crier is speaking in the village square."
+        },
+        "D": {
+          "en": "She is reading an interesting chapter on rural migration right now.",
+          "om": "She is reading an interesting chapter on rural migration right now.",
+          "am": "She is reading an interesting chapter on rural migration right now."
+        },
+        "C": {
+          "am": "Water boils at 100 degrees Celsius at sea level.",
+          "om": "Water boils at 100 degrees Celsius at sea level.",
+          "en": "Water boils at 100 degrees Celsius at sea level."
+        },
+        "B": {
+          "am": "The regional agricultural delegation is arriving tomorrow morning at 9:00 a.m.",
+          "om": "The regional agricultural delegation is arriving tomorrow morning at 9:00 a.m.",
+          "en": "The regional agricultural delegation is arriving tomorrow morning at 9:00 a.m."
+        }
+      },
+      "correctAnswer": "B",
+      "id": 20,
+      "tier": "Tier 2",
+      "explanation": {
+        "en": "In sentence B, \"is arriving\" is paired with a specific future time marker (\"tomorrow morning at 9:00 a.m.\") to describe a fixed, planned personal arrangement. Sentences A and D describe actions happening right now, while C expresses a scientific fact.",
+        "am": "In sentence B, \"is arriving\" is paired with a specific future time marker (\"tomorrow morning at 9:00 a.m.\") to describe a fixed, planned personal arrangement. Sentences A and D describe actions happening right now, while C expresses a scientific fact.",
+        "om": "In sentence B, \"is arriving\" is paired with a specific future time marker (\"tomorrow morning at 9:00 a.m.\") to describe a fixed, planned personal arrangement. Sentences A and D describe actions happening right now, while C expresses a scientific fact."
+      }
+    },
+    {
+      "tier": "Tier 2",
+      "options": {
+        "D": {
+          "en": "a strict municipal law",
+          "om": "a strict municipal law",
+          "am": "a strict municipal law"
+        },
+        "A": {
+          "am": "an immense abundance or large quantity",
+          "om": "an immense abundance or large quantity",
+          "en": "an immense abundance or large quantity"
+        },
+        "B": {
+          "am": "an expensive entrance fee",
+          "om": "an expensive entrance fee",
+          "en": "an expensive entrance fee"
+        },
+        "C": {
+          "am": "a dangerous and unhygienic condition",
+          "om": "a dangerous and unhygienic condition",
+          "en": "a dangerous and unhygienic condition"
+        }
+      },
+      "correctAnswer": "A",
+      "question": {
+        "en": "The informal noun \"oodles\" in the phrase \"oodles of recreational activities\" means:",
+        "am": "The informal noun \"oodles\" in the phrase \"oodles of recreational activities\" means:",
+        "om": "The informal noun \"oodles\" in the phrase \"oodles of recreational activities\" means:"
+      },
+      "id": 21,
+      "explanation": {
+        "en": "\"Oodles\" is an informal term meaning a very large amount or plentiful supply of something enjoyable.",
+        "om": "\"Oodles\" is an informal term meaning a very large amount or plentiful supply of something enjoyable.",
+        "am": "\"Oodles\" is an informal term meaning a very large amount or plentiful supply of something enjoyable."
+      }
+    },
+    {
+      "options": {
+        "A": {
+          "en": "At present, the agronomist is knowing the cause of the crop failure.",
+          "am": "At present, the agronomist is knowing the cause of the crop failure.",
+          "om": "At present, the agronomist is knowing the cause of the crop failure."
+        },
+        "D": {
+          "om": "The local committee is believing that clean water is a human right.",
+          "am": "The local committee is believing that clean water is a human right.",
+          "en": "The local committee is believing that clean water is a human right."
+        },
+        "C": {
+          "en": "Even in noisy environments, I understand the importance of forest preservation.",
+          "om": "Even in noisy environments, I understand the importance of forest preservation.",
+          "am": "Even in noisy environments, I understand the importance of forest preservation."
+        },
+        "B": {
+          "om": "The students are understanding the grammar rules right now.",
+          "am": "The students are understanding the grammar rules right now.",
+          "en": "The students are understanding the grammar rules right now."
+        }
+      },
+      "id": 22,
+      "correctAnswer": "C",
+      "question": {
+        "om": "Identify the grammatically correct sentence containing a stative verb of cognition:",
+        "am": "Identify the grammatically correct sentence containing a stative verb of cognition:",
+        "en": "Identify the grammatically correct sentence containing a stative verb of cognition:"
+      },
+      "explanation": {
+        "en": "\"Understand\" is a stative verb expressing a cognitive state. Stative verbs (know, understand, believe, remember) reject the continuous (-ing) aspect and take the Simple Present tense in standard English.",
+        "om": "\"Understand\" is a stative verb expressing a cognitive state. Stative verbs (know, understand, believe, remember) reject the continuous (-ing) aspect and take the Simple Present tense in standard English.",
+        "am": "\"Understand\" is a stative verb expressing a cognitive state. Stative verbs (know, understand, believe, remember) reject the continuous (-ing) aspect and take the Simple Present tense in standard English."
+      },
+      "tier": "Tier 2"
+    },
+    {
+      "id": 23,
+      "tier": "Tier 2",
+      "question": {
+        "om": "In the sentence: \"The suspect's explanation of where he spent the money does not add up,\" the phrasal verb \"add up\" means:",
+        "am": "In the sentence: \"The suspect's explanation of where he spent the money does not add up,\" the phrasal verb \"add up\" means:",
+        "en": "In the sentence: \"The suspect's explanation of where he spent the money does not add up,\" the phrasal verb \"add up\" means:"
+      },
+      "options": {
+        "B": {
+          "en": "to deposit money in a bank account",
+          "am": "to deposit money in a bank account",
+          "om": "to deposit money in a bank account"
+        },
+        "C": {
+          "om": "to increase in physical height",
+          "am": "to increase in physical height",
+          "en": "to increase in physical height"
+        },
+        "D": {
+          "am": "to seem logical, consistent, or plausible",
+          "om": "to seem logical, consistent, or plausible",
+          "en": "to seem logical, consistent, or plausible"
+        },
+        "A": {
+          "om": "to calculate a column of figures",
+          "am": "to calculate a column of figures",
+          "en": "to calculate a column of figures"
+        }
+      },
+      "correctAnswer": "D",
+      "explanation": {
+        "am": "Used figuratively in negative constructions, \"add up\" means to make sense or appear reasonable and logical.",
+        "om": "Used figuratively in negative constructions, \"add up\" means to make sense or appear reasonable and logical.",
+        "en": "Used figuratively in negative constructions, \"add up\" means to make sense or appear reasonable and logical."
+      }
+    },
+    {
+      "id": 24,
+      "question": {
+        "en": "Select the correct short answer:\n\"Has the municipal council published its annual development budget?\"\n\"No, ________.\"",
+        "om": "Select the correct short answer:\n\"Has the municipal council published its annual development budget?\"\n\"No, ________.\"",
+        "am": "Select the correct short answer:\n\"Has the municipal council published its annual development budget?\"\n\"No, ________.\""
+      },
+      "explanation": {
+        "om": "The question begins with the auxiliary \"Has\" and has a singular institutional subject (\"the municipal council\" = it). The negative short answer must match the auxiliary: \"No, it hasn't.\"",
+        "am": "The question begins with the auxiliary \"Has\" and has a singular institutional subject (\"the municipal council\" = it). The negative short answer must match the auxiliary: \"No, it hasn't.\"",
+        "en": "The question begins with the auxiliary \"Has\" and has a singular institutional subject (\"the municipal council\" = it). The negative short answer must match the auxiliary: \"No, it hasn't.\""
+      },
+      "correctAnswer": "B",
+      "tier": "Tier 2",
+      "options": {
+        "A": {
+          "en": "it didn't",
+          "om": "it didn't",
+          "am": "it didn't"
+        },
+        "D": {
+          "en": "it isn't",
+          "am": "it isn't",
+          "om": "it isn't"
+        },
+        "C": {
+          "om": "they don't",
+          "am": "they don't",
+          "en": "they don't"
+        },
+        "B": {
+          "en": "it hasn't",
+          "om": "it hasn't",
+          "am": "it hasn't"
+        }
+      }
+    },
+    {
+      "id": 25,
+      "question": {
+        "en": "\"Rural villages provide fresh air, spacious plots, and close communal bonds; ________, they offer a very peaceful lifestyle.\" Which transition marker best completes the summary?",
+        "om": "\"Rural villages provide fresh air, spacious plots, and close communal bonds; ________, they offer a very peaceful lifestyle.\" Which transition marker best completes the summary?",
+        "am": "\"Rural villages provide fresh air, spacious plots, and close communal bonds; ________, they offer a very peaceful lifestyle.\" Which transition marker best completes the summary?"
+      },
+      "correctAnswer": "A",
+      "options": {
+        "A": {
+          "en": "Generally",
+          "am": "Generally",
+          "om": "Generally"
+        },
+        "D": {
+          "en": "Whereas",
+          "am": "Whereas",
+          "om": "Whereas"
+        },
+        "C": {
+          "om": "On the other hand",
+          "am": "On the other hand",
+          "en": "On the other hand"
+        },
+        "B": {
+          "om": "However",
+          "am": "However",
+          "en": "However"
+        }
+      },
+      "tier": "Tier 2",
+      "explanation": {
+        "om": "\"Generally\" (or \"on the whole\") introduces a broad synthesis or summary conclusion drawn from previously stated supporting details. \"However,\" \"on the other hand,\" and \"whereas\" indicate contrast.",
+        "am": "\"Generally\" (or \"on the whole\") introduces a broad synthesis or summary conclusion drawn from previously stated supporting details. \"However,\" \"on the other hand,\" and \"whereas\" indicate contrast.",
+        "en": "\"Generally\" (or \"on the whole\") introduces a broad synthesis or summary conclusion drawn from previously stated supporting details. \"However,\" \"on the other hand,\" and \"whereas\" indicate contrast."
+      }
+    },
+    {
+      "id": 26,
+      "options": {
+        "D": {
+          "om": "Have the health workers distributed the water purification tablets?",
+          "am": "Have the health workers distributed the water purification tablets?",
+          "en": "Have the health workers distributed the water purification tablets?"
+        },
+        "A": {
+          "am": "Are you registered for the vocational workshop?",
+          "om": "Are you registered for the vocational workshop?",
+          "en": "Are you registered for the vocational workshop?"
+        },
+        "B": {
+          "en": "Can rural cooperatives build their own grain depots?",
+          "om": "Can rural cooperatives build their own grain depots?",
+          "am": "Can rural cooperatives build their own grain depots?"
+        },
+        "C": {
+          "am": "Why did the artisan relocate to the peripheral district?",
+          "om": "Why did the artisan relocate to the peripheral district?",
+          "en": "Why did the artisan relocate to the peripheral district?"
+        }
+      },
+      "correctAnswer": "C",
+      "tier": "Tier 2",
+      "explanation": {
+        "om": "Option C is an information (Wh-) question beginning with \"Why.\" Wh-questions regularly take a falling intonation contour (↘) in standard neutral speech. Options A, B, and D are polar (Yes/No) questions that take rising intonation (↗).",
+        "am": "Option C is an information (Wh-) question beginning with \"Why.\" Wh-questions regularly take a falling intonation contour (↘) in standard neutral speech. Options A, B, and D are polar (Yes/No) questions that take rising intonation (↗).",
+        "en": "Option C is an information (Wh-) question beginning with \"Why.\" Wh-questions regularly take a falling intonation contour (↘) in standard neutral speech. Options A, B, and D are polar (Yes/No) questions that take rising intonation (↗)."
+      },
+      "question": {
+        "en": "Which of the following spoken questions requires a FALLING intonation contour (↘)?",
+        "om": "Which of the following spoken questions requires a FALLING intonation contour (↘)?",
+        "am": "Which of the following spoken questions requires a FALLING intonation contour (↘)?"
+      }
+    },
+    {
+      "tier": "Tier 2",
+      "correctAnswer": "D",
+      "id": 27,
+      "explanation": {
+        "en": "The statement is negative and contains the modal auxiliary \"shouldn't.\" The tag question must be affirmative and retain the same modal verb: \"should we?\"",
+        "om": "The statement is negative and contains the modal auxiliary \"shouldn't.\" The tag question must be affirmative and retain the same modal verb: \"should we?\"",
+        "am": "The statement is negative and contains the modal auxiliary \"shouldn't.\" The tag question must be affirmative and retain the same modal verb: \"should we?\""
+      },
+      "question": {
+        "om": "Complete the sentence with the appropriate modal tag: \"We shouldn't dump domestic waste near the riverbank, ________?\"",
+        "am": "Complete the sentence with the appropriate modal tag: \"We shouldn't dump domestic waste near the riverbank, ________?\"",
+        "en": "Complete the sentence with the appropriate modal tag: \"We shouldn't dump domestic waste near the riverbank, ________?\""
+      },
+      "options": {
+        "B": {
+          "om": "don't we?",
+          "am": "don't we?",
+          "en": "don't we?"
+        },
+        "C": {
+          "en": "should we not?",
+          "om": "should we not?",
+          "am": "should we not?"
+        },
+        "D": {
+          "en": "should we?",
+          "om": "should we?",
+          "am": "should we?"
+        },
+        "A": {
+          "am": "must we?",
+          "om": "must we?",
+          "en": "must we?"
+        }
+      }
+    },
+    {
+      "tier": "Tier 2",
+      "explanation": {
+        "en": "In this context, \"hopeless\" means extremely poor, ineffective, or disorganized, leaving little hope for satisfactory operation.",
+        "om": "In this context, \"hopeless\" means extremely poor, ineffective, or disorganized, leaving little hope for satisfactory operation.",
+        "am": "In this context, \"hopeless\" means extremely poor, ineffective, or disorganized, leaving little hope for satisfactory operation."
+      },
+      "options": {
+        "C": {
+          "om": "free of charge for all village residents",
+          "am": "free of charge for all village residents",
+          "en": "free of charge for all village residents"
+        },
+        "B": {
+          "en": "terribly inadequate, unreliable, and unlikely to improve soon",
+          "am": "terribly inadequate, unreliable, and unlikely to improve soon",
+          "om": "terribly inadequate, unreliable, and unlikely to improve soon"
+        },
+        "A": {
+          "en": "modern, punctual, and highly efficient",
+          "am": "modern, punctual, and highly efficient",
+          "om": "modern, punctual, and highly efficient"
+        },
+        "D": {
+          "om": "operated exclusively by high-speed trains",
+          "am": "operated exclusively by high-speed trains",
+          "en": "operated exclusively by high-speed trains"
+        }
+      },
+      "correctAnswer": "B",
+      "question": {
+        "en": "Describing rural public transport as \"hopeless\" suggests that the transportation service is:",
+        "om": "Describing rural public transport as \"hopeless\" suggests that the transportation service is:",
+        "am": "Describing rural public transport as \"hopeless\" suggests that the transportation service is:"
+      },
+      "id": 28
+    },
+    {
+      "question": {
+        "am": "\"The laboratory computer began to ________ during the practical examination, freezing every few minutes.\"",
+        "om": "\"The laboratory computer began to ________ during the practical examination, freezing every few minutes.\"",
+        "en": "\"The laboratory computer began to ________ during the practical examination, freezing every few minutes.\""
+      },
+      "explanation": {
+        "en": "\"Act up\" is an intransitive phrasal verb meaning to malfunction, operate erratically, or cause trouble mechanically or electronically.",
+        "om": "\"Act up\" is an intransitive phrasal verb meaning to malfunction, operate erratically, or cause trouble mechanically or electronically.",
+        "am": "\"Act up\" is an intransitive phrasal verb meaning to malfunction, operate erratically, or cause trouble mechanically or electronically."
+      },
+      "tier": "Tier 2",
+      "correctAnswer": "A",
+      "options": {
+        "D": {
+          "en": "add on",
+          "am": "add on",
+          "om": "add on"
+        },
+        "A": {
+          "en": "act up",
+          "om": "act up",
+          "am": "act up"
+        },
+        "B": {
+          "am": "act on",
+          "om": "act on",
+          "en": "act on"
+        },
+        "C": {
+          "om": "back up",
+          "am": "back up",
+          "en": "back up"
+        }
+      },
+      "id": 29
+    },
+    {
+      "correctAnswer": "C",
+      "question": {
+        "om": "\"A metropolitan city offers abundant career opportunities; ________, residents must endure high living costs and chronic traffic congestion.\"",
+        "am": "\"A metropolitan city offers abundant career opportunities; ________, residents must endure high living costs and chronic traffic congestion.\"",
+        "en": "\"A metropolitan city offers abundant career opportunities; ________, residents must endure high living costs and chronic traffic congestion.\""
+      },
+      "id": 30,
+      "options": {
+        "C": {
+          "en": "however",
+          "am": "however",
+          "om": "however"
+        },
+        "B": {
+          "om": "therefore",
+          "am": "therefore",
+          "en": "therefore"
+        },
+        "A": {
+          "en": "consequently",
+          "om": "consequently",
+          "am": "consequently"
+        },
+        "D": {
+          "en": "furthermore",
+          "am": "furthermore",
+          "om": "furthermore"
+        }
+      },
+      "tier": "Tier 2",
+      "explanation": {
+        "am": "The second clause presents an opposing drawback that contrasts with the career opportunities mentioned in the first clause. \"However\" is the appropriate transitional marker of contrast.",
+        "om": "The second clause presents an opposing drawback that contrasts with the career opportunities mentioned in the first clause. \"However\" is the appropriate transitional marker of contrast.",
+        "en": "The second clause presents an opposing drawback that contrasts with the career opportunities mentioned in the first clause. \"However\" is the appropriate transitional marker of contrast."
+      }
+    },
+    {
+      "explanation": {
+        "en": "When a tag question functions as a rhetorical comment or demand for agreement on a known, obvious fact (e.g., \"It's a beautiful afternoon, isn't it?\"), the intonation falls (↘). When the speaker is genuinely uncertain and inquiring, the intonation rises (↗).",
+        "om": "When a tag question functions as a rhetorical comment or demand for agreement on a known, obvious fact (e.g., \"It's a beautiful afternoon, isn't it?\"), the intonation falls (↘). When the speaker is genuinely uncertain and inquiring, the intonation rises (↗).",
+        "am": "When a tag question functions as a rhetorical comment or demand for agreement on a known, obvious fact (e.g., \"It's a beautiful afternoon, isn't it?\"), the intonation falls (↘). When the speaker is genuinely uncertain and inquiring, the intonation rises (↗)."
+      },
+      "options": {
+        "A": {
+          "am": "When the speaker is genuinely uncertain and asking for factual information.",
+          "om": "When the speaker is genuinely uncertain and asking for factual information.",
+          "en": "When the speaker is genuinely uncertain and asking for factual information."
+        },
+        "D": {
+          "om": "When the speaker is stating an obvious shared truth and merely expecting confirmation or agreement.",
+          "am": "When the speaker is stating an obvious shared truth and merely expecting confirmation or agreement.",
+          "en": "When the speaker is stating an obvious shared truth and merely expecting confirmation or agreement."
+        },
+        "C": {
+          "en": "When the speaker is in doubt and verifying an unknown train schedule.",
+          "am": "When the speaker is in doubt and verifying an unknown train schedule.",
+          "om": "When the speaker is in doubt and verifying an unknown train schedule."
+        },
+        "B": {
+          "om": "When the speaker is posing a direct mathematical question to an instructor.",
+          "am": "When the speaker is posing a direct mathematical question to an instructor.",
+          "en": "When the speaker is posing a direct mathematical question to an instructor."
+        }
+      },
+      "id": 31,
+      "question": {
+        "am": "In which of the following spoken contexts should a question tag be pronounced with a FALLING intonation contour (↘)?",
+        "om": "In which of the following spoken contexts should a question tag be pronounced with a FALLING intonation contour (↘)?",
+        "en": "In which of the following spoken contexts should a question tag be pronounced with a FALLING intonation contour (↘)?"
+      },
+      "tier": "Tier 3",
+      "correctAnswer": "D"
+    },
+    {
+      "question": {
+        "en": "Select the correct tag question for the statement containing a restrictive adverb:\n\"The municipal sanitation truck rarely visits our hillside street, ________?\"",
+        "am": "Select the correct tag question for the statement containing a restrictive adverb:\n\"The municipal sanitation truck rarely visits our hillside street, ________?\"",
+        "om": "Select the correct tag question for the statement containing a restrictive adverb:\n\"The municipal sanitation truck rarely visits our hillside street, ________?\""
+      },
+      "id": 32,
+      "correctAnswer": "B",
+      "explanation": {
+        "en": "The adverb \"rarely\" carries negative meaning, making the main clause grammatically negative. Under the rule of polarity reversal, a negative statement requires an affirmative tag question: \"does it?\"",
+        "om": "The adverb \"rarely\" carries negative meaning, making the main clause grammatically negative. Under the rule of polarity reversal, a negative statement requires an affirmative tag question: \"does it?\"",
+        "am": "The adverb \"rarely\" carries negative meaning, making the main clause grammatically negative. Under the rule of polarity reversal, a negative statement requires an affirmative tag question: \"does it?\""
+      },
+      "options": {
+        "C": {
+          "om": "isn't it?",
+          "am": "isn't it?",
+          "en": "isn't it?"
+        },
+        "B": {
+          "en": "does it?",
+          "om": "does it?",
+          "am": "does it?"
+        },
+        "A": {
+          "am": "doesn't it?",
+          "om": "doesn't it?",
+          "en": "doesn't it?"
+        },
+        "D": {
+          "om": "didn't it?",
+          "am": "didn't it?",
+          "en": "didn't it?"
+        }
+      },
+      "tier": "Tier 3"
+    },
+    {
+      "tier": "Tier 3",
+      "options": {
+        "A": {
+          "om": "The emergency nature of the surgical case allowed of no administrative delay.",
+          "am": "The emergency nature of the surgical case allowed of no administrative delay.",
+          "en": "The emergency nature of the surgical case allowed of no administrative delay."
+        },
+        "D": {
+          "en": "The accountant allowed of five extra birr to the final bill.",
+          "am": "The accountant allowed of five extra birr to the final bill.",
+          "om": "The accountant allowed of five extra birr to the final bill."
+        },
+        "C": {
+          "om": "She allowed of her little brother to enter the library room.",
+          "am": "She allowed of her little brother to enter the library room.",
+          "en": "She allowed of her little brother to enter the library room."
+        },
+        "B": {
+          "om": "The blueprint must allow of traffic jams during rush hours.",
+          "am": "The blueprint must allow of traffic jams during rush hours.",
+          "en": "The blueprint must allow of traffic jams during rush hours."
+        }
+      },
+      "correctAnswer": "A",
+      "explanation": {
+        "om": "\"Allow of\" is a formal, literary phrasal verb meaning to permit, admit, or leave room for (e.g., \"allows of no delay\" / \"allows of no doubt\"). In contrast, calculating contingencies uses \"allow for.\"",
+        "am": "\"Allow of\" is a formal, literary phrasal verb meaning to permit, admit, or leave room for (e.g., \"allows of no delay\" / \"allows of no doubt\"). In contrast, calculating contingencies uses \"allow for.\"",
+        "en": "\"Allow of\" is a formal, literary phrasal verb meaning to permit, admit, or leave room for (e.g., \"allows of no delay\" / \"allows of no doubt\"). In contrast, calculating contingencies uses \"allow for.\""
+      },
+      "id": 33,
+      "question": {
+        "en": "Identify the sentence that correctly employs the formal phrasal verb \"allow of\":",
+        "om": "Identify the sentence that correctly employs the formal phrasal verb \"allow of\":",
+        "am": "Identify the sentence that correctly employs the formal phrasal verb \"allow of\":"
+      }
+    },
+    {
+      "options": {
+        "A": {
+          "om": "Whom did the regional environmental agency fund?",
+          "am": "Whom did the regional environmental agency fund?",
+          "en": "Whom did the regional environmental agency fund?"
+        },
+        "D": {
+          "om": "Why did the regional environmental agency fund the pump?",
+          "am": "Why did the regional environmental agency fund the pump?",
+          "en": "Why did the regional environmental agency fund the pump?"
+        },
+        "C": {
+          "om": "Who funded the rural solar water pump?",
+          "am": "Who funded the rural solar water pump?",
+          "en": "Who funded the rural solar water pump?"
+        },
+        "B": {
+          "en": "What did fund the regional environmental agency?",
+          "om": "What did fund the regional environmental agency?",
+          "am": "What did fund the regional environmental agency?"
+        }
+      },
+      "explanation": {
+        "om": "When a Wh- word (Who or What) replaces the subject of the sentence (\"The regional environmental agency\"), no dummy auxiliary verb (did) is inserted, and standard subject-verb word order is maintained: \"Who funded...?\"",
+        "am": "When a Wh- word (Who or What) replaces the subject of the sentence (\"The regional environmental agency\"), no dummy auxiliary verb (did) is inserted, and standard subject-verb word order is maintained: \"Who funded...?\"",
+        "en": "When a Wh- word (Who or What) replaces the subject of the sentence (\"The regional environmental agency\"), no dummy auxiliary verb (did) is inserted, and standard subject-verb word order is maintained: \"Who funded...?\""
+      },
+      "id": 34,
+      "question": {
+        "am": "Which Wh- question correctly targets the SUBJECT of the sentence: \"The regional environmental agency funded the rural solar water pump\"?",
+        "om": "Which Wh- question correctly targets the SUBJECT of the sentence: \"The regional environmental agency funded the rural solar water pump\"?",
+        "en": "Which Wh- question correctly targets the SUBJECT of the sentence: \"The regional environmental agency funded the rural solar water pump\"?"
+      },
+      "tier": "Tier 3",
+      "correctAnswer": "C"
+    },
+    {
+      "explanation": {
+        "en": "A \"push factor\" is an unfavorable condition that compels people to leave their place of origin (e.g., land scarcity, drought, crop failure). Options A, C, and D are \"pull factors\" that attract people toward cities.",
+        "om": "A \"push factor\" is an unfavorable condition that compels people to leave their place of origin (e.g., land scarcity, drought, crop failure). Options A, C, and D are \"pull factors\" that attract people toward cities.",
+        "am": "A \"push factor\" is an unfavorable condition that compels people to leave their place of origin (e.g., land scarcity, drought, crop failure). Options A, C, and D are \"pull factors\" that attract people toward cities."
+      },
+      "options": {
+        "A": {
+          "am": "Abundant specialized universities in provincial capitals",
+          "om": "Abundant specialized universities in provincial capitals",
+          "en": "Abundant specialized universities in provincial capitals"
+        },
+        "D": {
+          "en": "High wages offered by international industrial manufacturing parks",
+          "om": "High wages offered by international industrial manufacturing parks",
+          "am": "High wages offered by international industrial manufacturing parks"
+        },
+        "C": {
+          "om": "The presence of modern cinemas, theaters, and amusement parks",
+          "am": "The presence of modern cinemas, theaters, and amusement parks",
+          "en": "The presence of modern cinemas, theaters, and amusement parks"
+        },
+        "B": {
+          "om": "Severe agricultural land fragmentation and recurrent droughts in the countryside",
+          "am": "Severe agricultural land fragmentation and recurrent droughts in the countryside",
+          "en": "Severe agricultural land fragmentation and recurrent droughts in the countryside"
+        }
+      },
+      "correctAnswer": "B",
+      "id": 35,
+      "tier": "Tier 3",
+      "question": {
+        "om": "In demographic analysis, which of the following is considered a primary RURAL PUSH FACTOR driving migration into urban centers?",
+        "am": "In demographic analysis, which of the following is considered a primary RURAL PUSH FACTOR driving migration into urban centers?",
+        "en": "In demographic analysis, which of the following is considered a primary RURAL PUSH FACTOR driving migration into urban centers?"
+      }
+    },
+    {
+      "tier": "Tier 3",
+      "options": {
+        "A": {
+          "am": "backed up",
+          "om": "backed up",
+          "en": "backed up"
+        },
+        "D": {
+          "en": "backed down",
+          "om": "backed down",
+          "am": "backed down"
+        },
+        "C": {
+          "am": "allowed for",
+          "om": "allowed for",
+          "en": "allowed for"
+        },
+        "B": {
+          "am": "acted out",
+          "om": "acted out",
+          "en": "acted out"
+        }
+      },
+      "id": 36,
+      "correctAnswer": "D",
+      "explanation": {
+        "en": "\"Backed down\" means withdrew a claim, demand, or controversial stance in an argument when faced with opposition or counter-evidence.",
+        "om": "\"Backed down\" means withdrew a claim, demand, or controversial stance in an argument when faced with opposition or counter-evidence.",
+        "am": "\"Backed down\" means withdrew a claim, demand, or controversial stance in an argument when faced with opposition or counter-evidence."
+      },
+      "question": {
+        "en": "\"Confronted by unanimous community protests, the private commercial developers finally ________ from their plan to demolish the public park.\"",
+        "am": "\"Confronted by unanimous community protests, the private commercial developers finally ________ from their plan to demolish the public park.\"",
+        "om": "\"Confronted by unanimous community protests, the private commercial developers finally ________ from their plan to demolish the public park.\""
+      }
+    },
+    {
+      "explanation": {
+        "om": "Her permanent career and long-term profession takes the Simple Present (works). Her temporary, short-term assignment for \"this semester\" takes the Present Continuous (is directing).",
+        "am": "Her permanent career and long-term profession takes the Simple Present (works). Her temporary, short-term assignment for \"this semester\" takes the Present Continuous (is directing).",
+        "en": "Her permanent career and long-term profession takes the Simple Present (works). Her temporary, short-term assignment for \"this semester\" takes the Present Continuous (is directing)."
+      },
+      "tier": "Tier 3",
+      "correctAnswer": "A",
+      "question": {
+        "om": "Analyze the aspectual contrast:\n\"Dr. Senait ________ as a senior researcher at the Institute of Urban Planning, but this semester she ________ a temporary community water project in Hawassa.\"",
+        "am": "Analyze the aspectual contrast:\n\"Dr. Senait ________ as a senior researcher at the Institute of Urban Planning, but this semester she ________ a temporary community water project in Hawassa.\"",
+        "en": "Analyze the aspectual contrast:\n\"Dr. Senait ________ as a senior researcher at the Institute of Urban Planning, but this semester she ________ a temporary community water project in Hawassa.\""
+      },
+      "id": 37,
+      "options": {
+        "A": {
+          "en": "works / is directing",
+          "om": "works / is directing",
+          "am": "works / is directing"
+        },
+        "D": {
+          "am": "is working / is directing",
+          "om": "is working / is directing",
+          "en": "is working / is directing"
+        },
+        "C": {
+          "om": "work / directing",
+          "am": "work / directing",
+          "en": "work / directing"
+        },
+        "B": {
+          "en": "is working / directs",
+          "om": "is working / directs",
+          "am": "is working / directs"
+        }
+      }
+    },
+    {
+      "options": {
+        "D": {
+          "en": "In contrast",
+          "om": "In contrast",
+          "am": "In contrast"
+        },
+        "A": {
+          "en": "However",
+          "om": "However",
+          "am": "However"
+        },
+        "B": {
+          "am": "Whereas",
+          "om": "Whereas",
+          "en": "Whereas"
+        },
+        "C": {
+          "om": "Moreover",
+          "am": "Moreover",
+          "en": "Moreover"
+        }
+      },
+      "explanation": {
+        "en": "\"Moreover\" (or \"furthermore\") is an additive discourse marker used to introduce a second reinforcing point that strengthens the preceding argument. \"However,\" \"whereas,\" and \"in contrast\" introduce opposing points.",
+        "am": "\"Moreover\" (or \"furthermore\") is an additive discourse marker used to introduce a second reinforcing point that strengthens the preceding argument. \"However,\" \"whereas,\" and \"in contrast\" introduce opposing points.",
+        "om": "\"Moreover\" (or \"furthermore\") is an additive discourse marker used to introduce a second reinforcing point that strengthens the preceding argument. \"However,\" \"whereas,\" and \"in contrast\" introduce opposing points."
+      },
+      "tier": "Tier 3",
+      "id": 38,
+      "question": {
+        "om": "\"Spacious countryside plots allow families to cultivate private vegetable gardens. ________, raising domestic poultry provides nutritious fresh food for children.\" Which discourse connector introduces this reinforcing additive detail?",
+        "am": "\"Spacious countryside plots allow families to cultivate private vegetable gardens. ________, raising domestic poultry provides nutritious fresh food for children.\" Which discourse connector introduces this reinforcing additive detail?",
+        "en": "\"Spacious countryside plots allow families to cultivate private vegetable gardens. ________, raising domestic poultry provides nutritious fresh food for children.\" Which discourse connector introduces this reinforcing additive detail?"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": {
+        "am": "What is the correct tag question for a statement with an indefinite pronoun subject: \"Everyone in the village attended the tree-planting ceremony, ________?\"",
+        "om": "What is the correct tag question for a statement with an indefinite pronoun subject: \"Everyone in the village attended the tree-planting ceremony, ________?\"",
+        "en": "What is the correct tag question for a statement with an indefinite pronoun subject: \"Everyone in the village attended the tree-planting ceremony, ________?\""
+      },
+      "options": {
+        "C": {
+          "om": "didn't everyone?",
+          "am": "didn't everyone?",
+          "en": "didn't everyone?"
+        },
+        "B": {
+          "en": "did they?",
+          "am": "did they?",
+          "om": "did they?"
+        },
+        "A": {
+          "en": "didn't he?",
+          "am": "didn't he?",
+          "om": "didn't he?"
+        },
+        "D": {
+          "om": "didn't they?",
+          "am": "didn't they?",
+          "en": "didn't they?"
+        }
+      },
+      "id": 39,
+      "explanation": {
+        "am": "In English grammar, indefinite pronouns like everyone, everybody, someone, nobody take the plural pronoun they in tag questions. Since \"attended\" is past simple affirmative, the tag requires the dummy auxiliary \"did\" in the negative: \"didn't they?\"",
+        "om": "In English grammar, indefinite pronouns like everyone, everybody, someone, nobody take the plural pronoun they in tag questions. Since \"attended\" is past simple affirmative, the tag requires the dummy auxiliary \"did\" in the negative: \"didn't they?\"",
+        "en": "In English grammar, indefinite pronouns like everyone, everybody, someone, nobody take the plural pronoun they in tag questions. Since \"attended\" is past simple affirmative, the tag requires the dummy auxiliary \"did\" in the negative: \"didn't they?\""
+      },
+      "tier": "Tier 3",
+      "correctAnswer": "D"
+    },
+    {
+      "correctAnswer": "A",
+      "tier": "Tier 3",
+      "explanation": {
+        "om": "In small, close-knit rural communities, everyone knows their neighbors personally and daily routines are easily noticed, reducing personal anonymity compared to large, impersonal cities.",
+        "am": "In small, close-knit rural communities, everyone knows their neighbors personally and daily routines are easily noticed, reducing personal anonymity compared to large, impersonal cities.",
+        "en": "In small, close-knit rural communities, everyone knows their neighbors personally and daily routines are easily noticed, reducing personal anonymity compared to large, impersonal cities."
+      },
+      "options": {
+        "B": {
+          "om": "Because rural homes are required by law to install surveillance cameras.",
+          "am": "Because rural homes are required by law to install surveillance cameras.",
+          "en": "Because rural homes are required by law to install surveillance cameras."
+        },
+        "C": {
+          "en": "Because city dwellers hold mandatory communal meetings every evening.",
+          "am": "Because city dwellers hold mandatory communal meetings every evening.",
+          "om": "Because city dwellers hold mandatory communal meetings every evening."
+        },
+        "D": {
+          "en": "Because countryside villages lack physical space between homesteads.",
+          "am": "Because countryside villages lack physical space between homesteads.",
+          "om": "Because countryside villages lack physical space between homesteads."
+        },
+        "A": {
+          "am": "Because small village communities have close social networks where daily activities are widely observed by neighbors.",
+          "om": "Because small village communities have close social networks where daily activities are widely observed by neighbors.",
+          "en": "Because small village communities have close social networks where daily activities are widely observed by neighbors."
+        }
+      },
+      "question": {
+        "en": "Why is personal privacy often more restricted in an isolated countryside village than in a metropolitan apartment building?",
+        "am": "Why is personal privacy often more restricted in an isolated countryside village than in a metropolitan apartment building?",
+        "om": "Why is personal privacy often more restricted in an isolated countryside village than in a metropolitan apartment building?"
+      },
+      "id": 40
+    },
+    {
+      "id": 41,
+      "explanation": {
+        "am": "In option B, the speaker sees sheep wandering and genuinely does not know if the gate was left open. This uncertainty prompts a real question, which requires a rising intonation contour (↗). In options A, C, and D, the facts are obvious and shared, requiring a falling contour (↘).",
+        "om": "In option B, the speaker sees sheep wandering and genuinely does not know if the gate was left open. This uncertainty prompts a real question, which requires a rising intonation contour (↗). In options A, C, and D, the facts are obvious and shared, requiring a falling contour (↘).",
+        "en": "In option B, the speaker sees sheep wandering and genuinely does not know if the gate was left open. This uncertainty prompts a real question, which requires a rising intonation contour (↗). In options A, C, and D, the facts are obvious and shared, requiring a falling contour (↘)."
+      },
+      "correctAnswer": "B",
+      "question": {
+        "am": "Which of the following utterances demonstrates an UNCERTAIN tag question requiring a RISING intonation contour (↗)?",
+        "om": "Which of the following utterances demonstrates an UNCERTAIN tag question requiring a RISING intonation contour (↗)?",
+        "en": "Which of the following utterances demonstrates an UNCERTAIN tag question requiring a RISING intonation contour (↗)?"
+      },
+      "options": {
+        "A": {
+          "en": "\"The midday sun is exceptionally scorching, isn't it?\" (Both speakers are sweating outdoors).",
+          "am": "\"The midday sun is exceptionally scorching, isn't it?\" (Both speakers are sweating outdoors).",
+          "om": "\"The midday sun is exceptionally scorching, isn't it?\" (Both speakers are sweating outdoors)."
+        },
+        "D": {
+          "am": "\"Addis Ababa is the capital city of our nation, isn't it?\" (Stating a widely known geographical fact).",
+          "om": "\"Addis Ababa is the capital city of our nation, isn't it?\" (Stating a widely known geographical fact).",
+          "en": "\"Addis Ababa is the capital city of our nation, isn't it?\" (Stating a widely known geographical fact)."
+        },
+        "C": {
+          "am": "\"We won the football match by three goals, didn't we?\" (The team is celebrating their victory).",
+          "om": "\"We won the football match by three goals, didn't we?\" (The team is celebrating their victory).",
+          "en": "\"We won the football match by three goals, didn't we?\" (The team is celebrating their victory)."
+        },
+        "B": {
+          "om": "\"You didn't leave the pasture gate open, did you?\" (The farmer notices sheep wandering near the crops).",
+          "am": "\"You didn't leave the pasture gate open, did you?\" (The farmer notices sheep wandering near the crops).",
+          "en": "\"You didn't leave the pasture gate open, did you?\" (The farmer notices sheep wandering near the crops)."
+        }
+      },
+      "tier": "Tier 3"
+    },
+    {
+      "explanation": {
+        "om": "The phrasal verb \"act on\" means to take decisive measures or practical action in direct response to information, a tip, or a complaint received.",
+        "am": "The phrasal verb \"act on\" means to take decisive measures or practical action in direct response to information, a tip, or a complaint received.",
+        "en": "The phrasal verb \"act on\" means to take decisive measures or practical action in direct response to information, a tip, or a complaint received."
+      },
+      "id": 42,
+      "options": {
+        "B": {
+          "en": "backed down",
+          "am": "backed down",
+          "om": "backed down"
+        },
+        "C": {
+          "en": "acted on",
+          "om": "acted on",
+          "am": "acted on"
+        },
+        "D": {
+          "am": "allowed of",
+          "om": "allowed of",
+          "en": "allowed of"
+        },
+        "A": {
+          "en": "acted out",
+          "om": "acted out",
+          "am": "acted out"
+        }
+      },
+      "question": {
+        "en": "\"Municipal sanitation officers ________ a citizen's complaint and immediately closed down the illegal chemical warehouse.\"",
+        "am": "\"Municipal sanitation officers ________ a citizen's complaint and immediately closed down the illegal chemical warehouse.\"",
+        "om": "\"Municipal sanitation officers ________ a citizen's complaint and immediately closed down the illegal chemical warehouse.\""
+      },
+      "tier": "Tier 3",
+      "correctAnswer": "C"
+    },
+    {
+      "tier": "Tier 3",
+      "explanation": {
+        "en": "The infinitive phrase of purpose (\"to protect seed reserves...\") explains the motive or reason for the action. The appropriate interrogative pronoun is \"Why,\" paired with the past auxiliary \"did\" and base verb \"build.\"",
+        "om": "The infinitive phrase of purpose (\"to protect seed reserves...\") explains the motive or reason for the action. The appropriate interrogative pronoun is \"Why,\" paired with the past auxiliary \"did\" and base verb \"build.\"",
+        "am": "The infinitive phrase of purpose (\"to protect seed reserves...\") explains the motive or reason for the action. The appropriate interrogative pronoun is \"Why,\" paired with the past auxiliary \"did\" and base verb \"build.\""
+      },
+      "correctAnswer": "D",
+      "question": {
+        "en": "Choose the Wh- question that correctly transforms the sentence: \"The cooperative built the grain storage shed to protect seed reserves from seasonal rains.\"",
+        "om": "Choose the Wh- question that correctly transforms the sentence: \"The cooperative built the grain storage shed to protect seed reserves from seasonal rains.\"",
+        "am": "Choose the Wh- question that correctly transforms the sentence: \"The cooperative built the grain storage shed to protect seed reserves from seasonal rains.\""
+      },
+      "options": {
+        "C": {
+          "en": "How did the cooperative build the grain storage shed?",
+          "om": "How did the cooperative build the grain storage shed?",
+          "am": "How did the cooperative build the grain storage shed?"
+        },
+        "B": {
+          "am": "When did the cooperative build the grain storage shed?",
+          "om": "When did the cooperative build the grain storage shed?",
+          "en": "When did the cooperative build the grain storage shed?"
+        },
+        "A": {
+          "en": "Where did the cooperative build the grain storage shed?",
+          "om": "Where did the cooperative build the grain storage shed?",
+          "am": "Where did the cooperative build the grain storage shed?"
+        },
+        "D": {
+          "en": "Why did the cooperative build the grain storage shed?",
+          "am": "Why did the cooperative build the grain storage shed?",
+          "om": "Why did the cooperative build the grain storage shed?"
+        }
+      },
+      "id": 43
+    },
+    {
+      "tier": "Tier 3",
+      "correctAnswer": "A",
+      "options": {
+        "A": {
+          "om": "\"Highland honey production has earned several international trade awards.\"",
+          "am": "\"Highland honey production has earned several international trade awards.\"",
+          "en": "\"Highland honey production has earned several international trade awards.\""
+        },
+        "D": {
+          "en": "\"Chronic traffic congestion during morning rush hours causes substantial worker fatigue.\"",
+          "om": "\"Chronic traffic congestion during morning rush hours causes substantial worker fatigue.\"",
+          "am": "\"Chronic traffic congestion during morning rush hours causes substantial worker fatigue.\""
+        },
+        "C": {
+          "am": "\"Automotive exhaust and industrial emissions create hazardous metropolitan smog.\"",
+          "om": "\"Automotive exhaust and industrial emissions create hazardous metropolitan smog.\"",
+          "en": "\"Automotive exhaust and industrial emissions create hazardous metropolitan smog.\""
+        },
+        "B": {
+          "en": "\"Acute housing shortages force low-income families into overcrowded informal settlements.\"",
+          "am": "\"Acute housing shortages force low-income families into overcrowded informal settlements.\"",
+          "om": "\"Acute housing shortages force low-income families into overcrowded informal settlements.\""
+        }
+      },
+      "id": 44,
+      "explanation": {
+        "en": "A unified paragraph focuses on a single controlling idea (here, the drawbacks of urban density). Sentence A discusses rural honey production awards, which is completely irrelevant to urban density challenges and disrupts paragraph unity.",
+        "am": "A unified paragraph focuses on a single controlling idea (here, the drawbacks of urban density). Sentence A discusses rural honey production awards, which is completely irrelevant to urban density challenges and disrupts paragraph unity.",
+        "om": "A unified paragraph focuses on a single controlling idea (here, the drawbacks of urban density). Sentence A discusses rural honey production awards, which is completely irrelevant to urban density challenges and disrupts paragraph unity."
+      },
+      "question": {
+        "om": "In an academic expository paragraph explaining the drawbacks of urban density, which of the following sentences would DISRUPT paragraph unity and should be omitted?",
+        "am": "In an academic expository paragraph explaining the drawbacks of urban density, which of the following sentences would DISRUPT paragraph unity and should be omitted?",
+        "en": "In an academic expository paragraph explaining the drawbacks of urban density, which of the following sentences would DISRUPT paragraph unity and should be omitted?"
+      }
+    },
+    {
+      "options": {
+        "B": {
+          "en": "you don't have to",
+          "am": "you don't have to",
+          "om": "you don't have to"
+        },
+        "C": {
+          "om": "you can't",
+          "am": "you can't",
+          "en": "you can't"
+        },
+        "D": {
+          "am": "you couldn't",
+          "om": "you couldn't",
+          "en": "you couldn't"
+        },
+        "A": {
+          "en": "you mustn't",
+          "am": "you mustn't",
+          "om": "you mustn't"
+        }
+      },
+      "correctAnswer": "B",
+      "question": {
+        "en": "Select the correct short response to the question expressing obligation:\n\"Must we submit the urban zoning survey before Friday afternoon?\"\n\"No, ________; the director granted an extension until next Monday.\"",
+        "om": "Select the correct short response to the question expressing obligation:\n\"Must we submit the urban zoning survey before Friday afternoon?\"\n\"No, ________; the director granted an extension until next Monday.\"",
+        "am": "Select the correct short response to the question expressing obligation:\n\"Must we submit the urban zoning survey before Friday afternoon?\"\n\"No, ________; the director granted an extension until next Monday.\""
+      },
+      "id": 45,
+      "tier": "Tier 3",
+      "explanation": {
+        "en": "In standard English, the negative response to \"Must we / Must I...?\" indicating absence of obligation is \"No, you don't have to\" or \"No, you needn't.\" Using \"mustn't\" indicates strict prohibition (it is forbidden), which contradicts the explanation that an extension was granted.",
+        "om": "In standard English, the negative response to \"Must we / Must I...?\" indicating absence of obligation is \"No, you don't have to\" or \"No, you needn't.\" Using \"mustn't\" indicates strict prohibition (it is forbidden), which contradicts the explanation that an extension was granted.",
+        "am": "In standard English, the negative response to \"Must we / Must I...?\" indicating absence of obligation is \"No, you don't have to\" or \"No, you needn't.\" Using \"mustn't\" indicates strict prohibition (it is forbidden), which contradicts the explanation that an extension was granted."
+      }
+    }
+  ]
+}

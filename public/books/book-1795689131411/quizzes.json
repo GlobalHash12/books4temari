@@ -1,0 +1,1114 @@
+{
+  "ch-1795688779137-3": [
+    {
+      "explanation": {
+        "om": "Naayitiroojiiniin qilleensa naannoo (atmosphere) keessatti baay'inaan kan argamu yoo ta'u, dhibbeentaa 78% qabata. Oksijiiniin 21% qabachuun lammaffaa irratti yoo argamu, argooniin 0.93% fi kaarboon daayoksaayidiin immoo 0.037% qabatu.",
+        "am": "ናይትሮጅን በከባቢ አየር ውስጥ በከፍተኛ መጠን የሚገኝ ጋዝ ሲሆን፣ አጠቃላይ የከባቢ አየሩን 78 በመቶ ያህሉን ይሸፍናል። ኦክስጅን በ21 በመቶ በሁለተኛ ደረጃ ላይ ሲቀመጥ፣ አርገን 0.93 በመቶ እና ካርቦን ዳይኦክሳይድ ደግሞ 0.037 በመቶ ይይዛሉ።",
+        "en": "Nitrogen is the most abundant atmospheric gas, making up approximately 78% of dry air by volume. Oxygen is second at roughly 21%, while argon accounts for 0.93% and carbon dioxide for 0.037%."
+      },
+      "correctAnswer": "B",
+      "tier": "Tier 1",
+      "id": 1,
+      "question": {
+        "en": "By volume, which gas constitutes the largest proportion of the Earth's dry atmosphere?",
+        "om": "Qabiyyee qilleensaa (volume) dachee gogaa keessatti gaasiin dhibbeentaa guddaan argamu isa kami?",
+        "am": "በይዘት መጠን (Volume) ሲሰላ በምድር ከባቢ አየር (Atmosphere) ውስጥ በብዛት የሚገኘው ጋዝ የትኛው ነው?"
+      },
+      "options": {
+        "A": {
+          "en": "Oxygen",
+          "am": "ኦክስጅን",
+          "om": "Oksijiinii"
+        },
+        "D": {
+          "am": "ካርቦን ዳይኦክሳይድ",
+          "om": "Kaarboon daayoksaayidii",
+          "en": "Carbon dioxide"
+        },
+        "C": {
+          "en": "Argon",
+          "am": "አርገን",
+          "om": "Argoonii"
+        },
+        "B": {
+          "om": "Naayitiroojiinii",
+          "am": "ናይትሮጅን",
+          "en": "Nitrogen"
+        }
+      }
+    },
+    {
+      "id": 2,
+      "correctAnswer": "C",
+      "explanation": {
+        "en": "A barometer measures atmospheric pressure in millibars (mb) or millimeters of mercury (mmHg). A thermometer measures temperature, an anemometer measures wind speed, and a rain gauge measures precipitation.",
+        "am": "የከባቢ አየር ግፊት የሚለካው በባሮሜትር (Barometer) አማካኝነት ነው። ቴርሞሜትር የሙቀት መጠንን፣ አኔሞሜትር የንፋስ ፍጥነትን፣ እንዲሁም ሬይን ጌጅ የዝናብ መጠንን ለመለካት ያገለግላሉ።",
+        "om": "Dhiibbaan qilleensaa baaroomeetiraan (Barometer) safarama. Teermoomeetirri ho'a safara, anemoomeetirri saffisa bubbee safara, reeyin geejiin immoo hamma roobaa safaruuf tajaajila."
+      },
+      "question": {
+        "en": "Which scientific instrument is used to measure atmospheric pressure?",
+        "om": "Dhiibbaa qilleensaa (Atmospheric pressure) safaruuf meeshaan saayinsaawaa tajaajilu kami?",
+        "am": "የአየር ግፊትን (Atmospheric Pressure) ለመለካት የምንጠቀምበት ሳይንሳዊ መሣሪያ ምን ይባላል?"
+      },
+      "options": {
+        "A": {
+          "en": "Thermometer",
+          "om": "Teermoomeetira",
+          "am": "ቴርሞሜትር"
+        },
+        "D": {
+          "om": "Reeyin geejii",
+          "am": "ሬይን ጌጅ",
+          "en": "Rain gauge"
+        },
+        "C": {
+          "en": "Barometer",
+          "om": "Baaroomeetira",
+          "am": "ባሮሜትር"
+        },
+        "B": {
+          "en": "Anemometer",
+          "om": "Anemoomeetira",
+          "am": "አኔሞሜትር"
+        }
+      },
+      "tier": "Tier 1"
+    },
+    {
+      "correctAnswer": "A",
+      "id": 3,
+      "explanation": {
+        "en": "Molten rock located beneath the surface of the Earth is termed magma. Once it breaches the crust and flows across the surface during an eruption, it is called lava.",
+        "am": "በከፍተኛ ሙቀት ምክንያት ቀልጦ ከመሬት በታች የሚገኝ አለት \"ማግማ\" ይባላል። ይህ ቀልጦ የፈሰሰ አለት ፈንድቶ የመሬትን ቅርፊት ሰብሮ ወደ ላይ ሲወጣ ግን \"ላቫ\" ተብሎ ይጠራል።",
+        "om": "Ho'a guddaadhaan dhagaan baqee keessa lafaatti argamu \"maagmaa\" jedhama. Maagmaan kun yeroo dhooqee qola lafaa cabsee gara gubbaatti dhangala'u garuu \"laavaa\" jedhama."
+      },
+      "tier": "Tier 1",
+      "question": {
+        "om": "Dhagaan baqee qola lafaa jala turu maal jedhama?",
+        "am": "ከመሬት ቅርፊት በታች ተከልሎና ቀልጦ የሚገኝ አለት ምን ተብሎ ይጠራል?",
+        "en": "Molten rock material that remains confined beneath the Earth's crust is called:"
+      },
+      "options": {
+        "B": {
+          "om": "Laavaa (Lava)",
+          "am": "ላቫ (Lava)",
+          "en": "lava"
+        },
+        "C": {
+          "am": "ሲንደርስ (Cinders)",
+          "om": "Cinders",
+          "en": "cinders"
+        },
+        "D": {
+          "en": "scree",
+          "om": "Skirii (Scree)",
+          "am": "ስክሪ (Scree)"
+        },
+        "A": {
+          "am": "ማግማ (Magma)",
+          "om": "Maagmaa (Magma)",
+          "en": "magma"
+        }
+      }
+    },
+    {
+      "correctAnswer": "D",
+      "id": 4,
+      "options": {
+        "B": {
+          "am": "ፎልት ፕሌን (Fault plane)",
+          "om": "Dirra cabiinsaa (Fault plane)",
+          "en": "fault plane"
+        },
+        "C": {
+          "en": "crater",
+          "om": "Qolli dhooqaa (Crater)",
+          "am": "ክሬተር (Crater)"
+        },
+        "D": {
+          "en": "epicenter",
+          "om": "Eppisentar (Epicenter)",
+          "am": "ኤፒሴንተር (Epicenter)"
+        },
+        "A": {
+          "en": "focus",
+          "om": "Fookasii (Focus)",
+          "am": "ፎከስ (Focus)"
+        }
+      },
+      "explanation": {
+        "en": "The underground origin where fault rupture begins is the focus (or hypocenter). The surface point directly above the focus, which typically experiences the strongest initial shaking, is the epicenter.",
+        "am": "የመሬት መንቀጥቀጥ በመሬት ውስጥ የሚፈጠርበት ትክክለኛው ነጥብ \"ፎከስ\" (Focus) ሲባል፣ ከፎከሱ ቀጥታ ወደ ላይ በመሬት ገጽታ ላይ ያለው እና ከፍተኛ የመንቀጥቀጥ ኃይል የሚደርስበት ቦታ \"ኤፒሴንተር\" (Epicenter) ይባላል።",
+        "om": "Bakki kirkirri lafaa keessa lafaatti itti jalqabu \"fookasii\" (Focus) yoo ta'u, qabxiin fookasii irraa kallattiin fuula lafaa irratti argamuufi humna kirkiraa olaanaa qabu \"eppisentar\" (Epicenter) jedhama."
+      },
+      "tier": "Tier 1",
+      "question": {
+        "am": "የመሬት መንቀጥቀጥ መነሻ ከሆነው የውስጠኛው የመሬት ክፍል (Focus) ቀጥታ ትይዩ ባለው የመሬት ገጽታ ላይ የሚገኘው ማዕከል ምን ይባላል?",
+        "om": "Bakka kirkirri lafaa keessatti ka'u (Focus) irraa kallattiin gara fuula lafaatti qabxiin argamu maal jedhama?",
+        "en": "The point on the Earth's surface located directly above the underground origin of an earthquake is the:"
+      }
+    },
+    {
+      "question": {
+        "om": "Humni dhiibbaa (Compression) baqqana dhagaa dachaasuun kofoo ol-gombifamaa (convex) yeroo uumu maal jedhama?",
+        "am": "በመጨመቅ (Compressional) ኃይል ምክንያት አለቶች ወደ ላይ ታጥፈው ኮረብታ የሚመስል ቅርጽ ሲሰሩ ምን ይባላል?",
+        "en": "An upward-arching, convex fold formed when crustal rock layers bend under compression is called an:"
+      },
+      "id": 5,
+      "options": {
+        "B": {
+          "en": "syncline",
+          "am": "ሲንክላይን (Syncline)",
+          "om": "Sinklaayinii (Syncline)"
+        },
+        "C": {
+          "am": "ሞኖክላይን (Monocline)",
+          "om": "Monoklaayinii (Monocline)",
+          "en": "monocline"
+        },
+        "D": {
+          "en": "graben",
+          "am": "ግራበን (Graben)",
+          "om": "Graaben (Graben)"
+        },
+        "A": {
+          "om": "Antiklaayinii (Anticline)",
+          "am": "አንቲክላይን (Anticline)",
+          "en": "anticline"
+        }
+      },
+      "explanation": {
+        "en": "In geological folding, an anticline is the crest or upward arch of rock layers. A syncline is the downward sagging trough or basin.",
+        "om": "Dacha'iinsa (Folding) keessatti baqqanni dhagaa ol-dacha'ee gaara yookiin kofoo fakkaatu \"antiklaayinii\" jedhama. Inni gad-dhooqatu immoo \"sinklaayinii\" jedhamuun beekama.",
+        "am": "አለቶች በሚታጠፉበት (Folding) ወቅት ወደ ላይ ጎብጦ የሚወጣው የአጣጣፍ ክፍል \"አንቲክላይን\" (Anticline) ይባላል። ወደ ታች ሰርጎ ገባጣ የሚሆነው ደግሞ \"ሲንክላይን\" (Syncline) በመባል ይታወቃል።"
+      },
+      "correctAnswer": "A",
+      "tier": "Tier 1"
+    },
+    {
+      "question": {
+        "om": "Ogeeyyiin meetiwoorooloojii qilleensa (Climate) naannoo tokkoo murteessuuf haala qilleensaa guyyaa yoo xiqqaate waggoota meeqaaf hordofu?",
+        "am": "የአንድን አካባቢ አጠቃላይ የአየር ንብረት (Climate) ለመወሰን የሜትሮሎጂ ባለሙያዎች የአየር ሁኔታ መረጃን ቢያንስ ለስንት ዓመታት ያጠናሉ?",
+        "en": "Meteorologists conventionally evaluate weather records over a minimum standardized period of how many years to determine the climate of a region?"
+      },
+      "correctAnswer": "B",
+      "explanation": {
+        "am": "የአየር ንብረት (Climate) ማለት የአንድ የተወሰነ አካባቢ የረጅም ጊዜ አማካይ የአየር ጠባይ ሲሆን፣ በአለም አቀፍ ደረጃ በትንሹ የ30 ዓመታት የተሰበሰበ መረጃን በማስላት ይወሰናል።",
+        "om": "Qilleensi (Climate) giddu-galeessa haala qilleensa naannoo tokkoo kan yeroo dheeraa yoo ta'u, ulaagaa idil-addunyaatiin ragaa waggoota 30 walitti qabame shallaguun murtaa'a.",
+        "en": "Climate is defined as the average atmospheric conditions of a place recorded over an extended duration, officially standardized by international meteorological conventions as 30 years."
+      },
+      "tier": "Tier 1",
+      "options": {
+        "A": {
+          "om": "Waggaa 5",
+          "am": "ለ5 ዓመታት",
+          "en": "5 years"
+        },
+        "D": {
+          "om": "Waggaa 50",
+          "am": "ለ50 ዓመታት",
+          "en": "50 years"
+        },
+        "C": {
+          "en": "100 years",
+          "am": "ለ100 ዓመታት",
+          "om": "Waggaa 100"
+        },
+        "B": {
+          "en": "30 years",
+          "om": "Waggaa 30",
+          "am": "ለ30 ዓመታት"
+        }
+      },
+      "id": 6
+    },
+    {
+      "tier": "Tier 1",
+      "options": {
+        "A": {
+          "en": "Stratosphere",
+          "om": "Istiraatoosfeera (Stratosphere)",
+          "am": "ስትራቶስፌር (Stratosphere)"
+        },
+        "D": {
+          "en": "Thermosphere",
+          "om": "Teermoosfeera (Thermosphere)",
+          "am": "ቴርሞስፌር (Thermosphere)"
+        },
+        "C": {
+          "am": "ትሮፖስፌር (Troposphere)",
+          "om": "Tirooppoosfeera (Troposphere)",
+          "en": "Troposphere"
+        },
+        "B": {
+          "om": "Meesoosfeera (Mesosphere)",
+          "am": "ሜሶስፌር (Mesosphere)",
+          "en": "Mesosphere"
+        }
+      },
+      "correctAnswer": "C",
+      "explanation": {
+        "om": "Tirooppoosfeerri baqqana lafatti dhiyoo jiruudha (hanga km 8-16). Ulfaatina qilleensaa keessaa 75% fi hurka bishaanii hunda waan qabuuf, jijjiiramni haala qilleensaa hundi baqqana kana keessatti raawwatama.",
+        "am": "ትሮፖስፌር ለመሬት ቅርብ የሆነው የታችኛው የከባቢ አየር ንብርብር ነው (ከመሬት ወለል እስከ 8-16 ኪሎ ሜትር ርቀት)። አጠቃላይ የከባቢ አየር ክብደት 75 በመቶውን እና የውሃ ትነትን ሙሉ በሙሉ ስለሚይዝ ማንኛውም የአየር ሁኔታ ለውጥ የሚከናወነው በዚህ ንብርብር ውስጥ ብቻ ነው።",
+        "en": "The troposphere is the lowest atmospheric layer (from sea level to 8–16 km). It holds nearly 75% of the atmosphere's total mass and almost all water vapor, making it the exclusive zone for active weather development."
+      },
+      "question": {
+        "am": "አብዛኛዎቹ ደመናዎች፣ ማዕበሎች፣ ዝናብ እና ዕለታዊ የአየር ሁኔታ ክስተቶች የሚፈጠሩት በየትኛው የከባቢ አየር ክፍል ውስጥ ነው?",
+        "om": "Duumessi, bubbeen, qilleensi fi jijjiiramoonni haala qilleensaa hundi baqqana qilleensa naannoo isa kam keessatti uumamu?",
+        "en": "In which atmospheric layer do almost all clouds, storms, and active weather phenomena occur?"
+      },
+      "id": 7
+    },
+    {
+      "options": {
+        "D": {
+          "am": "ባርካን (Barchan)",
+          "om": "Baarkaanii (Barchan)",
+          "en": "Barchan"
+        },
+        "A": {
+          "am": "ሳንድ ስፒት",
+          "om": "Saand ispiit",
+          "en": "Sand spit"
+        },
+        "B": {
+          "am": "ሎየስ ዲፖዚት",
+          "om": "Kuusaa looyas",
+          "en": "Loess deposit"
+        },
+        "C": {
+          "en": "Horst",
+          "om": "Hoorstii",
+          "am": "ሆርስት"
+        }
+      },
+      "question": {
+        "en": "What do geomorphologists call a crescent-shaped sand dune whose curved tips point in the direction of the prevailing desert wind?",
+        "am": "የበረሃ ንፋስ ባስቀመጠው የአሸዋ ክምችት የሚፈጠር እና ጫፎቹ ንፋሱ ወደሚነፍስበት አቅጣጫ የዞሩ የጨረቃ ቅርጽ ያለው አሸዋማ ኮረብታ ምን ይባላል?",
+        "om": "Bubbeen gammoojjii keessatti cirracha kuusuun tulluu boca ji'aa qabuufi fiixeen isaa gara bubbeen bubbisutti garagale maal jedhama?"
+      },
+      "explanation": {
+        "en": "A barchan is a crescentic desert sand dune formed by wind deposition. Its horns or tips point downwind, showing the direction toward which the wind is blowing.",
+        "am": "ባርካን (Barchan) በበረሃማ አካባቢዎች የንፋስ ክምችት የሚያስከትለው የጨረቃ ቅርጽ ያለው የአሸዋ ክምር (Dune) ሲሆን፣ ሁለቱ ሹል ጫፎቹ ንፋሱ ወደሚነፍስበት አቅጣጫ ፊታቸውን ያዞራሉ።",
+        "om": "Baarkaaniin (Barchan) gammoojjii keessatti tulluu cirrachaa boca ji'aa qabu yoo ta'u, fiixeen isaa lamaan gara qilleensi itti bubbisuutti kan garagalanidha."
+      },
+      "id": 8,
+      "correctAnswer": "D",
+      "tier": "Tier 1"
+    },
+    {
+      "question": {
+        "am": "በባህላዊ የኢትዮጵያ የአየር ንብረት ቀጠናዎች ውስጥ ከፍታው ከ1,500 እስከ 2,300 ሜትር፣ አማካይ ዓመታዊ የሙቀት መጠኑ ደግሞ ከ15°C እስከ 20°C የሆነው የትኛው ነው?",
+        "om": "Zooniiwwan qilleensaa aadaa Itoophiyaa keessaa olka'iinsi isaa meetira 1,500 hanga 2,300, ho'i giddu-galeessaa waggaa immoo 15°C hanga 20°C kan ta'e isa kami?",
+        "en": "Which traditional Ethiopian agro-climatic zone is located at elevations between 1,500 and 2,300 meters, with average annual temperatures of 15°C to 20°C?"
+      },
+      "id": 9,
+      "explanation": {
+        "am": "ወይና ደጋ ከ1,500 እስከ 2,300 ሜትር ከፍታ ላይ የሚገኝ፣ መጠነኛና ተስማሚ የሙቀት መጠን (ከ15°C እስከ 20°C) ያለው ቀጠና ነው። ይህ አካባቢ ለጤፍ፣ ለበቆሎ እና ለቡና ልማት እጅግ ምቹ የሆነ የኢትዮጵያ የእርሻ ማዕከል ነው።",
+        "om": "Badda-dareen olka'iinsa meetira 1,500 hanga 2,300 gidduutti kan argamu yoo ta'u, ho'a madaalawaa (15°C hanga 20°C) qaba. Naannoon kun oomisha xaafii, boqqoolloo fi bunaatiif iddoo adda dureedha.",
+        "en": "Woina Dega represents the temperate, sub-tropical mid-altitude belt (1,500–2,300 meters) with mean temperatures between 15°C and 20°C, making it Ethiopia's primary zone for teff, maize, and coffee cultivation."
+      },
+      "options": {
+        "D": {
+          "am": "በረሃ",
+          "om": "Gammoojjii bakkalchaa (Bereha)",
+          "en": "Bereha"
+        },
+        "A": {
+          "en": "Woina Dega",
+          "om": "Badda-daree (Woina Dega)",
+          "am": "ወይና ደጋ"
+        },
+        "B": {
+          "en": "Dega",
+          "om": "Baddaa (Dega)",
+          "am": "ደጋ"
+        },
+        "C": {
+          "om": "Gammoojjii (Qolla)",
+          "am": "ቆላ",
+          "en": "Qolla"
+        }
+      },
+      "tier": "Tier 1",
+      "correctAnswer": "A"
+    },
+    {
+      "id": 10,
+      "explanation": {
+        "am": "እርጥበት አዘል አየር ከተራራ ጋር ሲጋጭ ወደ ላይ እንዲወጣ ይገደዳል። አየሩ ወደ ላይ ሲወጣ እየቀዘቀዘና እየተከማቸ በተራራው የንፋስ መቀበያ አቅጣጫ (Windward side) ከባድ ዝናብ ይጥላል፤ ይህ ኦሮግራፊክ ወይም የመልክዓ-ምድር ዝናብ ይባላል።",
+        "om": "Qilleensi jiidhaa qabu tulluu yoo rukutu gara gubbaatti ol ba'uuf dirqama. Yeroo ol ba'u qabbanaa'ee duumessa uumuun kallattii tulluu sanaatti rooba teessuma lafaa (Relief/Orographic) roobsa.",
+        "en": "Relief (or orographic) rainfall occurs when a mountain range forces moist air masses upward. As the air ascends the windward slope, it cools, condenses, and falls as rain, leaving a dry rain-shadow on the opposite leeward slope."
+      },
+      "tier": "Tier 1",
+      "question": {
+        "am": "እርጥበት አዘል ንፋስ ከፍተኛ ተራራዎችን ገፍቶ ወደ ላይ እንዲወጣ ሲገደድ ተራራውን ተከትሎ የሚፈጠረው የዝናብ ዓይነት ምን ይባላል?",
+        "om": "Roobni yeroo qilleensi jiidhaa qabu tulluuwwan olka'oo irraan gara gubbaatti dirqamee ba'u uumamu gosa roobaa isa kami?",
+        "en": "Rainfall produced when prevailing moist winds are forced to rise over a high mountain barrier is classified as:"
+      },
+      "correctAnswer": "C",
+      "options": {
+        "B": {
+          "en": "frontal rainfall",
+          "om": "Rooba firoontaalaa",
+          "am": "ፍሮንታል ዝናብ"
+        },
+        "C": {
+          "am": "የመልክዓ-ምድር ወይም ኦሮግራፊክ (Relief/Orographic) ዝናብ",
+          "om": "Rooba teessuma lafaa / Orogiraafikii (Relief/Orographic)",
+          "en": "relief (orographic) rainfall"
+        },
+        "D": {
+          "en": "cyclonic rainfall",
+          "am": "ሳይክሎኒክ ዝናብ",
+          "om": "Rooba saayikloonikii"
+        },
+        "A": {
+          "en": "convectional rainfall",
+          "am": "ኮንቬክሽናል ዝናብ",
+          "om": "Rooba konveekshinaalaa"
+        }
+      }
+    },
+    {
+      "options": {
+        "C": {
+          "om": "10.0°C",
+          "am": "በ10.0°C",
+          "en": "10.0°C"
+        },
+        "B": {
+          "om": "6.4°C",
+          "am": "በ6.4°C",
+          "en": "6.4°C"
+        },
+        "A": {
+          "om": "1.5°C",
+          "am": "በ1.5°C",
+          "en": "1.5°C"
+        },
+        "D": {
+          "om": "0.64°C",
+          "am": "በ0.64°C",
+          "en": "0.64°C"
+        }
+      },
+      "id": 11,
+      "tier": "Tier 2",
+      "explanation": {
+        "am": "በትሮፖስፌር ውስጥ ከመሬት ገጽታ ወደ ላይ በወጣን ቁጥር አየሩ እየቀዘቀዘ ይሄዳል። ይህ መደበኛ የሙቀት መቀነስ ምጣኔ (Normal Lapse Rate) በአማካይ በየ1,000 ሜትር ከፍታ 6.4°C (ወይም በየ100 ሜትሩ 0.64°C) መቀነስን ያሳያል።",
+        "om": "Tirooppoosfeera keessatti fuula lafaa irraa gara gubbaatti yeroo ol ba'amu qilleensi ni qabbanaa'a. Giddu-galeessaan olka'iinsa meetira 1,000tti teempireecharri 6.4°C (ykn meetira 100tti 0.64°C) hir'ata.",
+        "en": "The normal environmental lapse rate in free air is an average drop of 6.4°C per 1,000 meters of ascent (equivalent to 0.64°C per 100 meters)."
+      },
+      "correctAnswer": "B",
+      "question": {
+        "om": "Seera hir'ina teempireecharaa (Normal Lapse Rate) bu'uureffachuun, tirooppoosfeera keessatti olka'iinsi meetira 1,000 dabaluun teempireecharri giddu-galeessaan hammam hir'ata?",
+        "am": "በትሮፖስፌር ንብርብር ውስጥ ባለው መደበኛ የሙቀት መቀነስ ምጣኔ (Normal Lapse Rate) መሠረት፣ ወደ ላይ በወጣን ቁጥር በየ 1,000 ሜትር ከፍታ የሙቀት መጠን በአማካይ በስንት ዲግሪ ሴልሺየስ ይቀንሳል?",
+        "en": "According to the normal lapse rate in the troposphere, air temperature decreases by an average of how much for every 1,000 meters of vertical elevation gain?"
+      }
+    },
+    {
+      "options": {
+        "B": {
+          "om": "Obembulaan cimaan fuula bishaanii irratti dhiibbaa waan uumuuf",
+          "am": "ኃይለኛ አውሎ ነፋሶች በባህሩ ወለል ላይ ከፍተኛ ጫና ስለሚፈጥሩ",
+          "en": "Tropical hurricanes generate intense downward pressure on the ocean floor."
+        },
+        "C": {
+          "en": "Gravitational pull from the moon is strongest across the Pacific basin.",
+          "om": "Humni harkisa ji'aa garba Paasifiik irratti guddaa waan ta'eef",
+          "am": "የጨረቃ የስበት ኃይል በፓሲፊክ ውቅያኖስ ላይ የበረታ በመሆኑ"
+        },
+        "D": {
+          "en": "The region marks active tectonic plate boundaries where oceanic plates collide and subduct.",
+          "om": "Naannichi sarara daangaa gabatee tektoonikii (Plates) walitti bu'aniifi caccabaniidha",
+          "am": "አካባቢው በርካታ የቴክቶኒክ ሰሌዳዎች (Plates) የሚጋጩበትና የሚሰነጣጠቁበት ቀጠና ስለሆነ"
+        },
+        "A": {
+          "en": "The Pacific Ocean contains the warmest tropical waters on Earth.",
+          "am": "የፓሲፊክ ውቅያኖስ እጅግ ሞቃታማ የባህር ውሃ ስላለው",
+          "om": "Garbi Paasifiik bishaan ho'aa waan qabuuf"
+        }
+      },
+      "explanation": {
+        "en": "The Circum-Pacific Belt (Ring of Fire) borders subduction zones and transform fault boundaries where oceanic plates continuously grind against and dive beneath continental plates, releasing seismic energy and generating magma.",
+        "am": "የፓሲፊክ የእሳት ቀለበት (Ring of Fire) የውቅያኖሱ ሰሌዳዎች ከመሬቱ ሰሌዳዎች ጋር የሚጋጩበትና አንዱ ከሌላው በታች የሚሰምጥበት (Subduction zone) ንቁ የቴክቶኒክ ድንበር በመሆኑ፣ ከፍተኛ የሆነ የመሬት መንቀጥቀጥና የእሳተ ገሞራ ፍንዳታ ይስተናገድበታል።",
+        "om": "Geengoon Abiddaa (Ring of Fire) naannoo gabateewwan tektoonikii garbaa fi dachee walitti bu'an waan ta'eef, dhiibbaa uumamuun kirkirri lafaa fi dhooqiinsi voolkaanoo baay'inaan keessatti mul'ata."
+      },
+      "id": 12,
+      "tier": "Tier 2",
+      "correctAnswer": "D",
+      "question": {
+        "om": "Addunyaa irratti kirkira lafaa keessaa 90% fi voolkaanoo keessaa 75% \"Geengoo Abiddaa\" (Ring of Fire) Paasifiik irratti kan argamaniif maaliifi?",
+        "am": "በዓለማችን ላይ ከሚከሰቱ የመሬት መንቀጥቀጦች 90 በመቶ እና ከሚገኙ ንቁ እሳተ ገሞራዎች 75 በመቶ የሚሆኑት በፓሲፊክ \"የእሳት ቀለበት\" (Ring of Fire) ዙሪያ የተከማቹት ለምንድን ነው?",
+        "en": "Why are roughly 90% of global earthquakes and 75% of the world's active volcanoes concentrated along the Pacific \"Ring of Fire\"?"
+      }
+    },
+    {
+      "options": {
+        "D": {
+          "en": "Normal faults involve chemical dissolution, while reverse faults involve physical weathering.",
+          "om": "Cabiinsi noormaalii caccabiinsa keemikaalaatiin, cabiinsi faallaa immoo kan fiizikaalaatiin uumama",
+          "am": "መደበኛ ስብራት በኬሚካላዊ ቅንብር ሲፈጠር፣ የተገላቢጦሽ ስብራት በአካላዊ መሸርሸር ይፈጠራል"
+        },
+        "A": {
+          "am": "መደበኛ ስብራት የሚፈጠረው በመሳሳብ (Tensional) ኃይል ሲሆን፣ የተገላቢጦሽ ስብራት ግን በመጨመቅ (Compressional) ኃይል ይፈጠራል",
+          "om": "Cabiinsi noormaalii humna harkisaa (Tension) tiin, cabiinsi faallaa immoo humna dhiibbaa (Compression) tiin uumama",
+          "en": "A normal fault is caused by tensional pulling stresses, while a reverse fault is caused by compressional squeezing stresses."
+        },
+        "B": {
+          "om": "Cabiinsi noormaalii gaara dacha'aa uuma, cabiinsi faallaa immoo cirracha gammoojjii uuma",
+          "am": "መደበኛ ስብራት የታጠፉ ተራራዎችን ሲፈጥር፣ የተገላቢጦሽ ስብራት ደግሞ የበረሃ አሸዋዎችን ይፈጥራል",
+          "en": "A normal fault creates fold mountains, while a reverse fault creates desert barchans."
+        },
+        "C": {
+          "en": "A normal fault occurs only in oceanic trenches, while a reverse fault occurs only on land.",
+          "om": "Cabiinsi noormaalii garba keessatti qofa, cabiinsi faallaa immoo lafarra qofa uumama",
+          "am": "መደበኛ ስብራት በውቅያኖስ ውስጥ ብቻ ሲከሰት፣ የተገላቢጦሽ ስብራት በየብስ ላይ ብቻ ይከሰታል"
+        }
+      },
+      "explanation": {
+        "en": "Tensional tectonic forces pull rocks apart, allowing the hanging wall to drop down along a normal fault. Compressional forces squeeze rocks together, forcing the hanging wall upward along a reverse fault.",
+        "om": "Humni harkisaa (Tension) dhagaa gara faallaa lamaatti yeroo harkisu cabiinsi noormaalii uumama. Humni dhiibbaa (Compression) immoo dhagoota walitti dhiibuun cabiinsa faallaa (Reverse fault) uuma.",
+        "am": "የመሬት ቅርፊት በመሳሳብ ኃይል (Tension) ወደ ተቃራኒ አቅጣጫ ሲሳብ አንደኛው አለት ወደ ታች ይንሸራተታል፤ ይህ መደበኛ ስብራት (Normal fault) ይባላል። በተቃራኒው አለቶች በመጨመቅ ኃይል (Compression) ሲገፋፉ አንዱ አለት ወደ ላይ ይወጣል፤ ይህም የተገላቢጦሽ ስብራት (Reverse fault) ይባላል።"
+      },
+      "id": 13,
+      "tier": "Tier 2",
+      "correctAnswer": "A",
+      "question": {
+        "am": "መደበኛ ስብራትን (Normal Fault) ከተገላቢጦሽ ስብራት (Reverse Fault) የሚለየው ዋናው የኃይል ልዩነት ምንድን ነው?",
+        "om": "Cabiinsa noormaalii (Normal fault) fi cabiinsa faallaa (Reverse fault) maaltu adda baasa?",
+        "en": "What structural difference distinguishes a normal fault from a reverse fault?"
+      }
+    },
+    {
+      "options": {
+        "C": {
+          "om": "Konveekshinii (Convection)",
+          "am": "ኮንቬክሽን (Convection)",
+          "en": "convection"
+        },
+        "B": {
+          "am": "ኮንዳክሽን (Conduction)",
+          "om": "Kondaakshinii (Conduction)",
+          "en": "conduction"
+        },
+        "A": {
+          "om": "Raadiyeeshinii (Radiation)",
+          "am": "ራዲየሽን (Radiation)",
+          "en": "radiation"
+        },
+        "D": {
+          "om": "Subilimeeshinii (Sublimation)",
+          "am": "ሳብሊሜሽን (Sublimation)",
+          "en": "sublimation"
+        }
+      },
+      "question": {
+        "om": "Qilleensi ho'aan sababa salphateef ol ba'ee, qilleensi qabbanaawaan immoo ulfaatee gad bu'uun daddarbiinsa ho'aa uumamu maal jedhama?",
+        "am": "ሞቃትና ቀላል የሆነ አየር ወደ ላይ ሲወጣ ቀዝቃዛና ከባድ አየር ወደ ታች በመውረድ የአየር ዝውውርን የሚያከናውንበት አቀባዊ የሙቀት መተላለፊያ ዘዴ ምን ይባላል?",
+        "en": "The vertical transfer of atmospheric heat driven by density differences—where warm, buoyant air expands and ascends while colder air sinks—is known as:"
+      },
+      "tier": "Tier 2",
+      "correctAnswer": "C",
+      "explanation": {
+        "om": "Konveekshiniin (Convection) dhangala'oo fi gaasii keessatti adeemsa ho'i sababa garaagarummaa ulfaatinaatiin (density) olii fi gadi itti daddarbudha.",
+        "am": "ኮንቬክሽን (Convection) ፈሳሾችና ጋዞች በክብደትና በሙቀት ልዩነት ምክንያት የሚያደርጉት አቀባዊ የሙቀት ዝውውር ነው። ራዲየሽን በሞገድ የሚጓዝ ሲሆን፣ ኮንዳክሽን ደግሞ በንክኪ የሚተላለፍ ሙቀት ነው።",
+        "en": "Convection is the vertical circulatory movement of thermal energy in fluids (liquids and gases) caused by density variations. Radiation travels in electromagnetic waves, and conduction requires direct molecular contact."
+      },
+      "id": 14
+    },
+    {
+      "correctAnswer": "D",
+      "question": {
+        "om": "Cabbii ykn bishaan cabbe tulluu irraa dhangala'oo osoo hin ta'in kallattiin gara hurka qilleensaatti yeroo jijjiiramu adeemsi kun maal jedhama?",
+        "am": "በተራራ አናት ላይ የሚገኝ በረዶ ወደ ፈሳሽ ውሃነት ሳይቀየር በቀጥታ ወደ አየር ትነት (Gas) ሲለወጥ ሂደቱ ምን ይባላል?",
+        "en": "What thermodynamic process occurs when high-altitude snow or glacial ice changes directly into airborne water vapor without melting into liquid water first?"
+      },
+      "explanation": {
+        "en": "Sublimation is the direct phase transition from a solid (ice) to a gas (water vapor). The reverse transition, from vapor directly to solid ice crystals, is called deposition.",
+        "om": "Wanti jabaataan (cabbii) kallattiin gara gaasiitti yoo jijjiirame subilimeeshinii (Sublimation) jedhama. Gaasiin kallattiin gara cabbiitti jijjiiramuun immoo kuufama (Deposition) jedhama.",
+        "am": "አንድ ጠጣር ነገር (በረዶ) ሳይቀልጥ በቀጥታ ወደ ትነት ሲቀየር ሳብሊሜሽን (Sublimation) ይባላል። በተቃራኒው ትነት በቀጥታ ወደ ጠጣር በረዶነት ሲቀየር ዲፖዚሽን (Deposition) ይባላል።"
+      },
+      "id": 15,
+      "tier": "Tier 2",
+      "options": {
+        "A": {
+          "en": "Evaporation",
+          "am": "ኢቫፖሬሽን (Evaporation)",
+          "om": "Hurkuu (Evaporation)"
+        },
+        "D": {
+          "am": "ሳብሊሜሽን (Sublimation)",
+          "om": "Subilimeeshinii (Sublimation)",
+          "en": "Sublimation"
+        },
+        "C": {
+          "en": "Deposition",
+          "om": "Kuufama (Deposition)",
+          "am": "ዲፖዚሽን (Deposition)"
+        },
+        "B": {
+          "en": "Condensation",
+          "am": "ኮንደንሴሽን (Condensation)",
+          "om": "Itituu (Condensation)"
+        }
+      }
+    },
+    {
+      "options": {
+        "C": {
+          "en": "Heavy cloud layers trap outgoing longwave terrestrial heat.",
+          "om": "Duumessi furdaan ho'a dachee ukkaamsee waan qabuuf",
+          "am": "ወፍራም ደመናዎች የመሬትን ሙቀት አምቀው ስለሚይዙ"
+        },
+        "B": {
+          "om": "Baqqanni oozoonii carallaa altiraavaayoleetii xuuxuun ho'a waan uumuuf",
+          "am": "በውስጡ ያለው የኦዞን ንብርብር አልትራቫዮሌት የፀሐይ ጨረርን ስለሚመጥ",
+          "en": "Ozone molecules absorb incoming solar ultraviolet radiation and release thermal energy."
+        },
+        "A": {
+          "am": "የሚቃጠሉ ሚቲዎሮይዶች ሙቀት ስለሚፈጥሩ",
+          "om": "Caccabaan meetiyooroyidii waan gubatuuf",
+          "en": "Frictional heat from burning meteoroids warms the entire layer."
+        },
+        "D": {
+          "en": "Strong jet streams compress and heat the stratospheric gases.",
+          "om": "Bubbeen jeet istiriimii qilleensa waan ho'isuuf",
+          "am": "ኃይለኛ የጄት ስትሪም ንፋሶች አየሩን ስለሚሞቁት"
+        }
+      },
+      "explanation": {
+        "am": "በስትራቶስፌር ውስጥ የሚገኘው የኦዞን ጋዝ ንብርብር (Ozone layer) ከፀሐይ የሚመጣውን አደገኛ የአልትራቫዮሌት (UV) ጨረር ስለሚመጥ ሙቀትን ያመነጫል፤ በመሆኑም ወደ ላይ በወጣን ቁጥር የሙቀት መጠኑ ይጨምራል።",
+        "om": "Istiraatoosfeeraa keessatti baqqanni oozoonii (O₃) carallaa aduu altiraavaayoleetii (UV) waan xuuxuuf ho'i ni uumama; kanaanis olka'iinsi yoo dabalu teempireecharri dabalaa deema.",
+        "en": "The stratosphere contains the ozone layer (O₃). Ozone absorbs energetic ultraviolet (UV) radiation from the sun, converting it to heat and causing a temperature inversion where air warms with height up to the stratopause."
+      },
+      "question": {
+        "am": "ከትሮፖስፌር በተቃራኒ፣ በስትራቶስፌር (Stratosphere) ንብርብር ውስጥ ወደ ላይ በወጣን ቁጥር የሙቀት መጠን እየጨመረ የሚሄደው በምን ምክንያት ነው?",
+        "om": "Baqqana istiraatoosfeeraa (Stratosphere) keessatti olka'iinsi yoo dabalu teempireecharri kan dabalu maaliifi?",
+        "en": "Why do temperatures in the stratosphere rise with increasing altitude, in direct contrast to the troposphere below it?"
+      },
+      "correctAnswer": "B",
+      "tier": "Tier 2",
+      "id": 16
+    },
+    {
+      "options": {
+        "A": {
+          "om": "Baarkaan (Barchan)",
+          "am": "ባርካን (Barchan)",
+          "en": "barchans"
+        },
+        "D": {
+          "en": "laccoliths",
+          "am": "ላኮሊዝ (Laccolith)",
+          "om": "Laakkoliis (Laccolith)"
+        },
+        "C": {
+          "en": "screes (talus)",
+          "om": "Skiriis (Screes/Talus)",
+          "am": "ስክሪስ (Screes/Talus)"
+        },
+        "B": {
+          "om": "Istalaagmaayit (Stalagmite)",
+          "am": "ስታላግማይት (Stalagmite)",
+          "en": "stalagmites"
+        }
+      },
+      "tier": "Tier 2",
+      "question": {
+        "en": "In cold mountainous climates, jagged rock fragments that break off cliffs through freeze-thaw cycles and pile up at the base of slopes are called:",
+        "am": "በቀዝቃዛ ተራራማ አካባቢዎች ውሃ በአለት ስንጥቆች ውስጥ ገብቶ በሚቀዘቅዝበትና በሚቀልጥበት ጊዜ አለቶች ተሰባብረው በተራራው ስር የሚከመሩት ሹል ድንጋዮች ምን ይባላሉ?",
+        "om": "Naannoo qabbanaawaa tulluurratti bishaan dhooqa dhagaa keessatti ititee dhagaa caccabsee jala tulluutti yeroo tuulu maal jedhama?"
+      },
+      "correctAnswer": "C",
+      "id": 17,
+      "explanation": {
+        "en": "Frost wedging forces water into rock cracks; upon freezing, water expands by ~9% and wedges the rock apart. The resulting angular rock fragments collect at the foot of mountain slopes as screes (talus).",
+        "om": "Bishaan cabbii ta'ee yeroo ititu 9% waan babal'atuuf dhagaa baqaqsa (Frost wedging). Dhagoonni caccaban kunneen jala tulluutti yeroo tuulaman \"skiriis\" (Screes) jedhamu.",
+        "am": "ውሃ ወደ በረዶነት ሲቀየር በ9 በመቶ ስለሚሰፋ በአለቱ ላይ ጫና ፈጥሮ ይሰነጥቀዋል (Frost wedging)። በዚህ ሂደት ተሰባብረው በተራራው ግርጌ የሚከመሩ ፍርስራሽ ድንጋዮች \"ስክሪስ\" (Screes) ይባላሉ።"
+      }
+    },
+    {
+      "options": {
+        "B": {
+          "om": "Yeroo bonaa roobni walitti fufiinsaan waan roobuuf",
+          "am": "በበጋ ወቅት ያለማቋረጥ ከባድ ዝናብ ስለሚዘንብ",
+          "en": "Continuous rainfall during Bega keeps daytime temperatures unusually low."
+        },
+        "C": {
+          "am": "ጥቅጥቅ ያሉ ደመናዎች ሌሊትና ቀን ስለሚሸፍኑት",
+          "om": "Duumessi furdaan halkanis guyyaas waan haguuguuf",
+          "en": "Dense cloud cover blankets the highlands day and night."
+        },
+        "D": {
+          "en": "Active volcanic fissures across the plateau heat the soil only during the afternoon.",
+          "am": "የእሳተ ገሞራ ፍንዳታዎች በከሰዓት በኋላ ብቻ ስለሚከሰቱ",
+          "om": "Voolkaanoon guyyaa qofa dhooqee lafa waan ho'isuuf"
+        },
+        "A": {
+          "om": "Duumessi waan hin jirreef guyyaa ifti aduu guutuun seena, halkan immoo ho'i saffisaan baha",
+          "am": "ሰማዩ ደመና-አልባና ጥርት ያለ በመሆኑ በቀን ከፍተኛ ሙቀት ገብቶ በሌሊት በፍጥነት ስለሚወጣ",
+          "en": "Clear, cloudless skies allow intense solar heating by day and rapid loss of terrestrial heat at night."
+        }
+      },
+      "explanation": {
+        "en": "During Bega, the absence of clouds allows unhindered solar insolation to heat the surface during daylight hours. At night, without clouds to trap terrestrial radiation, heat escapes into space, causing temperatures to drop sharply.",
+        "om": "Bona keessa samiin qulqulluu waan ta'eef guyyaa ifti aduu lafa baay'ee ho'isa; halkan immoo duumessi ho'a deebisu waan hin jirreef ho'i dachee saffisaan qilleensatti dhangala'a; kanaanis halkanni ni qabbanaa'a.",
+        "am": "በበጋ ወቅት ሰማይ ላይ ደመና ባለመኖሩ ምክንያት በቀን ፀሐይ መሬቱን ክፉኛ ታሞቀዋለች፤ በሌሊት ደግሞ ሙቀቱን የሚመልስ ደመና ባለመኖሩ የተከማቸው ሙቀት በፍጥነት ወደ ህዋ ያመልጣል፤ ይህም ሌሊቱ በጣም እንዲበርድና የቀንና ሌሊት ልዩነቱ ሰፊ እንዲሆን ያደርጋል።"
+      },
+      "tier": "Tier 2",
+      "question": {
+        "am": "በኢትዮጵያ ደጋማ አካባቢዎች በበጋ (Bega) ወቅት የቀንና የሌሊት የሙቀት ልዩነት (High Diurnal Range) በጣም ከፍተኛ የሚሆነው ለምንድን ነው?",
+        "om": "Baddaa Itoophiyaa keessatti yeroo Bonaa (Bega) garaagarummaan ho'a guyyaa fi halkan gidduu (Diurnal range) maaliif bal'ata?",
+        "en": "Why do the Ethiopian highlands experience a high daily (diurnal) temperature range during the dry Bega (winter) season?"
+      },
+      "correctAnswer": "A",
+      "id": 18
+    },
+    {
+      "explanation": {
+        "en": "A dyke is a discordant, vertical or steeply inclined sheet of magma that cuts across existing rock layers. A sill is a concordant, horizontal sheet injected parallel between bedding planes.",
+        "am": "ማግማ የአለቶችን ንብርብር በአቀባዊ (Vertical) ሰንጥቆ ሲረጋ \"ዳይክ\" (Dyke) ይባላል። የአለቶቹን ንብርብር ተከትሎ በአግድም (Horizontal) ሲረጋ ግን \"ሲል\" (Sill) ይባላል።",
+        "om": "Maagmaan baqqana dhagaa tarsaasee ol-dhaabbachuun (Vertical) yoo itite \"daayikii\" (Dyke) jedhama. Dalga (Horizontal) yoo itite immoo \"siilii\" (Sill) jedhama."
+      },
+      "question": {
+        "am": "ከመሬት በታች የቀለጠ ማግማ የአለቶችን ንብርብር በአቀባዊ (Vertical) መስመር ቆርጦ ሲረጋ የሚፈጠረው ውስጣዊ የእሳተ ገሞራ አለት ምን ይባላል?",
+        "om": "Dhagaan dhangala'aan (Maagmaan) baqqana dhagaa qaxxaamuree kallattii ol-dhaabbataadhaan (Vertical) yeroo ititu boca akkamii uuma?",
+        "en": "An intrusive igneous rock body that solidifies as a vertical or near-vertical sheet cutting across surrounding rock strata is called a:"
+      },
+      "id": 19,
+      "correctAnswer": "B",
+      "options": {
+        "D": {
+          "om": "Kaaldeeraa (Caldera)",
+          "am": "ካልዴራ (Caldera)",
+          "en": "caldera"
+        },
+        "A": {
+          "om": "Siilii (Sill)",
+          "am": "ሲል (Sill)",
+          "en": "sill"
+        },
+        "B": {
+          "en": "dyke",
+          "om": "Daayikii (Dyke)",
+          "am": "ዳይክ (Dyke)"
+        },
+        "C": {
+          "om": "Baasoliis (Batholith)",
+          "am": "ባቶሊዝ (Batholith)",
+          "en": "batholith"
+        }
+      },
+      "tier": "Tier 2"
+    },
+    {
+      "correctAnswer": "D",
+      "id": 20,
+      "options": {
+        "A": {
+          "om": "Yeroo hunda obembulaa cimaa uuma",
+          "am": "ዓመቱን ሙሉ ከባድ የዝናብ አውሎ ንፋስ ያስከትላል",
+          "en": "They generate heavy, continuous tropical monsoons."
+        },
+        "D": {
+          "am": "አየሩን በማቀዝቀዝ እና ትነትን በመግታት የባህር ዳርቻ በረሃዎችን ይፈጥራል",
+          "om": "Qilleensa naannichaa qabbaneessee hurkuufi rooba dhowwuun gammoojjii qarqara galaanaa uuma",
+          "en": "They chill the lower atmosphere, creating stable air that inhibits rainfall and forms coastal deserts."
+        },
+        "C": {
+          "en": "They cause high rates of daily convectional thunderstorms.",
+          "om": "Guyyaa hunda rooba cimaa uuma",
+          "am": "በየቀኑ ከሰዓት በኋላ የነጎድጓድ ዝናብ ይፈጥራል"
+        },
+        "B": {
+          "en": "They increase the humidity and temperature of the onshore air.",
+          "om": "Qilleensa naannichaa ho'isee jiidha kennaaf",
+          "am": "የባህር ዳርቻውን አየር እንዲሞቅና እርጥበት እንዲያገኝ ያደርጋል"
+        }
+      },
+      "question": {
+        "am": "ቀዝቃዛ የውቅያኖስ ሞገድ (Cold Ocean Current) በባህር ዳርቻ በሚገኙ የየብስ ክፍሎች ላይ ምን ዓይነት የአየር ንብረት ተፅዕኖ ያሳድራል?",
+        "om": "Yaatuun garbaa qabbanaawaan (Cold ocean current) qilleensa naannoo qarqara galaanaa irratti dhiibbaa akkamii qabaata?",
+        "en": "What climatic effect do cold ocean currents typically exert on adjacent coastal landmasses?"
+      },
+      "tier": "Tier 2",
+      "explanation": {
+        "om": "Yaatuun garbaa qabbanaawaan qilleensa gubbaa isaa jiru qabbaneessuun akka ol hin hurkine taasisa. Kunis duumessiifi roobni akka hin uumamne waan godhuuf gammoojjiin qarqara galaanaa (fakkeenyaaf Naamiib) akka uumamu taasisa.",
+        "am": "ቀዝቃዛ የውቅያኖስ ሞገዶች በላያቸው የሚያልፈውን አየር ስለሚያቀዘቅዙት አየሩ ወደ ላይ ተንኖ ደመና እንዳይሰራ ያደርጋሉ። ይህም በባህር ዳርቻዎች ላይ የበረሃማነት ሁኔታ (ለምሳሌ የናሚብ እና የአታካማ በረሃዎች) እንዲፈጠር ምክንያት ይሆናል።",
+        "en": "Cold ocean currents cool the air blowing over them, increasing air stability and preventing the vertical convection needed for cloud formation. This drying effect often creates coastal deserts (such as the Namib and Atacama deserts)."
+      }
+    },
+    {
+      "correctAnswer": "A",
+      "question": {
+        "om": "Magaalaan qarqara galaanaa (meetira 0) irratti argamtu teempireecharri ishee 30°C dha. Seera lapse rate (meetira 1,000tti 6.4°C) fayyadamuun, magaalaa tulluurra meetira 2,500 olka'iinsa irratti argamtu ho'i ishee meeqa ta'a?",
+        "am": "በባህር ጠለል (0 ሜትር) ላይ የምትገኝ አንዲት የወደብ ከተማ የሙቀት መጠኗ 30°C ነው። መደበኛውን የሙቀት መቀነስ ምጣኔ (6.4°C በየ 1,000 ሜትር) በመጠቀም፣ በ2,500 ሜትር ከፍታ ላይ በሚገኝ ተራራማ ከተማ ላይ የሚኖረው የሙቀት መጠን ስንት ይሆናል?",
+        "en": "A coastal weather station at sea level (0 meters) records an air temperature of 30°C. Using the normal lapse rate (6.4°C per 1,000 meters), what is the calculated air temperature atop an adjacent mountain pass at an elevation of 2,500 meters?"
+      },
+      "explanation": {
+        "am": "ስሌት፦ 1. የከፍታ ልዩነት = 2,500 ሜትር። 2. የሚቀንሰው ሙቀት = (2,500 / 1,000) × 6.4°C = 2.5 × 6.4°C = 16.0°C ቅነሳ። 3. የተራራው ሙቀት = 30.0°C - 16.0°C = 14.0°C ይሆናል።",
+        "om": "Shallaggii: 1. Garaagarummaa olka'iinsaa = 2,500 meetira. 2. Ho'a hir'atu = (2,500 / 1,000) × 6.4°C = 2.5 × 6.4°C = 16.0°C hir'ata. 3. Teempireechara tulluurraa = 30.0°C - 16.0°C = 14.0°C ta'a.",
+        "en": "Step 1: Calculate the temperature drop over 2,500 meters: (2,500 / 1,000) × 6.4°C = 2.5 × 6.4°C = 16.0°C reduction. Step 2: Subtract the drop from the base temperature: 30.0°C - 16.0°C = 14.0°C."
+      },
+      "id": 21,
+      "tier": "Tier 3",
+      "options": {
+        "B": {
+          "en": "16.0°C",
+          "om": "16.0°C",
+          "am": "16.0°C"
+        },
+        "C": {
+          "en": "23.6°C",
+          "om": "23.6°C",
+          "am": "23.6°C"
+        },
+        "D": {
+          "om": "8.4°C",
+          "am": "8.4°C",
+          "en": "8.4°C"
+        },
+        "A": {
+          "om": "14.0°C",
+          "am": "14.0°C",
+          "en": "14.0°C"
+        }
+      }
+    },
+    {
+      "id": 22,
+      "correctAnswer": "C",
+      "question": {
+        "en": "A meteorological station recorded its warmest monthly mean temperature in June at 26°C and its coolest monthly mean temperature in January at 12°C. What is the annual range of temperature for this station?",
+        "am": "በአንድ የሚቲዎሮሎጂ ጣቢያ ከፍተኛው አማካይ ወርሃዊ ሙቀት በሰኔ ወር 26°C ሲሆን፣ ዝቅተኛው ደግሞ በጥር ወር 12°C ሆኖ ተመዝግቧል። የዚህ ጣቢያ ዓመታዊ የሙቀት ልዩነት (Annual Range of Temperature) ስንት ነው?",
+        "om": "Buufata meetiyoorooloojii tokkotti ho'i ji'a ho'aa (Waxabajjii) 26°C fi ji'a qabbanaawaa (Amajjii) 12°C yoo ta'e, garaagarummaan ho'a waggaa (Annual range of temperature) meeqa?"
+      },
+      "options": {
+        "D": {
+          "en": "7°C",
+          "am": "7°C",
+          "om": "7°C"
+        },
+        "A": {
+          "en": "38°C",
+          "am": "38°C",
+          "om": "38°C"
+        },
+        "B": {
+          "en": "19°C",
+          "om": "19°C",
+          "am": "19°C"
+        },
+        "C": {
+          "am": "14°C",
+          "om": "14°C",
+          "en": "14°C"
+        }
+      },
+      "explanation": {
+        "om": "Garaagarummaan ho'a waggaa (Annual Range) kan shallagamu ho'a ji'a ho'aa irraa ho'a ji'a qabbanaawaa hir'isuuni: 26°C - 12°C = 14°C ta'a.",
+        "am": "ዓመታዊ የሙቀት ልዩነት (Annual Range) የሚሰላው የሞቃታማውን ወር የሙቀት መጠን ከቀዝቃዛው ወር በመቀነስ ነው፦ 26°C - 12°C = 14°C ይሆናል።",
+        "en": "The annual range of temperature is calculated as: Hottest Month Mean - Coldest Month Mean. Here: 26°C - 12°C = 14°C."
+      },
+      "tier": "Tier 3"
+    },
+    {
+      "id": 23,
+      "options": {
+        "C": {
+          "en": "Splitting caused by growing tree roots in bedrock joints",
+          "om": "Hiddi mukaa dhagaa keessa seenee yoo babal'isu",
+          "am": "የተክሎች ስር በአለቶች ስንጥቅ ውስጥ ገብቶ አለቶችን ሲያፈነዳ"
+        },
+        "B": {
+          "en": "Mechanical abrasion by windblown sand particles",
+          "am": "በበረሃ ንፋስ በሚነፍስ አሸዋ አለቶች ሲፋቀቁ",
+          "om": "Bubbeen cirracha dhagaatti rukutuun"
+        },
+        "A": {
+          "am": "በከፍተኛ የቀንና የሌሊት የሙቀት ልዩነት አለቶች ሲለጠጡና ሲኮማተሩ",
+          "om": "Ho'aa fi qabbanaan dhagaan yeroo diriiruufi konyanyau",
+          "en": "Thermal expansion and contraction caused by diurnal heating"
+        },
+        "D": {
+          "om": "Kaarboneeshinii: bishaan roobaa kaarboon daayoksaayidii wajjin walnyaatee asiidii kaarboonikii uumuun dhagaa nooraa yeroo baqsu",
+          "am": "የዝናብ ውሃ ከካርቦን ዳይኦክሳይድ ጋር በመዋሃድ ካርቦኒክ አሲድ ፈጥሮ የኖራ ድንጋይን (Limestone) ሲያቀልጥ",
+          "en": "Carbonation, where rainwater absorbs carbon dioxide to form weak carbonic acid that dissolves limestone"
+        }
+      },
+      "question": {
+        "en": "Subterranean limestone caves, stalactites, and stalagmites are produced primarily by which chemical weathering process?",
+        "om": "Holqawwan dhagaa nooraa (Limestone caves), istalaaktaayitii fi istalaagmaayitiin adeemsa caccabiinsa keemikaalaa isa kamiin uumamu?",
+        "am": "ከመሬት በታች የሚገኙ የኖራ ድንጋይ ዋሻዎች (Caves)፣ ስታላክታይት እና ስታላግማይቶች በዋናነት በየትኛው የኬሚካላዊ የአለት መሸርሸር ሂደት ይፈጠራሉ?"
+      },
+      "tier": "Tier 3",
+      "correctAnswer": "D",
+      "explanation": {
+        "am": "የዝናብ ውሃ በከባቢ አየር ውስጥ ሲያልፍ ካርቦን ዳይኦክሳይድን በመምጠጥ ደካማ ካርቦኒክ አሲድ (H₂CO₃) ይፈጥራል። ይህ አሲዳማ ውሃ በኖራ ድንጋይ (Calcium carbonate) ውስጥ ሲሰርግ ድንጋዩን ሟሙቶ ዋሻዎችን፣ ከጣሪያ የሚንጠለጠሉ ስታላክታይቶችንና ከመሬት የሚበቅሉ ስታላግማይቶችን ይፈጥራል።",
+        "om": "Bishaan roobaa qilleensa keessa yeroo darbu kaarboon daayoksaayidii xuuxuun asiidii kaarboonikii laafaa (H₂CO₃) uuma. Asiidiin kun dhagaa nooraa keessa seenuun baqsee holqawwanii fi kolfawwan akka istalaaktaayitii uuma.",
+        "en": "As rain falls through the atmosphere, it absorbs carbon dioxide (CO₂) to create weak carbonic acid (H₂CO₃). When this acidic groundwater seeps through limestone formations (calcium carbonate), it dissolves the rock, forming underground caves and calcium deposits (stalactites and stalagmites)."
+      }
+    },
+    {
+      "explanation": {
+        "en": "Because Ethiopia is situated near the equator (roughly between 3°N and 15°N), the midday sun is overhead or nearly overhead year-round. This regular receipt of solar insolation results in small variations in daylight hours and a low annual temperature range.",
+        "am": "ኢትዮጵያ ከኢኳተር በስተሰሜን በ3° እና 15° ኬክሮስ መካከል (በሐሩር ክልል) ስለምትገኝ፣ የፀሐይ ቀጥተኛ ጨረር በዓመት ሁለት ጊዜ ያርፍባታል። የቀንና የሌሊት ርዝማኔውም በዓመቱ ውስጥ ብዙ የማይለያይ በመሆኑ ዓመታዊ የሙቀት ልዩነቷ አነስተኛ ነው።",
+        "om": "Itoophiyaan sarara ikweeteriitti dhihoo (3°N hanga 15°N) waan argamtuuf, aduun waggaa keessatti yeroo lama kallattiin irra qubata. Dheerinni guyyaa fi halkanis waggaa guutuu garaagarummaa xiqqaa waan qabuuf garaagarummaan ho'a waggaa xiqqaadha."
+      },
+      "correctAnswer": "B",
+      "question": {
+        "om": "Itoophiyaan garaagarummaa ho'a guyyaa bal'aa qabaattus, garaagarummaan ho'a waggaa (Annual range) ishee maaliif xiqqaa ta'e?",
+        "am": "ኢትዮጵያ በዕለታዊ የአየር ሁኔታዋ ሰፊ ልዩነት ቢኖራትም፣ ዓመታዊ የሙቀት ልዩነቷ (Annual Range of Temperature) ግን ዝቅተኛ የሆነው በምን ምክንያት ነው?",
+        "en": "Why does Ethiopia experience a relatively low annual range of temperature throughout the year despite having wide differences in daily weather?"
+      },
+      "options": {
+        "A": {
+          "om": "Duumessi furdaan waggaa guutuu aduu waan dhowwuuf",
+          "am": "ዓመቱን ሙሉ ጥቅጥቅ ያሉ ደመናዎች የፀሐይ ብርሃንን ስለሚከልሉ",
+          "en": "Heavy cloud cover completely blocks sunlight in all twelve months."
+        },
+        "D": {
+          "en": "The Ethiopian highlands are shielded from solar rays by surrounding deserts.",
+          "am": "የኢትዮጵያ ደጋማ ቦታዎች በበረሃዎች የተከበቡ በመሆናቸው",
+          "om": "Tulluuwwan Itoophiyaa gammoojjiidhaan waan marfamaniif"
+        },
+        "C": {
+          "en": "Warm ocean currents flow through the Great Rift Valley lakes.",
+          "om": "Haroowwan Riiwft Vaalii yaatuu bishaanii ho'aa waan maddisiisaniif",
+          "am": "የታላቁ ስምጥ ሸለቆ ሀይቆች ሞቃታማ የባህር ሞገድ ስለሚያመነጩ"
+        },
+        "B": {
+          "am": "በሞቃታማው የኬክሮስ ቀጠና (ኢኳተር አቅራቢያ) ስለምትገኝና ዓመቱን ሙሉ ተመጣጣኝ የፀሐይ ጨረር ስለምታገኝ",
+          "om": "Sarara dalgee (Equator) tti dhihoo taatee waggaa guutuu ifti aduu madaalawaan waan argamuuf",
+          "en": "Its tropical latitudinal location ensures nearly overhead solar rays twice a year with minimal variation in day length."
+        }
+      },
+      "tier": "Tier 3",
+      "id": 24
+    },
+    {
+      "tier": "Tier 3",
+      "options": {
+        "C": {
+          "en": "A crater forms only beneath the ocean floor, while a caldera forms exclusively in desert environments.",
+          "am": "ክሬተር የሚፈጠረው በውቅያኖስ ወለል ላይ ብቻ ሲሆን፣ ካልዴራ ደግሞ በበረሃ ውስጥ ብቻ ይፈጠራል",
+          "om": "Kireetariin garba keessatti qofa, kaaldeeraan gammoojjii keessatti qofa uumama"
+        },
+        "B": {
+          "en": "A crater contains molten magma, while a caldera contains only solid ice.",
+          "om": "Kireetariin laavaa qaba, kaaldeeraan garuu cabbii qofa qaba",
+          "am": "ክሬተር በውስጡ ቀልጦ የፈሰሰ ማግማ ሲይዝ፣ ካልዴራ ግን ጠጣር በረዶ ብቻ ይይዛል"
+        },
+        "A": {
+          "am": "ካልዴራ የማግማ ማከማቻ ክፍተት ሲፈርስ የሚፈጠር እጅግ ሰፊ ተፋሰስ ሲሆን፣ ክሬተር ግን በአንጻሩ አነስተኛ የእሳተ ገሞራ አፍ ቀዳዳ ነው",
+          "om": "Kaaldeeraan dhooqa bal'aa yoo ta'u kuusaan maagmaa jalaa dhangala'ee jiguun uumama, kireetariin garuu afaan voolkaanoo xiqqaadha",
+          "en": "A caldera is a collapsed, significantly wider basin formed when a magma chamber empties, while a crater is a smaller vent opening."
+        },
+        "D": {
+          "om": "Kaaldeeraan dhagaa keessaa yoo ta'u, kireetariin dirree laavaati",
+          "am": "ካልዴራ ውስጣዊ የአለት ክምችት ሲሆን፣ ክሬተር ግን የላቫ ሜዳ ነው",
+          "en": "A caldera is an intrusive igneous sill, while a crater is an extrusive lava plateau."
+        }
+      },
+      "correctAnswer": "A",
+      "id": 25,
+      "explanation": {
+        "am": "ክሬተር የእሳተ ገሞራ ተራራ ጫፍ ላይ የሚገኝ መደበኛ የፈንጂ አፍ ቀዳዳ ነው። ካልዴራ ግን ከፍተኛ ፍንዳታ ከተካሄደ በኋላ ወይም የማግማው ማከማቻ ሲጎድል የተራራው ጫፍ ወደ ውስጥ ተደርምሶ የሚፈጠር እጅግ ሰፊና ትልቅ ጎድጓዳ ተፋሰስ ነው (እንደ ዝቋላ ወይም ወንጪ ሀይቅ)።",
+        "om": "Kireetariin afaan voolkaanoo uumamaa isa xiqqaadha. Kaaldeeraan garuu dhooqiinsa guddaa booda kuusaan maagmaa jala jiru dhumee fiixeen gaara voolkaanoo sun gara keessaatti yeroo jigu dhooqa bal'aa (caldera) uumamuudha (Fkn. Haroo Zuqwaalaa ykn Wonchii).",
+        "en": "A crater is a circular, funnel-like vent depression at a volcanic summit. A caldera is a much larger basin (often several kilometers wide) formed when an explosive eruption or magma withdrawal causes the volcano's summit cone to collapse inward."
+      },
+      "question": {
+        "am": "በእሳተ ገሞራ ፍንዳታ ወቅት በሚፈጠሩት ክሬተር (Crater) እና ካልዴራ (Caldera) መካከል ያለው ዋነኛው ልዩነት ምንድን ነው?",
+        "om": "Kireetarii (Crater) fi Kaaldeeraa (Caldera) gidduu garaagarummaan boca teessumaa inni guddaan maaldha?",
+        "en": "What is the primary morphological difference between a volcanic crater and a caldera?"
+      }
+    },
+    {
+      "question": {
+        "om": "Lafa qullaa tulluurraa irratti dhiqamni biyyoo lolaa bishaaniin sadarkaa sadarkaan mul'atu isa kami?",
+        "am": "ዛፎች በተጨፈጨፉበት ተዳፋት መሬት ላይ በፈሳሽ ውሃ አማካኝነት የሚከሰተውን የአፈር መሸርሸር ትክክለኛ የደረጃ ቅደም ተከተል የሚያሳየው የትኛው ነው?",
+        "en": "Which of the following correctly outlines the progressive stages of running water erosion on a deforested slope?"
+      },
+      "tier": "Tier 3",
+      "explanation": {
+        "om": "Dhiqamni biyyoo duraan durse fuula lafaarraa baaqqee bal'aadhaan kaasa (Sheet erosion); itti aansee bo'oo xixinnoo baasa (Rill erosion); dhuma irratti bo'oowwan walitti makamuun qilee ykn dhooqa guddaa uumu (Gully erosion).",
+        "am": "የውሃ መሸርሸር በመጀመሪያ ላዩን እንደ ምንጣፍ ገፎ በሚወስደው የሽፋን (Sheet) ሽርሸራ ይጀምራል፤ ከዚያም አነስተኛ መስመሮችን ወደሚቀደው የቦይ (Rill) ሽርሸራ ያድጋል፤ በመጨረሻም ጥልቅ ገደሎችን ወደሚቆፍረው የሸለቆ (Gully) ሽርሸራነት ይለወጣል።",
+        "en": "Water erosion begins as sheet erosion (a uniform layer of topsoil removed by surface runoff), progresses to rill erosion (small, shallow runoff channels cut into fields), and ends in gully erosion (deep, wide gorges carved into hillsides)."
+      },
+      "options": {
+        "B": {
+          "en": "Barchan formation → Exfoliation → Scree development",
+          "am": "የባርካን አሸዋ ክምችት → ኤክስፎሊዬሽን → የስክሪስ ክምችት",
+          "om": "Baarkaan → Caccabiinsa qolaa → Skiriis"
+        },
+        "C": {
+          "om": "Dhiqama baaqqee (Sheet) → Dhiqama bo'oo (Rill) → Dhiqama qilee (Gully)",
+          "am": "የሽፋን (Sheet) ሽርሸራ → የቦይ (Rill) ሽርሸራ → የሸለቆ (Gully) ሽርሸራ",
+          "en": "Sheet erosion → Rill erosion → Gully erosion"
+        },
+        "D": {
+          "am": "የስታላክታይት እድገት → ዲኑዴሽን → ስብራት",
+          "om": "Istalaaktaayitii → Dinuudeshinii → Cabiinsa",
+          "en": "Stalactite growth → Denudation → Faulting"
+        },
+        "A": {
+          "am": "የሸለቆ (Gully) ሽርሸራ → የቦይ (Rill) ሽርሸራ → የሽፋን (Sheet) ሽርሸራ",
+          "om": "Dhiqama qilee (Gully) → Dhiqama bo'oo (Rill) → Dhiqama baaqqee (Sheet)",
+          "en": "Gully erosion → Rill erosion → Sheet erosion"
+        }
+      },
+      "correctAnswer": "C",
+      "id": 26
+    },
+    {
+      "question": {
+        "om": "Qilleensi dhiibbaa ol'aanaa kibbaa irraa ka'ee gara dhiibbaa gad-aanaa kaabaatti bubbisu maqaa akkamiin waamama?",
+        "am": "በደቡብ አቅጣጫ ከሚገኝ ከፍተኛ የአየር ግፊት ተነስቶ በሰሜን አቅጣጫ ወደሚገኝ ዝቅተኛ የአየር ግፊት የሚነፍስ አየር ምን ተብሎ ይጠራል?",
+        "en": "An air current blowing from a high-pressure zone in the south toward a low-pressure center in the north is named:"
+      },
+      "id": 27,
+      "correctAnswer": "B",
+      "tier": "Tier 3",
+      "explanation": {
+        "en": "In meteorology, winds are always named after the compass direction from which they originate, not the direction toward which they blow. A wind originating in the south and traveling north is a southerly wind.",
+        "om": "Seera meetiwoorooloojiitiin bubbeen yeroo hunda maqaa kan argatu kallattii irraa ka'uuni malee kallattii itti adeemuun miti. Kanaafuu, qilleensi kibbaa ka'ee gara kaabaatti deemu \"Qilleensa Kibbaa\" (Southerly wind) jedhama.",
+        "am": "በሜትሮሎጂ ህግ መሠረት ንፋስ ስያሜ የሚሰጠው ከሚነሳበት (ከሚመጣበት) አቅጣጫ እንጂ ወደሚሄድበት አይደለም። ስለዚህ ከደቡብ ተነስቶ ወደ ሰሜን የሚነፍስ ንፋስ \"የደቡብ ንፋስ\" (Southerly wind) ይባላል።"
+      },
+      "options": {
+        "D": {
+          "en": "a westerly jet stream",
+          "om": "Jeet istiriimii Dhihaa (Westerly jet stream)",
+          "am": "የምዕራብ ጄት ስትሪም (Westerly jet stream)"
+        },
+        "A": {
+          "en": "a northerly wind",
+          "om": "Qilleensa Kaabaa (Northerly wind)",
+          "am": "የሰሜን ንፋስ (Northerly wind)"
+        },
+        "B": {
+          "en": "a southerly wind",
+          "am": "የደቡብ ንፋስ (Southerly wind)",
+          "om": "Qilleensa Kibbaa (Southerly wind)"
+        },
+        "C": {
+          "om": "Qilleensa Daldalaa Bahaa (Easterly trade wind)",
+          "am": "የምስራቅ ንግድ ንፋስ (Easterly trade wind)",
+          "en": "an easterly trade wind"
+        }
+      }
+    },
+    {
+      "id": 28,
+      "explanation": {
+        "en": "The Wurch (or Kur) zone includes land above 3,300 meters with mean annual temperatures below 10°C. It is an afro-alpine, cold climate where crops are restricted to hardy barley and livelihoods center on sheep grazing.",
+        "om": "Zooniin Kur (Wurch) olka'iinsa meetira 3,300 olitti argama; ho'i waggaa 10°C gadi yoo ta'u, qorra guddaa qaba. Qonnaan bultoonni midhaan dandamatu kan akka garbuu qofa facaasu, akkasumas hoolaa horsiisu.",
+        "am": "የውርጭ (ኩር) ቀጠና ከ3,300 ሜትር በላይ ከፍታ ባላቸው ቦታዎች ላይ የሚገኝ ሲሆን፣ ዓመታዊ አማካይ የሙቀት መጠኑ ከ10°C በታች ነው። ውርጭ የበዛበት በመሆኑ የሰብል ልማቱ በገብስ የተገደበና ዋናው የኑሮ ዘዴ የበግ እርባታ ነው።"
+      },
+      "correctAnswer": "D",
+      "question": {
+        "om": "Gandi baadiyyaa olka'iinsa meetira 3,450 irratti argamu ho'i waggaa 8°C yoo ta'e, qorri halkan bu'ee garbuu qofa yoo oomishan, zoonii qilleensaa kam jalatti ramadama?",
+        "am": "በ3,450 ሜትር ከፍታ ላይ የሚገኝ አንድ የገጠር መንደር ዓመታዊ አማካይ የሙቀት መጠኑ 8°C ሲሆን፣ በሌሊት ደግሞ ውርጭ ይጥልበታል፤ ነዋሪዎቹም ገብስ ብቻ በማምረትና በግ በማርባት ይተዳደራሉ። ይህ መንደር በየትኛው የኢትዮጵያ ባህላዊ የአየር ንብረት ቀጠና ውስጥ ይገኛል?",
+        "en": "An agricultural settlement located at 3,450 meters elevation has a mean annual temperature of 8°C and experiences regular nighttime frosts. In which traditional Ethiopian agro-climatic zone is this community living?"
+      },
+      "tier": "Tier 3",
+      "options": {
+        "C": {
+          "en": "Dega",
+          "am": "ደጋ",
+          "om": "Baddaa (Dega)"
+        },
+        "B": {
+          "am": "ወይና ደጋ",
+          "om": "Badda-daree (Woina Dega)",
+          "en": "Woina Dega"
+        },
+        "A": {
+          "am": "ቆላ",
+          "om": "Gammoojjii (Qolla)",
+          "en": "Qolla"
+        },
+        "D": {
+          "am": "ውርጭ (ኩር)",
+          "om": "Kur ykn Wurch",
+          "en": "Wurch (Kur)"
+        }
+      }
+    },
+    {
+      "id": 29,
+      "question": {
+        "om": "Baqqana Teermoosfeeraa keessatti Ayonoosfeerri (Ionosphere) dambalii raadiyoo fageenya dheeraa akka calaqqisu kan godhe amala isa kami?",
+        "am": "የቴርሞስፌር ንብርብር አካል የሆነው አዮኖስፌር (Ionosphere) የረጅም ርቀት የሬዲዮ ሞገድ ግንኙነትን እውን ለማድረግ የቻለው በየትኛው ተፈጥሯዊ ባህሪው ምክንያት ነው?",
+        "en": "What property of the ionosphere enables long-distance intercontinental radio wave communication?"
+      },
+      "correctAnswer": "A",
+      "tier": "Tier 3",
+      "explanation": {
+        "en": "The ionosphere (within the thermosphere) contains a high concentration of ions and free electrons created by solar radiation. This ionized layer reflects high-frequency radio waves back to Earth, allowing signals to travel beyond the horizon.",
+        "om": "Ayonoosfeeraan (Ionosphere) suudowwan elektirikiin guutaman (ions fi free electrons) waan qabuuf, dambalii raadiyoo lafarraa ergame gara hawaatti akka hin banne akka daawwitiitti gara lafaatti deebisee calaqqisiisa; kunis qunnamtii fageenyaa dandeessisa.",
+        "am": "አዮኖስፌር (Ionosphere) በፀሐይ ኃይለኛ ጨረር ምክንያት የተፈጠሩ በኤሌክትሪክ የተሞሉ ቅንጣቶችን (Ions) በብዛት ይዟል። እነዚህ ቅንጣቶች ከመሬት የሚላኩ የሬዲዮ ሞገዶች ወደ ህዋ እንዳያልፉ እንደ መስተዋት ወደ መሬት መልሰው በማንፀባረቅ የረጅም ርቀት የገመድ አልባ ግንኙነትን ያመቻቻሉ።"
+      },
+      "options": {
+        "B": {
+          "en": "Thick ozone layers absorb radio frequencies and amplify them.",
+          "om": "Oozooniin furdaan sagalee raadiyoo waan guddisuuf",
+          "am": "ወፍራም የኦዞን ጋዝ የሬዲዮ ሞገዶችን ስለሚያጎላ"
+        },
+        "C": {
+          "en": "High densities of water droplets refract radio signals around mountains.",
+          "am": "በውስጡ ያሉት ጥቅጥቅ ያሉ የደመና ጠብታዎች ድምፅን ስለሚያስተላልፉ",
+          "om": "Hurki bishaanii sagalee tamsaasaa waan daddarsuuf"
+        },
+        "D": {
+          "am": "የሙቀት መጠኑ ከዜሮ በታች በመሆኑ ሞገዶች በፍጥነት እንዲጓዙ ስለሚያደርግ",
+          "om": "Teempireecharri ziiroo gadi waan ta'eef dambaliin saffisaan deema",
+          "en": "Extreme sub-zero temperatures accelerate electromagnetic wave velocity."
+        },
+        "A": {
+          "am": "በውስጡ ያሉት በኤሌክትሪክ የተሞሉ አዮኖችና ኤሌክትሮኖች የሬዲዮ ሞገድን ወደ መሬት መልሰው ስለሚያንፀባርቁ",
+          "om": "Ayonoota fi elektiroonota elektirikiin guutaman qabaachuun dambalii raadiyoo gara lafaatti calaqqisiisa",
+          "en": "Electrically charged ions and free electrons reflect radio waves back toward the ground."
+        }
+      }
+    },
+    {
+      "tier": "Tier 3",
+      "question": {
+        "om": "Lafti (Dacheen) bishaan garbaa caalaa yeroo shan saffisee kan ho'uu fi qabbanaa'u maaliifi?",
+        "am": "የየብስ መሬትና አለት ከውቅያኖስ ውሃ ጋር ሲነፃፀር በአምስት እጥፍ ፍጥነት የሚሞቀውም ሆነ የሚቀዘቅዘው በምን ምክንያት ነው?",
+        "en": "Why does inland rock and soil absorb and lose thermal energy roughly five times faster than ocean water?"
+      },
+      "correctAnswer": "C",
+      "options": {
+        "A": {
+          "en": "Ocean water is completely opaque, while dry continental land is transparent.",
+          "om": "Bishaan garbaa dukkanaawaa waan ta'eef ifa aduu waan hin dabarsineef",
+          "am": "የውቅያኖስ ውሃ ጨለማ ስለሆነና የፀሐይ ብርሃንን ወደ ውስጥ ስለማያሳልፍ"
+        },
+        "D": {
+          "en": "Atmospheric air pressure is consistently lower over oceans than over continents.",
+          "om": "Dhiibbaan qilleensaa garbarratti yeroo hunda lafarra waan xiqqaatuuf",
+          "am": "በውቅያኖስ ላይ ያለው የአየር ግፊት ከመሬት ሁልጊዜ ዝቅተኛ በመሆኑ"
+        },
+        "C": {
+          "om": "Bishaan dandeettii ho'a qabachuu (Specific Heat Capacity) guddaa waan qabuuf suuta ho'ee suuta qabbanaa'a; lafti garuu dandeettii xiqqaadhaan saffisee ho'ee saffisee qabbanaa'a",
+          "am": "ውሃ ከፍተኛ የሙቀት አቅም (Specific Heat Capacity) ያለውና ሙቀትን የሚያሰራጭ ሲሆን፣ መሬት ግን ዝቅተኛ የሙቀት አቅም ያለውና ላዩ ብቻ የሚሞቅ በመሆኑ",
+          "en": "Water has a much higher specific heat capacity, circulates heat, and is transparent, while land has a low specific heat capacity and absorbs heat only in a shallow surface layer."
+        },
+        "B": {
+          "en": "Ocean waters are permanently shielded from solar radiation by salt minerals.",
+          "am": "የውቅያኖስ ጨው የፀሐይ ጨረርን ሙሉ በሙሉ ስለሚመልሰው",
+          "om": "Sogiddi garbaa ifa aduu hunda calaqqisiisee waan deebisuuf"
+        }
+      },
+      "explanation": {
+        "am": "ውሃ ሙቀትን ለመጨመር ከፍተኛ ጉልበት ይፈልጋል (High Specific Heat Capacity)፤ በተጨማሪም ብርሃን ወደ ውስጥ ዘልቆ ስለሚገባና በሞገዶች አማካኝነት ስለሚዘዋወር ቀስ ብሎ ይሞቃል፣ ቀስ ብሎም ይቀዘቅዛል። የየብስ መሬት ግን ሙቀትን በቀላሉ የሚቀበልና ላዩ ብቻ የሚሞቅ በመሆኑ በፍጥነት ይሞቃል፤ እንዲሁም ሙቀቱን በፍጥነት ያጣል።",
+        "om": "Bishaan ho'a fudhachuufis ta'e gadi lakkisuuf yeroo dheeraa barbaada (High Specific Heat Capacity), akkasumas ifti aduu gadi fageenyaan seena. Lafti garuu gubbaan isaa qofti waan ho'uuf dafee ho'a, yeroo aduun dhiitus dafee ho'a sana dhabee qabbanaa'a.",
+        "en": "Water requires far more thermal energy to raise its temperature by 1°C than land does (high specific heat capacity). Additionally, sunlight penetrates water to greater depths, and ocean currents distribute heat. Land is opaque, so solar energy heats only the top few centimeters, causing it to warm up and cool down rapidly."
+      },
+      "id": 30
+    }
+  ]
+}

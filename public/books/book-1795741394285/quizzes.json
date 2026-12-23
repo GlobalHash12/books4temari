@@ -1,0 +1,1669 @@
+{
+  "ch-1795741291761-2": [
+    {
+      "tier": "Tier 1",
+      "options": {
+        "D": {
+          "en": "they",
+          "am": "they",
+          "om": "they"
+        },
+        "A": {
+          "am": "this",
+          "om": "this",
+          "en": "this"
+        },
+        "B": {
+          "en": "mother",
+          "om": "mother",
+          "am": "mother"
+        },
+        "C": {
+          "am": "thin",
+          "om": "thin",
+          "en": "thin"
+        }
+      },
+      "explanation": {
+        "am": "\"Thin\" begins with /θ/: only air comes out and your throat does not vibrate. \"This\", \"mother\" and \"they\" have the voiced /ð/.",
+        "om": "\"Thin\" begins with /θ/: only air comes out and your throat does not vibrate. \"This\", \"mother\" and \"they\" have the voiced /ð/.",
+        "en": "\"Thin\" begins with /θ/: only air comes out and your throat does not vibrate. \"This\", \"mother\" and \"they\" have the voiced /ð/."
+      },
+      "correctAnswer": "C",
+      "id": 1,
+      "question": {
+        "en": "Which word has the voiceless /θ/ sound?",
+        "am": "Which word has the voiceless /θ/ sound?",
+        "om": "Which word has the voiceless /θ/ sound?"
+      }
+    },
+    {
+      "id": 2,
+      "question": {
+        "om": "Which word has the voiced /ð/ sound?",
+        "am": "Which word has the voiced /ð/ sound?",
+        "en": "Which word has the voiced /ð/ sound?"
+      },
+      "options": {
+        "A": {
+          "en": "three",
+          "om": "three",
+          "am": "three"
+        },
+        "D": {
+          "en": "father",
+          "am": "father",
+          "om": "father"
+        },
+        "C": {
+          "om": "tooth",
+          "am": "tooth",
+          "en": "tooth"
+        },
+        "B": {
+          "om": "bath",
+          "am": "bath",
+          "en": "bath"
+        }
+      },
+      "correctAnswer": "D",
+      "explanation": {
+        "om": "In \"father\" the throat vibrates (voiced /ð/). Touch your throat to feel it. \"Three\", \"bath\" and \"tooth\" use the voiceless /θ/.",
+        "am": "In \"father\" the throat vibrates (voiced /ð/). Touch your throat to feel it. \"Three\", \"bath\" and \"tooth\" use the voiceless /θ/.",
+        "en": "In \"father\" the throat vibrates (voiced /ð/). Touch your throat to feel it. \"Three\", \"bath\" and \"tooth\" use the voiceless /θ/."
+      },
+      "tier": "Tier 1"
+    },
+    {
+      "explanation": {
+        "am": "\"Saron\" means \"she\", so the verb takes -s/-es. Verbs ending in -o add -es: go → goes.",
+        "om": "\"Saron\" means \"she\", so the verb takes -s/-es. Verbs ending in -o add -es: go → goes.",
+        "en": "\"Saron\" means \"she\", so the verb takes -s/-es. Verbs ending in -o add -es: go → goes."
+      },
+      "tier": "Tier 1",
+      "correctAnswer": "A",
+      "question": {
+        "en": "\"Saron ______ to school every day.\"",
+        "am": "\"Saron ______ to school every day.\"",
+        "om": "\"Saron ______ to school every day.\""
+      },
+      "id": 3,
+      "options": {
+        "B": {
+          "en": "go",
+          "am": "go",
+          "om": "go"
+        },
+        "C": {
+          "om": "going",
+          "am": "going",
+          "en": "going"
+        },
+        "D": {
+          "om": "gos",
+          "am": "gos",
+          "en": "gos"
+        },
+        "A": {
+          "om": "goes",
+          "am": "goes",
+          "en": "goes"
+        }
+      }
+    },
+    {
+      "tier": "Tier 1",
+      "explanation": {
+        "om": "\"The boys\" is plural (they), so the verb has no -s: play.",
+        "am": "\"The boys\" is plural (they), so the verb has no -s: play.",
+        "en": "\"The boys\" is plural (they), so the verb has no -s: play."
+      },
+      "correctAnswer": "D",
+      "question": {
+        "om": "\"The boys ______ football after school.\"",
+        "am": "\"The boys ______ football after school.\"",
+        "en": "\"The boys ______ football after school.\""
+      },
+      "id": 4,
+      "options": {
+        "B": {
+          "om": "playing",
+          "am": "playing",
+          "en": "playing"
+        },
+        "C": {
+          "om": "is play",
+          "am": "is play",
+          "en": "is play"
+        },
+        "D": {
+          "am": "play",
+          "om": "play",
+          "en": "play"
+        },
+        "A": {
+          "en": "plays",
+          "am": "plays",
+          "om": "plays"
+        }
+      }
+    },
+    {
+      "options": {
+        "A": {
+          "en": "harmful",
+          "om": "harmful",
+          "am": "harmful"
+        },
+        "D": {
+          "en": "expensive",
+          "om": "expensive",
+          "am": "expensive"
+        },
+        "C": {
+          "om": "tall",
+          "am": "tall",
+          "en": "tall"
+        },
+        "B": {
+          "en": "tasty",
+          "am": "tasty",
+          "om": "tasty"
+        }
+      },
+      "id": 5,
+      "tier": "Tier 1",
+      "question": {
+        "om": "\"Never touch that plant; it is poisonous.\" The word \"poisonous\" means:",
+        "am": "\"Never touch that plant; it is poisonous.\" The word \"poisonous\" means:",
+        "en": "\"Never touch that plant; it is poisonous.\" The word \"poisonous\" means:"
+      },
+      "correctAnswer": "A",
+      "explanation": {
+        "om": "Poisonous means able to harm or kill if swallowed or touched. The warning \"Never touch\" is the clue.",
+        "am": "Poisonous means able to harm or kill if swallowed or touched. The warning \"Never touch\" is the clue.",
+        "en": "Poisonous means able to harm or kill if swallowed or touched. The warning \"Never touch\" is the clue."
+      }
+    },
+    {
+      "id": 6,
+      "options": {
+        "A": {
+          "en": "Finally",
+          "am": "Finally",
+          "om": "Finally"
+        },
+        "D": {
+          "am": "Lastly",
+          "om": "Lastly",
+          "en": "Lastly"
+        },
+        "C": {
+          "en": "First",
+          "om": "First",
+          "am": "First"
+        },
+        "B": {
+          "om": "Then",
+          "am": "Then",
+          "en": "Then"
+        }
+      },
+      "tier": "Tier 1",
+      "explanation": {
+        "am": "Order of sequence words: First → Second → Next → Then → After that → Finally. \"Finally\" and \"lastly\" belong at the end.",
+        "om": "Order of sequence words: First → Second → Next → Then → After that → Finally. \"Finally\" and \"lastly\" belong at the end.",
+        "en": "Order of sequence words: First → Second → Next → Then → After that → Finally. \"Finally\" and \"lastly\" belong at the end."
+      },
+      "question": {
+        "en": "Which word is best to begin the first step of a process?",
+        "am": "Which word is best to begin the first step of a process?",
+        "om": "Which word is best to begin the first step of a process?"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "correctAnswer": "B",
+      "options": {
+        "A": {
+          "am": "I need, pencils rulers and erasers.",
+          "om": "I need, pencils rulers and erasers.",
+          "en": "I need, pencils rulers and erasers."
+        },
+        "D": {
+          "en": "I, need pencils rulers and erasers.",
+          "om": "I, need pencils rulers and erasers.",
+          "am": "I, need pencils rulers and erasers."
+        },
+        "C": {
+          "en": "I need pencils rulers, and erasers.",
+          "am": "I need pencils rulers, and erasers.",
+          "om": "I need pencils rulers, and erasers."
+        },
+        "B": {
+          "om": "I need pencils, rulers and erasers.",
+          "am": "I need pencils, rulers and erasers.",
+          "en": "I need pencils, rulers and erasers."
+        }
+      },
+      "id": 7,
+      "tier": "Tier 1",
+      "explanation": {
+        "en": "Commas separate the items in a list, and \"and\" joins the last two items. Never place a comma straight after the verb.",
+        "om": "Commas separate the items in a list, and \"and\" joins the last two items. Never place a comma straight after the verb.",
+        "am": "Commas separate the items in a list, and \"and\" joins the last two items. Never place a comma straight after the verb."
+      },
+      "question": {
+        "en": "Which sentence uses commas correctly in a list?",
+        "am": "Which sentence uses commas correctly in a list?",
+        "om": "Which sentence uses commas correctly in a list?"
+      }
+    },
+    {
+      "id": 8,
+      "correctAnswer": "B",
+      "question": {
+        "en": "Which sentence states a general truth?",
+        "om": "Which sentence states a general truth?",
+        "am": "Which sentence states a general truth?"
+      },
+      "tier": "Tier 1",
+      "explanation": {
+        "am": "Facts that are always true use the Simple Present. The other options are present continuous, past and future.",
+        "om": "Facts that are always true use the Simple Present. The other options are present continuous, past and future.",
+        "en": "Facts that are always true use the Simple Present. The other options are present continuous, past and future."
+      },
+      "options": {
+        "A": {
+          "om": "I am eating lunch.",
+          "am": "I am eating lunch.",
+          "en": "I am eating lunch."
+        },
+        "D": {
+          "am": "She will come tomorrow.",
+          "om": "She will come tomorrow.",
+          "en": "She will come tomorrow."
+        },
+        "C": {
+          "en": "He went home early.",
+          "om": "He went home early.",
+          "am": "He went home early."
+        },
+        "B": {
+          "en": "Fish live in water.",
+          "om": "Fish live in water.",
+          "am": "Fish live in water."
+        }
+      }
+    },
+    {
+      "correctAnswer": "A",
+      "tier": "Tier 1",
+      "question": {
+        "en": "\"My brother ______ like onions.\"",
+        "om": "\"My brother ______ like onions.\"",
+        "am": "\"My brother ______ like onions.\""
+      },
+      "id": 9,
+      "options": {
+        "D": {
+          "om": "aren't",
+          "am": "aren't",
+          "en": "aren't"
+        },
+        "A": {
+          "am": "doesn't",
+          "om": "doesn't",
+          "en": "doesn't"
+        },
+        "B": {
+          "en": "don't",
+          "om": "don't",
+          "am": "don't"
+        },
+        "C": {
+          "om": "not",
+          "am": "not",
+          "en": "not"
+        }
+      },
+      "explanation": {
+        "am": "\"My brother\" = he. Negative with he/she/it: doesn't + base verb (doesn't like).",
+        "om": "\"My brother\" = he. Negative with he/she/it: doesn't + base verb (doesn't like).",
+        "en": "\"My brother\" = he. Negative with he/she/it: doesn't + base verb (doesn't like)."
+      }
+    },
+    {
+      "tier": "Tier 1",
+      "options": {
+        "A": {
+          "am": "empty",
+          "om": "empty",
+          "en": "empty"
+        },
+        "D": {
+          "en": "long",
+          "om": "long",
+          "am": "long"
+        },
+        "C": {
+          "om": "overcrowded",
+          "am": "overcrowded",
+          "en": "overcrowded"
+        },
+        "B": {
+          "en": "wet",
+          "om": "wet",
+          "am": "wet"
+        }
+      },
+      "question": {
+        "am": "\"The road to the market is congested every morning.\" The word \"congested\" means:",
+        "om": "\"The road to the market is congested every morning.\" The word \"congested\" means:",
+        "en": "\"The road to the market is congested every morning.\" The word \"congested\" means:"
+      },
+      "correctAnswer": "C",
+      "explanation": {
+        "en": "Congested means too full or blocked, for example a road with too many people and vehicles.",
+        "am": "Congested means too full or blocked, for example a road with too many people and vehicles.",
+        "om": "Congested means too full or blocked, for example a road with too many people and vehicles."
+      },
+      "id": 10
+    },
+    {
+      "explanation": {
+        "en": "The second sentence shows the other, negative side. \"On the other hand,\" introduces a contrast.",
+        "om": "The second sentence shows the other, negative side. \"On the other hand,\" introduces a contrast.",
+        "am": "The second sentence shows the other, negative side. \"On the other hand,\" introduces a contrast."
+      },
+      "tier": "Tier 1",
+      "id": 11,
+      "options": {
+        "D": {
+          "en": "On the other hand",
+          "am": "On the other hand",
+          "om": "On the other hand"
+        },
+        "A": {
+          "om": "So",
+          "am": "So",
+          "en": "So"
+        },
+        "B": {
+          "om": "Because",
+          "am": "Because",
+          "en": "Because"
+        },
+        "C": {
+          "en": "Then",
+          "am": "Then",
+          "om": "Then"
+        }
+      },
+      "correctAnswer": "D",
+      "question": {
+        "om": "\"Village life is quiet. ______, it has fewer hospitals.\"",
+        "am": "\"Village life is quiet. ______, it has fewer hospitals.\"",
+        "en": "\"Village life is quiet. ______, it has fewer hospitals.\""
+      }
+    },
+    {
+      "id": 12,
+      "tier": "Tier 1",
+      "explanation": {
+        "en": "Staying at home is the result of the rain. \"So\" shows result.",
+        "om": "Staying at home is the result of the rain. \"So\" shows result.",
+        "am": "Staying at home is the result of the rain. \"So\" shows result."
+      },
+      "question": {
+        "en": "\"It was raining heavily, ______ we stayed at home.\"",
+        "am": "\"It was raining heavily, ______ we stayed at home.\"",
+        "om": "\"It was raining heavily, ______ we stayed at home.\""
+      },
+      "correctAnswer": "A",
+      "options": {
+        "C": {
+          "en": "but",
+          "am": "but",
+          "om": "but"
+        },
+        "B": {
+          "om": "whereas",
+          "am": "whereas",
+          "en": "whereas"
+        },
+        "A": {
+          "am": "so",
+          "om": "so",
+          "en": "so"
+        },
+        "D": {
+          "om": "although",
+          "am": "although",
+          "en": "although"
+        }
+      }
+    },
+    {
+      "tier": "Tier 1",
+      "explanation": {
+        "am": "Consonant + y: change y to -ies (study → studies).",
+        "om": "Consonant + y: change y to -ies (study → studies).",
+        "en": "Consonant + y: change y to -ies (study → studies)."
+      },
+      "correctAnswer": "B",
+      "question": {
+        "om": "\"He ______ English every evening.\" (study)",
+        "am": "\"He ______ English every evening.\" (study)",
+        "en": "\"He ______ English every evening.\" (study)"
+      },
+      "options": {
+        "B": {
+          "om": "studies",
+          "am": "studies",
+          "en": "studies"
+        },
+        "C": {
+          "en": "studyes",
+          "am": "studyes",
+          "om": "studyes"
+        },
+        "D": {
+          "en": "studdies",
+          "om": "studdies",
+          "am": "studdies"
+        },
+        "A": {
+          "om": "studys",
+          "am": "studys",
+          "en": "studys"
+        }
+      },
+      "id": 13
+    },
+    {
+      "id": 14,
+      "explanation": {
+        "en": "Predicting prepares your mind and helps you understand more while you listen.",
+        "am": "Predicting prepares your mind and helps you understand more while you listen.",
+        "om": "Predicting prepares your mind and helps you understand more while you listen."
+      },
+      "correctAnswer": "B",
+      "options": {
+        "D": {
+          "om": "Leave the room",
+          "am": "Leave the room",
+          "en": "Leave the room"
+        },
+        "A": {
+          "om": "Talk loudly to a friend",
+          "am": "Talk loudly to a friend",
+          "en": "Talk loudly to a friend"
+        },
+        "B": {
+          "am": "Guess the topic from the title and picture",
+          "om": "Guess the topic from the title and picture",
+          "en": "Guess the topic from the title and picture"
+        },
+        "C": {
+          "en": "Write the whole story",
+          "am": "Write the whole story",
+          "om": "Write the whole story"
+        }
+      },
+      "question": {
+        "am": "What is a good thing to do BEFORE you listen to a story?",
+        "om": "What is a good thing to do BEFORE you listen to a story?",
+        "en": "What is a good thing to do BEFORE you listen to a story?"
+      },
+      "tier": "Tier 1"
+    },
+    {
+      "explanation": {
+        "en": "\"Prefer\" shows what a person likes more. The other sentences give age, a situation and a past action.",
+        "om": "\"Prefer\" shows what a person likes more. The other sentences give age, a situation and a past action.",
+        "am": "\"Prefer\" shows what a person likes more. The other sentences give age, a situation and a past action."
+      },
+      "id": 15,
+      "tier": "Tier 1",
+      "question": {
+        "am": "Which sentence expresses a preference?",
+        "om": "Which sentence expresses a preference?",
+        "en": "Which sentence expresses a preference?"
+      },
+      "correctAnswer": "D",
+      "options": {
+        "D": {
+          "en": "I prefer tea to coffee.",
+          "om": "I prefer tea to coffee.",
+          "am": "I prefer tea to coffee."
+        },
+        "A": {
+          "en": "She is eleven.",
+          "om": "She is eleven.",
+          "am": "She is eleven."
+        },
+        "B": {
+          "en": "The bus is late.",
+          "om": "The bus is late.",
+          "am": "The bus is late."
+        },
+        "C": {
+          "am": "I went to the market.",
+          "om": "I went to the market.",
+          "en": "I went to the market."
+        }
+      }
+    },
+    {
+      "options": {
+        "D": {
+          "om": "is float",
+          "am": "is float",
+          "en": "is float"
+        },
+        "A": {
+          "om": "float",
+          "am": "float",
+          "en": "float"
+        },
+        "B": {
+          "en": "floating",
+          "om": "floating",
+          "am": "floating"
+        },
+        "C": {
+          "am": "floats",
+          "om": "floats",
+          "en": "floats"
+        }
+      },
+      "tier": "Tier 2",
+      "question": {
+        "om": "\"Oil ______ on water.\"",
+        "am": "\"Oil ______ on water.\"",
+        "en": "\"Oil ______ on water.\""
+      },
+      "correctAnswer": "C",
+      "id": 16,
+      "explanation": {
+        "am": "This is a scientific fact, so use the Simple Present. \"Oil\" = it, so add -s: floats.",
+        "om": "This is a scientific fact, so use the Simple Present. \"Oil\" = it, so add -s: floats.",
+        "en": "This is a scientific fact, so use the Simple Present. \"Oil\" = it, so add -s: floats."
+      }
+    },
+    {
+      "tier": "Tier 2",
+      "question": {
+        "en": "\"The bus to Bahir Dar ______ at 6:15 tomorrow morning.\"",
+        "am": "\"The bus to Bahir Dar ______ at 6:15 tomorrow morning.\"",
+        "om": "\"The bus to Bahir Dar ______ at 6:15 tomorrow morning.\""
+      },
+      "options": {
+        "A": {
+          "am": "leave",
+          "om": "leave",
+          "en": "leave"
+        },
+        "D": {
+          "en": "leaves",
+          "om": "leaves",
+          "am": "leaves"
+        },
+        "C": {
+          "om": "is leave",
+          "am": "is leave",
+          "en": "is leave"
+        },
+        "B": {
+          "en": "leaving",
+          "am": "leaving",
+          "om": "leaving"
+        }
+      },
+      "id": 17,
+      "explanation": {
+        "om": "A fixed timetable uses the Simple Present, even for future time. \"Bus\" = it, so leaves.",
+        "am": "A fixed timetable uses the Simple Present, even for future time. \"Bus\" = it, so leaves.",
+        "en": "A fixed timetable uses the Simple Present, even for future time. \"Bus\" = it, so leaves."
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "id": 18,
+      "correctAnswer": "B",
+      "tier": "Tier 2",
+      "options": {
+        "C": {
+          "om": "Is",
+          "am": "Is",
+          "en": "Is"
+        },
+        "B": {
+          "en": "Does",
+          "om": "Does",
+          "am": "Does"
+        },
+        "A": {
+          "am": "Do",
+          "om": "Do",
+          "en": "Do"
+        },
+        "D": {
+          "am": "Are",
+          "om": "Are",
+          "en": "Are"
+        }
+      },
+      "question": {
+        "en": "\"______ your uncle work in a bank?\"",
+        "am": "\"______ your uncle work in a bank?\"",
+        "om": "\"______ your uncle work in a bank?\""
+      },
+      "explanation": {
+        "en": "\"Your uncle\" = he, so the question uses \"Does\" with the base verb \"work\".",
+        "om": "\"Your uncle\" = he, so the question uses \"Does\" with the base verb \"work\".",
+        "am": "\"Your uncle\" = he, so the question uses \"Does\" with the base verb \"work\"."
+      }
+    },
+    {
+      "explanation": {
+        "en": "When a dependent clause (If you heat ice) starts the sentence, put a comma before the main clause.",
+        "om": "When a dependent clause (If you heat ice) starts the sentence, put a comma before the main clause.",
+        "am": "When a dependent clause (If you heat ice) starts the sentence, put a comma before the main clause."
+      },
+      "correctAnswer": "A",
+      "id": 19,
+      "question": {
+        "en": "Which sentence is punctuated correctly?",
+        "om": "Which sentence is punctuated correctly?",
+        "am": "Which sentence is punctuated correctly?"
+      },
+      "tier": "Tier 2",
+      "options": {
+        "B": {
+          "en": "If you heat ice it melts.",
+          "om": "If you heat ice it melts.",
+          "am": "If you heat ice it melts."
+        },
+        "C": {
+          "om": "If, you heat ice it melts.",
+          "am": "If, you heat ice it melts.",
+          "en": "If, you heat ice it melts."
+        },
+        "D": {
+          "om": "If you heat, ice it melts.",
+          "am": "If you heat, ice it melts.",
+          "en": "If you heat, ice it melts."
+        },
+        "A": {
+          "en": "If you heat ice, it melts.",
+          "om": "If you heat ice, it melts.",
+          "am": "If you heat ice, it melts."
+        }
+      }
+    },
+    {
+      "correctAnswer": "C",
+      "explanation": {
+        "om": "Use a comma between the day and the year: October 5, 2018.",
+        "am": "Use a comma between the day and the year: October 5, 2018.",
+        "en": "Use a comma between the day and the year: October 5, 2018."
+      },
+      "tier": "Tier 2",
+      "id": 20,
+      "question": {
+        "en": "Which date is punctuated correctly?",
+        "am": "Which date is punctuated correctly?",
+        "om": "Which date is punctuated correctly?"
+      },
+      "options": {
+        "D": {
+          "en": "October 5 2018,",
+          "am": "October 5 2018,",
+          "om": "October 5 2018,"
+        },
+        "A": {
+          "om": "October 5 2018",
+          "am": "October 5 2018",
+          "en": "October 5 2018"
+        },
+        "B": {
+          "en": "October, 5 2018",
+          "om": "October, 5 2018",
+          "am": "October, 5 2018"
+        },
+        "C": {
+          "en": "October 5, 2018",
+          "om": "October 5, 2018",
+          "am": "October 5, 2018"
+        }
+      }
+    },
+    {
+      "options": {
+        "C": {
+          "am": "The guide said \"Stay together\",",
+          "om": "The guide said \"Stay together\",",
+          "en": "The guide said \"Stay together\","
+        },
+        "B": {
+          "om": "The guide, said \"Stay together.\"",
+          "am": "The guide, said \"Stay together.\"",
+          "en": "The guide, said \"Stay together.\""
+        },
+        "A": {
+          "en": "The guide said \"Stay together.\"",
+          "om": "The guide said \"Stay together.\"",
+          "am": "The guide said \"Stay together.\""
+        },
+        "D": {
+          "en": "The guide said, \"Stay together.\"",
+          "om": "The guide said, \"Stay together.\"",
+          "am": "The guide said, \"Stay together.\""
+        }
+      },
+      "question": {
+        "en": "Which sentence is punctuated correctly?",
+        "am": "Which sentence is punctuated correctly?",
+        "om": "Which sentence is punctuated correctly?"
+      },
+      "correctAnswer": "D",
+      "tier": "Tier 2",
+      "id": 21,
+      "explanation": {
+        "en": "A comma separates the speaker's words from the quotation that follows.",
+        "om": "A comma separates the speaker's words from the quotation that follows.",
+        "am": "A comma separates the speaker's words from the quotation that follows."
+      }
+    },
+    {
+      "question": {
+        "en": "\"The old truck emits black smoke, so the air near the road is dirty.\" The word \"emits\" means:",
+        "am": "\"The old truck emits black smoke, so the air near the road is dirty.\" The word \"emits\" means:",
+        "om": "\"The old truck emits black smoke, so the air near the road is dirty.\" The word \"emits\" means:"
+      },
+      "explanation": {
+        "en": "The clue is \"so the air ... is dirty\": smoke is sent out into the air. To emit is to give out.",
+        "am": "The clue is \"so the air ... is dirty\": smoke is sent out into the air. To emit is to give out.",
+        "om": "The clue is \"so the air ... is dirty\": smoke is sent out into the air. To emit is to give out."
+      },
+      "tier": "Tier 2",
+      "correctAnswer": "A",
+      "options": {
+        "A": {
+          "en": "sends out",
+          "om": "sends out",
+          "am": "sends out"
+        },
+        "D": {
+          "en": "buys",
+          "om": "buys",
+          "am": "buys"
+        },
+        "C": {
+          "om": "hides",
+          "am": "hides",
+          "en": "hides"
+        },
+        "B": {
+          "en": "takes in",
+          "om": "takes in",
+          "am": "takes in"
+        }
+      },
+      "id": 22
+    },
+    {
+      "explanation": {
+        "am": "Something convenient saves time and effort. A nearby clinic is easy to reach.",
+        "om": "Something convenient saves time and effort. A nearby clinic is easy to reach.",
+        "en": "Something convenient saves time and effort. A nearby clinic is easy to reach."
+      },
+      "id": 23,
+      "tier": "Tier 2",
+      "question": {
+        "en": "\"A clinic near my home is very convenient.\" The word \"convenient\" means:",
+        "am": "\"A clinic near my home is very convenient.\" The word \"convenient\" means:",
+        "om": "\"A clinic near my home is very convenient.\" The word \"convenient\" means:"
+      },
+      "correctAnswer": "C",
+      "options": {
+        "D": {
+          "om": "dangerous",
+          "am": "dangerous",
+          "en": "dangerous"
+        },
+        "A": {
+          "en": "far and costly",
+          "am": "far and costly",
+          "om": "far and costly"
+        },
+        "B": {
+          "am": "noisy",
+          "om": "noisy",
+          "en": "noisy"
+        },
+        "C": {
+          "am": "easy and useful",
+          "om": "easy and useful",
+          "en": "easy and useful"
+        }
+      }
+    },
+    {
+      "explanation": {
+        "am": "Frequency adverbs come AFTER the verb \"be\" (is always) but BEFORE other main verbs (always arrives).",
+        "om": "Frequency adverbs come AFTER the verb \"be\" (is always) but BEFORE other main verbs (always arrives).",
+        "en": "Frequency adverbs come AFTER the verb \"be\" (is always) but BEFORE other main verbs (always arrives)."
+      },
+      "options": {
+        "A": {
+          "om": "always is",
+          "am": "always is",
+          "en": "always is"
+        },
+        "D": {
+          "en": "is alway",
+          "om": "is alway",
+          "am": "is alway"
+        },
+        "C": {
+          "am": "always are",
+          "om": "always are",
+          "en": "always are"
+        },
+        "B": {
+          "am": "is always",
+          "om": "is always",
+          "en": "is always"
+        }
+      },
+      "question": {
+        "en": "\"My teacher ______ early.\"",
+        "am": "\"My teacher ______ early.\"",
+        "om": "\"My teacher ______ early.\""
+      },
+      "id": 24,
+      "tier": "Tier 2",
+      "correctAnswer": "B"
+    },
+    {
+      "question": {
+        "en": "\"My grandfather ______ three goats.\"",
+        "om": "\"My grandfather ______ three goats.\"",
+        "am": "\"My grandfather ______ three goats.\""
+      },
+      "tier": "Tier 2",
+      "id": 25,
+      "correctAnswer": "D",
+      "options": {
+        "B": {
+          "en": "owning",
+          "om": "owning",
+          "am": "owning"
+        },
+        "C": {
+          "en": "own",
+          "am": "own",
+          "om": "own"
+        },
+        "D": {
+          "om": "owns",
+          "am": "owns",
+          "en": "owns"
+        },
+        "A": {
+          "en": "is owning",
+          "om": "is owning",
+          "am": "is owning"
+        }
+      },
+      "explanation": {
+        "en": "\"Own\" is a stative verb (it shows possession), so it is not used with -ing. \"Grandfather\" = he, so owns.",
+        "om": "\"Own\" is a stative verb (it shows possession), so it is not used with -ing. \"Grandfather\" = he, so owns.",
+        "am": "\"Own\" is a stative verb (it shows possession), so it is not used with -ing. \"Grandfather\" = he, so owns."
+      }
+    },
+    {
+      "explanation": {
+        "en": "\"These\" and \"brother\" both have /ð/ (throat vibrates). The other pairs contain the voiceless /θ/.",
+        "am": "\"These\" and \"brother\" both have /ð/ (throat vibrates). The other pairs contain the voiceless /θ/.",
+        "om": "\"These\" and \"brother\" both have /ð/ (throat vibrates). The other pairs contain the voiceless /θ/."
+      },
+      "tier": "Tier 2",
+      "id": 26,
+      "correctAnswer": "B",
+      "options": {
+        "D": {
+          "am": "tooth – mouth",
+          "om": "tooth – mouth",
+          "en": "tooth – mouth"
+        },
+        "A": {
+          "en": "think – thumb",
+          "am": "think – thumb",
+          "om": "think – thumb"
+        },
+        "B": {
+          "om": "these – brother",
+          "am": "these – brother",
+          "en": "these – brother"
+        },
+        "C": {
+          "om": "three – bath",
+          "am": "three – bath",
+          "en": "three – bath"
+        }
+      },
+      "question": {
+        "om": "In which pair do BOTH words have the voiced /ð/ sound?",
+        "am": "In which pair do BOTH words have the voiced /ð/ sound?",
+        "en": "In which pair do BOTH words have the voiced /ð/ sound?"
+      }
+    },
+    {
+      "id": 27,
+      "question": {
+        "en": "Read the passage and answer the question:\n\n\"Every Thursday, the people of Dera village gather at the weekly market. Farmers bring maize, onions and fresh milk, whereas traders from the nearby town sell clothes and plastic goods. Mekdes, a shopkeeper, arrives at six o'clock to arrange her goods. She enjoys the lively atmosphere, but she finds the afternoon heat tiring. By evening, most people go home, so the market becomes quiet again.\"\n\nWhat do the farmers bring to the market?",
+        "am": "Read the passage and answer the question:\n\n\"Every Thursday, the people of Dera village gather at the weekly market. Farmers bring maize, onions and fresh milk, whereas traders from the nearby town sell clothes and plastic goods. Mekdes, a shopkeeper, arrives at six o'clock to arrange her goods. She enjoys the lively atmosphere, but she finds the afternoon heat tiring. By evening, most people go home, so the market becomes quiet again.\"\n\nWhat do the farmers bring to the market?",
+        "om": "Read the passage and answer the question:\n\n\"Every Thursday, the people of Dera village gather at the weekly market. Farmers bring maize, onions and fresh milk, whereas traders from the nearby town sell clothes and plastic goods. Mekdes, a shopkeeper, arrives at six o'clock to arrange her goods. She enjoys the lively atmosphere, but she finds the afternoon heat tiring. By evening, most people go home, so the market becomes quiet again.\"\n\nWhat do the farmers bring to the market?"
+      },
+      "tier": "Tier 2",
+      "explanation": {
+        "en": "The passage says farmers bring maize, onions and fresh milk. Clothes and plastic goods are sold by the traders.",
+        "om": "The passage says farmers bring maize, onions and fresh milk. Clothes and plastic goods are sold by the traders.",
+        "am": "The passage says farmers bring maize, onions and fresh milk. Clothes and plastic goods are sold by the traders."
+      },
+      "correctAnswer": "A",
+      "options": {
+        "C": {
+          "en": "shoes and books",
+          "om": "shoes and books",
+          "am": "shoes and books"
+        },
+        "B": {
+          "om": "clothes and plastic goods",
+          "am": "clothes and plastic goods",
+          "en": "clothes and plastic goods"
+        },
+        "A": {
+          "om": "maize, onions and fresh milk",
+          "am": "maize, onions and fresh milk",
+          "en": "maize, onions and fresh milk"
+        },
+        "D": {
+          "en": "only fruit",
+          "om": "only fruit",
+          "am": "only fruit"
+        }
+      }
+    },
+    {
+      "correctAnswer": "C",
+      "id": 28,
+      "options": {
+        "B": {
+          "am": "It shows result.",
+          "om": "It shows result.",
+          "en": "It shows result."
+        },
+        "C": {
+          "am": "It contrasts what farmers and traders sell.",
+          "om": "It contrasts what farmers and traders sell.",
+          "en": "It contrasts what farmers and traders sell."
+        },
+        "D": {
+          "am": "It shows time.",
+          "om": "It shows time.",
+          "en": "It shows time."
+        },
+        "A": {
+          "om": "It shows sequence.",
+          "am": "It shows sequence.",
+          "en": "It shows sequence."
+        }
+      },
+      "explanation": {
+        "en": "\"Whereas\" compares two different groups: farmers sell farm products, traders sell manufactured goods.",
+        "am": "\"Whereas\" compares two different groups: farmers sell farm products, traders sell manufactured goods.",
+        "om": "\"Whereas\" compares two different groups: farmers sell farm products, traders sell manufactured goods."
+      },
+      "tier": "Tier 2",
+      "question": {
+        "en": "Read the passage and answer the question:\n\n\"Every Thursday, the people of Dera village gather at the weekly market. Farmers bring maize, onions and fresh milk, whereas traders from the nearby town sell clothes and plastic goods. Mekdes, a shopkeeper, arrives at six o'clock to arrange her goods. She enjoys the lively atmosphere, but she finds the afternoon heat tiring. By evening, most people go home, so the market becomes quiet again.\"\n\nWhat does \"whereas\" do in the passage?",
+        "om": "Read the passage and answer the question:\n\n\"Every Thursday, the people of Dera village gather at the weekly market. Farmers bring maize, onions and fresh milk, whereas traders from the nearby town sell clothes and plastic goods. Mekdes, a shopkeeper, arrives at six o'clock to arrange her goods. She enjoys the lively atmosphere, but she finds the afternoon heat tiring. By evening, most people go home, so the market becomes quiet again.\"\n\nWhat does \"whereas\" do in the passage?",
+        "am": "Read the passage and answer the question:\n\n\"Every Thursday, the people of Dera village gather at the weekly market. Farmers bring maize, onions and fresh milk, whereas traders from the nearby town sell clothes and plastic goods. Mekdes, a shopkeeper, arrives at six o'clock to arrange her goods. She enjoys the lively atmosphere, but she finds the afternoon heat tiring. By evening, most people go home, so the market becomes quiet again.\"\n\nWhat does \"whereas\" do in the passage?"
+      }
+    },
+    {
+      "options": {
+        "B": {
+          "am": "Most people have gone home.",
+          "om": "Most people have gone home.",
+          "en": "Most people have gone home."
+        },
+        "C": {
+          "am": "It starts raining.",
+          "om": "It starts raining.",
+          "en": "It starts raining."
+        },
+        "D": {
+          "om": "The shops are closed by law.",
+          "am": "The shops are closed by law.",
+          "en": "The shops are closed by law."
+        },
+        "A": {
+          "en": "The farmers are sleeping.",
+          "om": "The farmers are sleeping.",
+          "am": "The farmers are sleeping."
+        }
+      },
+      "question": {
+        "en": "Read the passage and answer the question:\n\n\"Every Thursday, the people of Dera village gather at the weekly market. Farmers bring maize, onions and fresh milk, whereas traders from the nearby town sell clothes and plastic goods. Mekdes, a shopkeeper, arrives at six o'clock to arrange her goods. She enjoys the lively atmosphere, but she finds the afternoon heat tiring. By evening, most people go home, so the market becomes quiet again.\"\n\nWhy does the market become quiet in the evening?",
+        "om": "Read the passage and answer the question:\n\n\"Every Thursday, the people of Dera village gather at the weekly market. Farmers bring maize, onions and fresh milk, whereas traders from the nearby town sell clothes and plastic goods. Mekdes, a shopkeeper, arrives at six o'clock to arrange her goods. She enjoys the lively atmosphere, but she finds the afternoon heat tiring. By evening, most people go home, so the market becomes quiet again.\"\n\nWhy does the market become quiet in the evening?",
+        "am": "Read the passage and answer the question:\n\n\"Every Thursday, the people of Dera village gather at the weekly market. Farmers bring maize, onions and fresh milk, whereas traders from the nearby town sell clothes and plastic goods. Mekdes, a shopkeeper, arrives at six o'clock to arrange her goods. She enjoys the lively atmosphere, but she finds the afternoon heat tiring. By evening, most people go home, so the market becomes quiet again.\"\n\nWhy does the market become quiet in the evening?"
+      },
+      "correctAnswer": "B",
+      "tier": "Tier 2",
+      "id": 29,
+      "explanation": {
+        "en": "The linking word \"so\" shows the result: most people go home, so the market becomes quiet.",
+        "om": "The linking word \"so\" shows the result: most people go home, so the market becomes quiet.",
+        "am": "The linking word \"so\" shows the result: most people go home, so the market becomes quiet."
+      }
+    },
+    {
+      "options": {
+        "B": {
+          "am": "It is cold.",
+          "om": "It is cold.",
+          "en": "It is cold."
+        },
+        "C": {
+          "en": "It is pleasant.",
+          "am": "It is pleasant.",
+          "om": "It is pleasant."
+        },
+        "D": {
+          "om": "It is tiring because of the heat.",
+          "am": "It is tiring because of the heat.",
+          "en": "It is tiring because of the heat."
+        },
+        "A": {
+          "en": "It is exciting.",
+          "om": "It is exciting.",
+          "am": "It is exciting."
+        }
+      },
+      "tier": "Tier 2",
+      "question": {
+        "en": "Read the passage and answer the question:\n\n\"Every Thursday, the people of Dera village gather at the weekly market. Farmers bring maize, onions and fresh milk, whereas traders from the nearby town sell clothes and plastic goods. Mekdes, a shopkeeper, arrives at six o'clock to arrange her goods. She enjoys the lively atmosphere, but she finds the afternoon heat tiring. By evening, most people go home, so the market becomes quiet again.\"\n\nHow does Mekdes feel about the afternoon?",
+        "om": "Read the passage and answer the question:\n\n\"Every Thursday, the people of Dera village gather at the weekly market. Farmers bring maize, onions and fresh milk, whereas traders from the nearby town sell clothes and plastic goods. Mekdes, a shopkeeper, arrives at six o'clock to arrange her goods. She enjoys the lively atmosphere, but she finds the afternoon heat tiring. By evening, most people go home, so the market becomes quiet again.\"\n\nHow does Mekdes feel about the afternoon?",
+        "am": "Read the passage and answer the question:\n\n\"Every Thursday, the people of Dera village gather at the weekly market. Farmers bring maize, onions and fresh milk, whereas traders from the nearby town sell clothes and plastic goods. Mekdes, a shopkeeper, arrives at six o'clock to arrange her goods. She enjoys the lively atmosphere, but she finds the afternoon heat tiring. By evening, most people go home, so the market becomes quiet again.\"\n\nHow does Mekdes feel about the afternoon?"
+      },
+      "id": 30,
+      "correctAnswer": "D",
+      "explanation": {
+        "en": "The passage says she finds the afternoon heat tiring. The word \"but\" shows this is the opposite of the lively atmosphere she enjoys.",
+        "om": "The passage says she finds the afternoon heat tiring. The word \"but\" shows this is the opposite of the lively atmosphere she enjoys.",
+        "am": "The passage says she finds the afternoon heat tiring. The word \"but\" shows this is the opposite of the lively atmosphere she enjoys."
+      }
+    },
+    {
+      "correctAnswer": "D",
+      "question": {
+        "en": "Which sentence is grammatically correct?",
+        "am": "Which sentence is grammatically correct?",
+        "om": "Which sentence is grammatically correct?"
+      },
+      "id": 31,
+      "explanation": {
+        "am": "\"Doesn't\" already carries the third-person -s, so the main verb returns to its base form: doesn't like.",
+        "om": "\"Doesn't\" already carries the third-person -s, so the main verb returns to its base form: doesn't like.",
+        "en": "\"Doesn't\" already carries the third-person -s, so the main verb returns to its base form: doesn't like."
+      },
+      "tier": "Tier 3",
+      "options": {
+        "B": {
+          "en": "She doesn't likes spicy food.",
+          "am": "She doesn't likes spicy food.",
+          "om": "She doesn't likes spicy food."
+        },
+        "C": {
+          "en": "She not like spicy food.",
+          "am": "She not like spicy food.",
+          "om": "She not like spicy food."
+        },
+        "D": {
+          "am": "She doesn't like spicy food.",
+          "om": "She doesn't like spicy food.",
+          "en": "She doesn't like spicy food."
+        },
+        "A": {
+          "en": "She don't likes spicy food.",
+          "am": "She don't likes spicy food.",
+          "om": "She don't likes spicy food."
+        }
+      }
+    },
+    {
+      "correctAnswer": "A",
+      "id": 32,
+      "tier": "Tier 3",
+      "question": {
+        "en": "Which question is correct?",
+        "am": "Which question is correct?",
+        "om": "Which question is correct?"
+      },
+      "options": {
+        "A": {
+          "om": "Does he go to school?",
+          "am": "Does he go to school?",
+          "en": "Does he go to school?"
+        },
+        "D": {
+          "am": "Is he go to school?",
+          "om": "Is he go to school?",
+          "en": "Is he go to school?"
+        },
+        "C": {
+          "en": "Does he goes to school?",
+          "om": "Does he goes to school?",
+          "am": "Does he goes to school?"
+        },
+        "B": {
+          "en": "Do he go to school?",
+          "am": "Do he go to school?",
+          "om": "Do he go to school?"
+        }
+      },
+      "explanation": {
+        "am": "With he/she/it use \"Does\", then the base verb \"go\". Option C wrongly puts -es on the verb twice.",
+        "om": "With he/she/it use \"Does\", then the base verb \"go\". Option C wrongly puts -es on the verb twice.",
+        "en": "With he/she/it use \"Does\", then the base verb \"go\". Option C wrongly puts -es on the verb twice."
+      }
+    },
+    {
+      "explanation": {
+        "am": "\"Absence of\" means lack of (a noun after \"the\"). \"Available\" means can be obtained or used. The other pairs do not fit the meaning.",
+        "om": "\"Absence of\" means lack of (a noun after \"the\"). \"Available\" means can be obtained or used. The other pairs do not fit the meaning.",
+        "en": "\"Absence of\" means lack of (a noun after \"the\"). \"Available\" means can be obtained or used. The other pairs do not fit the meaning."
+      },
+      "id": 33,
+      "options": {
+        "B": {
+          "om": "emit – convenient",
+          "am": "emit – convenient",
+          "en": "emit – convenient"
+        },
+        "C": {
+          "en": "absence – available",
+          "om": "absence – available",
+          "am": "absence – available"
+        },
+        "D": {
+          "en": "available – poisonous",
+          "am": "available – poisonous",
+          "om": "available – poisonous"
+        },
+        "A": {
+          "om": "pleasant – congested",
+          "am": "pleasant – congested",
+          "en": "pleasant – congested"
+        }
+      },
+      "tier": "Tier 3",
+      "question": {
+        "en": "\"In the ______ of a clinic, people must travel far, but a pharmacy is ______ in the next town.\"",
+        "om": "\"In the ______ of a clinic, people must travel far, but a pharmacy is ______ in the next town.\"",
+        "am": "\"In the ______ of a clinic, people must travel far, but a pharmacy is ______ in the next town.\""
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "tier": "Tier 3",
+      "correctAnswer": "B",
+      "options": {
+        "A": {
+          "om": "carryes – plays",
+          "am": "carryes – plays",
+          "en": "carryes – plays"
+        },
+        "D": {
+          "om": "carries – plaies",
+          "am": "carries – plaies",
+          "en": "carries – plaies"
+        },
+        "C": {
+          "am": "carrys – plays",
+          "om": "carrys – plays",
+          "en": "carrys – plays"
+        },
+        "B": {
+          "am": "carries – plays",
+          "om": "carries – plays",
+          "en": "carries – plays"
+        }
+      },
+      "id": 34,
+      "explanation": {
+        "om": "Consonant + y → -ies (carry → carries). Vowel + y → just add -s (play → plays).",
+        "am": "Consonant + y → -ies (carry → carries). Vowel + y → just add -s (play → plays).",
+        "en": "Consonant + y → -ies (carry → carries). Vowel + y → just add -s (play → plays)."
+      },
+      "question": {
+        "en": "Which pair is spelled correctly? \"She ______ water. He ______ football.\" (carry / play)",
+        "om": "Which pair is spelled correctly? \"She ______ water. He ______ football.\" (carry / play)",
+        "am": "Which pair is spelled correctly? \"She ______ water. He ______ football.\" (carry / play)"
+      }
+    },
+    {
+      "explanation": {
+        "en": "When the main clause comes first, no comma is needed. B needs a comma after \"rained\", C needs one after \"First\", and D needs one after \"said\".",
+        "am": "When the main clause comes first, no comma is needed. B needs a comma after \"rained\", C needs one after \"First\", and D needs one after \"said\".",
+        "om": "When the main clause comes first, no comma is needed. B needs a comma after \"rained\", C needs one after \"First\", and D needs one after \"said\"."
+      },
+      "question": {
+        "om": "Which sentence is correctly punctuated?",
+        "am": "Which sentence is correctly punctuated?",
+        "en": "Which sentence is correctly punctuated?"
+      },
+      "id": 35,
+      "options": {
+        "A": {
+          "am": "We stayed inside because it rained.",
+          "om": "We stayed inside because it rained.",
+          "en": "We stayed inside because it rained."
+        },
+        "D": {
+          "en": "He said \"Come in.\"",
+          "om": "He said \"Come in.\"",
+          "am": "He said \"Come in.\""
+        },
+        "C": {
+          "om": "First boil the water.",
+          "am": "First boil the water.",
+          "en": "First boil the water."
+        },
+        "B": {
+          "om": "Because it rained we stayed inside.",
+          "am": "Because it rained we stayed inside.",
+          "en": "Because it rained we stayed inside."
+        }
+      },
+      "tier": "Tier 3",
+      "correctAnswer": "A"
+    },
+    {
+      "correctAnswer": "B",
+      "id": 36,
+      "question": {
+        "en": "Which sentence is correctly punctuated?",
+        "am": "Which sentence is correctly punctuated?",
+        "om": "Which sentence is correctly punctuated?"
+      },
+      "explanation": {
+        "en": "Put a comma BEFORE \"but\" when it joins two complete clauses.",
+        "am": "Put a comma BEFORE \"but\" when it joins two complete clauses.",
+        "om": "Put a comma BEFORE \"but\" when it joins two complete clauses."
+      },
+      "options": {
+        "C": {
+          "am": "I like, tea but my sister prefers coffee.",
+          "om": "I like, tea but my sister prefers coffee.",
+          "en": "I like, tea but my sister prefers coffee."
+        },
+        "B": {
+          "am": "I like tea, but my sister prefers coffee.",
+          "om": "I like tea, but my sister prefers coffee.",
+          "en": "I like tea, but my sister prefers coffee."
+        },
+        "A": {
+          "en": "I like tea but, my sister prefers coffee.",
+          "om": "I like tea but, my sister prefers coffee.",
+          "am": "I like tea but, my sister prefers coffee."
+        },
+        "D": {
+          "am": "I like tea but my sister, prefers coffee.",
+          "om": "I like tea but my sister, prefers coffee.",
+          "en": "I like tea but my sister, prefers coffee."
+        }
+      },
+      "tier": "Tier 3"
+    },
+    {
+      "question": {
+        "om": "Which sentence uses \"whereas\" correctly?",
+        "am": "Which sentence uses \"whereas\" correctly?",
+        "en": "Which sentence uses \"whereas\" correctly?"
+      },
+      "options": {
+        "A": {
+          "en": "I was tired, whereas I slept early.",
+          "om": "I was tired, whereas I slept early.",
+          "am": "I was tired, whereas I slept early."
+        },
+        "D": {
+          "en": "My uncle prefers the city, whereas my aunt loves the village.",
+          "am": "My uncle prefers the city, whereas my aunt loves the village.",
+          "om": "My uncle prefers the city, whereas my aunt loves the village."
+        },
+        "C": {
+          "am": "It rained, whereas we stayed home.",
+          "om": "It rained, whereas we stayed home.",
+          "en": "It rained, whereas we stayed home."
+        },
+        "B": {
+          "en": "He studied hard whereas he passed.",
+          "om": "He studied hard whereas he passed.",
+          "am": "He studied hard whereas he passed."
+        }
+      },
+      "tier": "Tier 3",
+      "explanation": {
+        "en": "\"Whereas\" contrasts two different people or things (uncle and aunt). Options A–C show reasons or results, which need \"so\" or \"because\".",
+        "am": "\"Whereas\" contrasts two different people or things (uncle and aunt). Options A–C show reasons or results, which need \"so\" or \"because\".",
+        "om": "\"Whereas\" contrasts two different people or things (uncle and aunt). Options A–C show reasons or results, which need \"so\" or \"because\"."
+      },
+      "id": 37,
+      "correctAnswer": "D"
+    },
+    {
+      "explanation": {
+        "en": "\"Because\" gives the reason, \"On the other hand,\" introduces the opposite point, and \"so\" gives the result.",
+        "om": "\"Because\" gives the reason, \"On the other hand,\" introduces the opposite point, and \"so\" gives the result.",
+        "am": "\"Because\" gives the reason, \"On the other hand,\" introduces the opposite point, and \"so\" gives the result."
+      },
+      "correctAnswer": "A",
+      "question": {
+        "en": "Choose the best set of connectors: \"I enjoy village life ______ it is peaceful. ______, there are few hospitals, ______ I visit the city when I am sick.\"",
+        "am": "Choose the best set of connectors: \"I enjoy village life ______ it is peaceful. ______, there are few hospitals, ______ I visit the city when I am sick.\"",
+        "om": "Choose the best set of connectors: \"I enjoy village life ______ it is peaceful. ______, there are few hospitals, ______ I visit the city when I am sick.\""
+      },
+      "tier": "Tier 3",
+      "options": {
+        "A": {
+          "en": "because – On the other hand – so",
+          "am": "because – On the other hand – so",
+          "om": "because – On the other hand – so"
+        },
+        "D": {
+          "am": "but – because – on the other hand",
+          "om": "but – because – on the other hand",
+          "en": "but – because – on the other hand"
+        },
+        "C": {
+          "en": "whereas – so – because",
+          "om": "whereas – so – because",
+          "am": "whereas – so – because"
+        },
+        "B": {
+          "am": "so – Because – but",
+          "om": "so – Because – but",
+          "en": "so – Because – but"
+        }
+      },
+      "id": 38
+    },
+    {
+      "options": {
+        "A": {
+          "en": "City life is dangerous.",
+          "om": "City life is dangerous.",
+          "am": "City life is dangerous."
+        },
+        "D": {
+          "en": "Dagim dislikes visiting the city.",
+          "am": "Dagim dislikes visiting the city.",
+          "om": "Dagim dislikes visiting the city."
+        },
+        "C": {
+          "en": "Dagim gradually learned to enjoy farm life.",
+          "am": "Dagim gradually learned to enjoy farm life.",
+          "om": "Dagim gradually learned to enjoy farm life."
+        },
+        "B": {
+          "om": "Farming is easy.",
+          "am": "Farming is easy.",
+          "en": "Farming is easy."
+        }
+      },
+      "explanation": {
+        "am": "The passage shows Dagim's change from missing the city to enjoying the farm. The other options are not supported.",
+        "om": "The passage shows Dagim's change from missing the city to enjoying the farm. The other options are not supported.",
+        "en": "The passage shows Dagim's change from missing the city to enjoying the farm. The other options are not supported."
+      },
+      "tier": "Tier 3",
+      "question": {
+        "en": "Read the passage and answer the question:\n\n\"Dagim moved from a crowded city to his grandfather's farm last year. At first, the silence kept him awake at night. He missed the street lights, the music from shops and the constant movement of people. Gradually, however, he began to enjoy the sound of crickets and the smell of fresh soil. Now he rises at dawn, feeds the calves and helps his grandfather repair the fence. He still visits the city during holidays, but he always returns with a smile.\"\n\nWhat is the main idea of the passage?",
+        "om": "Read the passage and answer the question:\n\n\"Dagim moved from a crowded city to his grandfather's farm last year. At first, the silence kept him awake at night. He missed the street lights, the music from shops and the constant movement of people. Gradually, however, he began to enjoy the sound of crickets and the smell of fresh soil. Now he rises at dawn, feeds the calves and helps his grandfather repair the fence. He still visits the city during holidays, but he always returns with a smile.\"\n\nWhat is the main idea of the passage?",
+        "am": "Read the passage and answer the question:\n\n\"Dagim moved from a crowded city to his grandfather's farm last year. At first, the silence kept him awake at night. He missed the street lights, the music from shops and the constant movement of people. Gradually, however, he began to enjoy the sound of crickets and the smell of fresh soil. Now he rises at dawn, feeds the calves and helps his grandfather repair the fence. He still visits the city during holidays, but he always returns with a smile.\"\n\nWhat is the main idea of the passage?"
+      },
+      "correctAnswer": "C",
+      "id": 39
+    },
+    {
+      "id": 40,
+      "options": {
+        "D": {
+          "en": "He was not used to the silence.",
+          "om": "He was not used to the silence.",
+          "am": "He was not used to the silence."
+        },
+        "A": {
+          "en": "The farm was noisy.",
+          "om": "The farm was noisy.",
+          "am": "The farm was noisy."
+        },
+        "B": {
+          "en": "He was sick.",
+          "am": "He was sick.",
+          "om": "He was sick."
+        },
+        "C": {
+          "en": "He had too much work.",
+          "am": "He had too much work.",
+          "om": "He had too much work."
+        }
+      },
+      "explanation": {
+        "en": "The passage says the silence kept him awake because he missed the sounds of the city.",
+        "om": "The passage says the silence kept him awake because he missed the sounds of the city.",
+        "am": "The passage says the silence kept him awake because he missed the sounds of the city."
+      },
+      "question": {
+        "en": "Read the passage and answer the question:\n\n\"Dagim moved from a crowded city to his grandfather's farm last year. At first, the silence kept him awake at night. He missed the street lights, the music from shops and the constant movement of people. Gradually, however, he began to enjoy the sound of crickets and the smell of fresh soil. Now he rises at dawn, feeds the calves and helps his grandfather repair the fence. He still visits the city during holidays, but he always returns with a smile.\"\n\nWhy could Dagim not sleep at first?",
+        "om": "Read the passage and answer the question:\n\n\"Dagim moved from a crowded city to his grandfather's farm last year. At first, the silence kept him awake at night. He missed the street lights, the music from shops and the constant movement of people. Gradually, however, he began to enjoy the sound of crickets and the smell of fresh soil. Now he rises at dawn, feeds the calves and helps his grandfather repair the fence. He still visits the city during holidays, but he always returns with a smile.\"\n\nWhy could Dagim not sleep at first?",
+        "am": "Read the passage and answer the question:\n\n\"Dagim moved from a crowded city to his grandfather's farm last year. At first, the silence kept him awake at night. He missed the street lights, the music from shops and the constant movement of people. Gradually, however, he began to enjoy the sound of crickets and the smell of fresh soil. Now he rises at dawn, feeds the calves and helps his grandfather repair the fence. He still visits the city during holidays, but he always returns with a smile.\"\n\nWhy could Dagim not sleep at first?"
+      },
+      "correctAnswer": "D",
+      "tier": "Tier 3"
+    },
+    {
+      "explanation": {
+        "en": "Context: \"At first ... Gradually ... Now\". The change happened step by step over time.",
+        "am": "Context: \"At first ... Gradually ... Now\". The change happened step by step over time.",
+        "om": "Context: \"At first ... Gradually ... Now\". The change happened step by step over time."
+      },
+      "question": {
+        "om": "Read the passage and answer the question:\n\n\"Dagim moved from a crowded city to his grandfather's farm last year. At first, the silence kept him awake at night. He missed the street lights, the music from shops and the constant movement of people. Gradually, however, he began to enjoy the sound of crickets and the smell of fresh soil. Now he rises at dawn, feeds the calves and helps his grandfather repair the fence. He still visits the city during holidays, but he always returns with a smile.\"\n\nThe word \"gradually\" means:",
+        "am": "Read the passage and answer the question:\n\n\"Dagim moved from a crowded city to his grandfather's farm last year. At first, the silence kept him awake at night. He missed the street lights, the music from shops and the constant movement of people. Gradually, however, he began to enjoy the sound of crickets and the smell of fresh soil. Now he rises at dawn, feeds the calves and helps his grandfather repair the fence. He still visits the city during holidays, but he always returns with a smile.\"\n\nThe word \"gradually\" means:",
+        "en": "Read the passage and answer the question:\n\n\"Dagim moved from a crowded city to his grandfather's farm last year. At first, the silence kept him awake at night. He missed the street lights, the music from shops and the constant movement of people. Gradually, however, he began to enjoy the sound of crickets and the smell of fresh soil. Now he rises at dawn, feeds the calves and helps his grandfather repair the fence. He still visits the city during holidays, but he always returns with a smile.\"\n\nThe word \"gradually\" means:"
+      },
+      "options": {
+        "C": {
+          "om": "suddenly",
+          "am": "suddenly",
+          "en": "suddenly"
+        },
+        "B": {
+          "am": "slowly over time",
+          "om": "slowly over time",
+          "en": "slowly over time"
+        },
+        "A": {
+          "en": "quickly",
+          "om": "quickly",
+          "am": "quickly"
+        },
+        "D": {
+          "om": "never",
+          "am": "never",
+          "en": "never"
+        }
+      },
+      "id": 41,
+      "correctAnswer": "B",
+      "tier": "Tier 3"
+    },
+    {
+      "question": {
+        "en": "Read the passage and answer the question:\n\n\"Dagim moved from a crowded city to his grandfather's farm last year. At first, the silence kept him awake at night. He missed the street lights, the music from shops and the constant movement of people. Gradually, however, he began to enjoy the sound of crickets and the smell of fresh soil. Now he rises at dawn, feeds the calves and helps his grandfather repair the fence. He still visits the city during holidays, but he always returns with a smile.\"\n\nWhich statement is most likely true about Dagim now?",
+        "am": "Read the passage and answer the question:\n\n\"Dagim moved from a crowded city to his grandfather's farm last year. At first, the silence kept him awake at night. He missed the street lights, the music from shops and the constant movement of people. Gradually, however, he began to enjoy the sound of crickets and the smell of fresh soil. Now he rises at dawn, feeds the calves and helps his grandfather repair the fence. He still visits the city during holidays, but he always returns with a smile.\"\n\nWhich statement is most likely true about Dagim now?",
+        "om": "Read the passage and answer the question:\n\n\"Dagim moved from a crowded city to his grandfather's farm last year. At first, the silence kept him awake at night. He missed the street lights, the music from shops and the constant movement of people. Gradually, however, he began to enjoy the sound of crickets and the smell of fresh soil. Now he rises at dawn, feeds the calves and helps his grandfather repair the fence. He still visits the city during holidays, but he always returns with a smile.\"\n\nWhich statement is most likely true about Dagim now?"
+      },
+      "explanation": {
+        "en": "This is an inference. He rises at dawn, enjoys the sounds and smells, helps with chores and returns \"with a smile\". D is false because he still visits the city on holidays.",
+        "om": "This is an inference. He rises at dawn, enjoys the sounds and smells, helps with chores and returns \"with a smile\". D is false because he still visits the city on holidays.",
+        "am": "This is an inference. He rises at dawn, enjoys the sounds and smells, helps with chores and returns \"with a smile\". D is false because he still visits the city on holidays."
+      },
+      "options": {
+        "D": {
+          "om": "He never visits the city.",
+          "am": "He never visits the city.",
+          "en": "He never visits the city."
+        },
+        "A": {
+          "om": "He has adapted to farm life.",
+          "am": "He has adapted to farm life.",
+          "en": "He has adapted to farm life."
+        },
+        "B": {
+          "am": "He regrets moving.",
+          "om": "He regrets moving.",
+          "en": "He regrets moving."
+        },
+        "C": {
+          "en": "He plans to leave the farm.",
+          "am": "He plans to leave the farm.",
+          "om": "He plans to leave the farm."
+        }
+      },
+      "tier": "Tier 3",
+      "id": 42,
+      "correctAnswer": "A"
+    },
+    {
+      "options": {
+        "B": {
+          "en": "think",
+          "am": "think",
+          "om": "think"
+        },
+        "C": {
+          "am": "father",
+          "om": "father",
+          "en": "father"
+        },
+        "D": {
+          "en": "thick",
+          "om": "thick",
+          "am": "thick"
+        },
+        "A": {
+          "en": "thumb",
+          "om": "thumb",
+          "am": "thumb"
+        }
+      },
+      "question": {
+        "am": "In which word does \"th\" sound DIFFERENT from the others?",
+        "om": "In which word does \"th\" sound DIFFERENT from the others?",
+        "en": "In which word does \"th\" sound DIFFERENT from the others?"
+      },
+      "correctAnswer": "C",
+      "explanation": {
+        "om": "\"Father\" has the voiced /ð/. \"Thumb\", \"think\" and \"thick\" all have the voiceless /θ/.",
+        "am": "\"Father\" has the voiced /ð/. \"Thumb\", \"think\" and \"thick\" all have the voiceless /θ/.",
+        "en": "\"Father\" has the voiced /ð/. \"Thumb\", \"think\" and \"thick\" all have the voiceless /θ/."
+      },
+      "id": 43,
+      "tier": "Tier 3"
+    },
+    {
+      "explanation": {
+        "en": "Logical order: dig a hole → place the seed → cover it → water it. In writing: First, dig… Second, place… Next, cover… Finally, water…",
+        "om": "Logical order: dig a hole → place the seed → cover it → water it. In writing: First, dig… Second, place… Next, cover… Finally, water…",
+        "am": "Logical order: dig a hole → place the seed → cover it → water it. In writing: First, dig… Second, place… Next, cover… Finally, water…"
+      },
+      "tier": "Tier 3",
+      "correctAnswer": "B",
+      "options": {
+        "A": {
+          "en": "1 – 2 – 3 – 4",
+          "am": "1 – 2 – 3 – 4",
+          "om": "1 – 2 – 3 – 4"
+        },
+        "D": {
+          "en": "3 – 4 – 2 – 1",
+          "am": "3 – 4 – 2 – 1",
+          "om": "3 – 4 – 2 – 1"
+        },
+        "C": {
+          "om": "4 – 2 – 1 – 3",
+          "am": "4 – 2 – 1 – 3",
+          "en": "4 – 2 – 1 – 3"
+        },
+        "B": {
+          "en": "2 – 4 – 3 – 1",
+          "am": "2 – 4 – 3 – 1",
+          "om": "2 – 4 – 3 – 1"
+        }
+      },
+      "question": {
+        "am": "Put the steps of planting a seed in the correct order: (1) Water the soil. (2) Dig a small hole. (3) Cover the seed with soil. (4) Place the seed in the hole.",
+        "om": "Put the steps of planting a seed in the correct order: (1) Water the soil. (2) Dig a small hole. (3) Cover the seed with soil. (4) Place the seed in the hole.",
+        "en": "Put the steps of planting a seed in the correct order: (1) Water the soil. (2) Dig a small hole. (3) Cover the seed with soil. (4) Place the seed in the hole."
+      },
+      "id": 44
+    },
+    {
+      "id": 45,
+      "options": {
+        "B": {
+          "en": "My father doesn't drive, so he walk to work.",
+          "am": "My father doesn't drive, so he walk to work.",
+          "om": "My father doesn't drive, so he walk to work."
+        },
+        "C": {
+          "en": "My father doesn't drives, so he walks to work.",
+          "om": "My father doesn't drives, so he walks to work.",
+          "am": "My father doesn't drives, so he walks to work."
+        },
+        "D": {
+          "en": "My father doesn't drive, so he walks to work.",
+          "om": "My father doesn't drive, so he walks to work.",
+          "am": "My father doesn't drive, so he walks to work."
+        },
+        "A": {
+          "en": "My father don't drive, so he walks to work.",
+          "om": "My father don't drive, so he walks to work.",
+          "am": "My father don't drive, so he walks to work."
+        }
+      },
+      "tier": "Tier 3",
+      "explanation": {
+        "om": "After \"doesn't\" use the base verb (drive), and in the second clause \"he\" needs \"walks\". A has \"don't\", B has \"walk\", and C has \"drives\".",
+        "am": "After \"doesn't\" use the base verb (drive), and in the second clause \"he\" needs \"walks\". A has \"don't\", B has \"walk\", and C has \"drives\".",
+        "en": "After \"doesn't\" use the base verb (drive), and in the second clause \"he\" needs \"walks\". A has \"don't\", B has \"walk\", and C has \"drives\"."
+      },
+      "correctAnswer": "D",
+      "question": {
+        "en": "Which sentence is entirely correct?",
+        "om": "Which sentence is entirely correct?",
+        "am": "Which sentence is entirely correct?"
+      }
+    }
+  ]
+}
