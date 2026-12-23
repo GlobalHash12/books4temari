@@ -1,0 +1,1669 @@
+{
+  "ch-1795688145068-2": [
+    {
+      "correctAnswer": "A",
+      "question": {
+        "en": "A farming system that focuses solely on the cultivation of field crops (such as wheat, barley, and vegetables) without keeping livestock is called:",
+        "om": "A farming system that focuses solely on the cultivation of field crops (such as wheat, barley, and vegetables) without keeping livestock is called:",
+        "am": "A farming system that focuses solely on the cultivation of field crops (such as wheat, barley, and vegetables) without keeping livestock is called:"
+      },
+      "id": 1,
+      "options": {
+        "D": {
+          "en": "nomadic farming",
+          "am": "nomadic farming",
+          "om": "nomadic farming"
+        },
+        "A": {
+          "om": "arable farming",
+          "am": "arable farming",
+          "en": "arable farming"
+        },
+        "B": {
+          "am": "dairy farming",
+          "om": "dairy farming",
+          "en": "dairy farming"
+        },
+        "C": {
+          "en": "pastoral farming",
+          "om": "pastoral farming",
+          "am": "pastoral farming"
+        }
+      },
+      "tier": "Tier 1",
+      "explanation": {
+        "en": "Arable farming is the practice of growing agricultural crops on fertile land without rearing farm animals. In contrast, dairy farming focuses on milk production, and pastoral farming centers on livestock grazing.",
+        "am": "Arable farming is the practice of growing agricultural crops on fertile land without rearing farm animals. In contrast, dairy farming focuses on milk production, and pastoral farming centers on livestock grazing.",
+        "om": "Arable farming is the practice of growing agricultural crops on fertile land without rearing farm animals. In contrast, dairy farming focuses on milk production, and pastoral farming centers on livestock grazing."
+      }
+    },
+    {
+      "id": 2,
+      "options": {
+        "C": {
+          "en": "was",
+          "om": "was",
+          "am": "was"
+        },
+        "B": {
+          "en": "are",
+          "om": "are",
+          "am": "are"
+        },
+        "A": {
+          "en": "is",
+          "am": "is",
+          "om": "is"
+        },
+        "D": {
+          "en": "be",
+          "am": "be",
+          "om": "be"
+        }
+      },
+      "question": {
+        "om": "Complete the passive sentence with the correct present simple auxiliary verb: \"Healthy food crops ________ harvested every autumn by local farmers.\"",
+        "am": "Complete the passive sentence with the correct present simple auxiliary verb: \"Healthy food crops ________ harvested every autumn by local farmers.\"",
+        "en": "Complete the passive sentence with the correct present simple auxiliary verb: \"Healthy food crops ________ harvested every autumn by local farmers.\""
+      },
+      "correctAnswer": "B",
+      "tier": "Tier 1",
+      "explanation": {
+        "en": "The grammatical subject \"healthy food crops\" is plural. In the Simple Present passive voice, plural subjects require the auxiliary verb \"are\" followed by the past participle (V3) \"harvested.\"",
+        "om": "The grammatical subject \"healthy food crops\" is plural. In the Simple Present passive voice, plural subjects require the auxiliary verb \"are\" followed by the past participle (V3) \"harvested.\"",
+        "am": "The grammatical subject \"healthy food crops\" is plural. In the Simple Present passive voice, plural subjects require the auxiliary verb \"are\" followed by the past participle (V3) \"harvested.\""
+      }
+    },
+    {
+      "id": 3,
+      "question": {
+        "en": "The total money earned by a rural household from selling grain, rearing animals, or providing local services is known as:",
+        "am": "The total money earned by a rural household from selling grain, rearing animals, or providing local services is known as:",
+        "om": "The total money earned by a rural household from selling grain, rearing animals, or providing local services is known as:"
+      },
+      "tier": "Tier 1",
+      "explanation": {
+        "om": "\"Income\" refers to the total financial earnings received by an individual or family over a specific period through work, business enterprises, or agricultural sales.",
+        "am": "\"Income\" refers to the total financial earnings received by an individual or family over a specific period through work, business enterprises, or agricultural sales.",
+        "en": "\"Income\" refers to the total financial earnings received by an individual or family over a specific period through work, business enterprises, or agricultural sales."
+      },
+      "options": {
+        "A": {
+          "en": "expense",
+          "am": "expense",
+          "om": "expense"
+        },
+        "D": {
+          "am": "loss",
+          "om": "loss",
+          "en": "loss"
+        },
+        "C": {
+          "en": "income",
+          "am": "income",
+          "om": "income"
+        },
+        "B": {
+          "am": "debt",
+          "om": "debt",
+          "en": "debt"
+        }
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "correctAnswer": "D",
+      "options": {
+        "D": {
+          "am": "Mining",
+          "om": "Mining",
+          "en": "Mining"
+        },
+        "A": {
+          "en": "Manufacturing",
+          "am": "Manufacturing",
+          "om": "Manufacturing"
+        },
+        "B": {
+          "om": "Forestry",
+          "am": "Forestry",
+          "en": "Forestry"
+        },
+        "C": {
+          "en": "Planting",
+          "om": "Planting",
+          "am": "Planting"
+        }
+      },
+      "question": {
+        "am": "Which rural economic activity involves extracting valuable geological minerals, rocks, or precious metals from beneath the earth's surface?",
+        "om": "Which rural economic activity involves extracting valuable geological minerals, rocks, or precious metals from beneath the earth's surface?",
+        "en": "Which rural economic activity involves extracting valuable geological minerals, rocks, or precious metals from beneath the earth's surface?"
+      },
+      "explanation": {
+        "am": "Mining is the industrial or artisanal process of digging and extracting mineral resources (such as gold, coal, iron, or quarry stones) from the earth.",
+        "om": "Mining is the industrial or artisanal process of digging and extracting mineral resources (such as gold, coal, iron, or quarry stones) from the earth.",
+        "en": "Mining is the industrial or artisanal process of digging and extracting mineral resources (such as gold, coal, iron, or quarry stones) from the earth."
+      },
+      "id": 4,
+      "tier": "Tier 1"
+    },
+    {
+      "tier": "Tier 1",
+      "question": {
+        "en": "What is the correct past participle (V3) form of the irregular verb \"keep\" used in passive constructions?",
+        "am": "What is the correct past participle (V3) form of the irregular verb \"keep\" used in passive constructions?",
+        "om": "What is the correct past participle (V3) form of the irregular verb \"keep\" used in passive constructions?"
+      },
+      "correctAnswer": "A",
+      "explanation": {
+        "en": "The verb \"keep\" is irregular. Its three principal forms are: base form = keep, past simple = kept, past participle = kept. (e.g., \"Beehives are kept by farmers\").",
+        "om": "The verb \"keep\" is irregular. Its three principal forms are: base form = keep, past simple = kept, past participle = kept. (e.g., \"Beehives are kept by farmers\").",
+        "am": "The verb \"keep\" is irregular. Its three principal forms are: base form = keep, past simple = kept, past participle = kept. (e.g., \"Beehives are kept by farmers\")."
+      },
+      "id": 5,
+      "options": {
+        "C": {
+          "am": "keeping",
+          "om": "keeping",
+          "en": "keeping"
+        },
+        "B": {
+          "en": "keeped",
+          "am": "keeped",
+          "om": "keeped"
+        },
+        "A": {
+          "en": "kept",
+          "am": "kept",
+          "om": "kept"
+        },
+        "D": {
+          "en": "keeper",
+          "am": "keeper",
+          "om": "keeper"
+        }
+      }
+    },
+    {
+      "explanation": {
+        "om": "Subsistence farming occurs when households produce agricultural crops and raise animals primarily to satisfy their own daily dietary needs, leaving little or no surplus for commercial sale.",
+        "am": "Subsistence farming occurs when households produce agricultural crops and raise animals primarily to satisfy their own daily dietary needs, leaving little or no surplus for commercial sale.",
+        "en": "Subsistence farming occurs when households produce agricultural crops and raise animals primarily to satisfy their own daily dietary needs, leaving little or no surplus for commercial sale."
+      },
+      "question": {
+        "en": "Agriculture practiced on small plots of land using simple hand tools, where the primary purpose is to produce food for the farmer's own family, is called:",
+        "am": "Agriculture practiced on small plots of land using simple hand tools, where the primary purpose is to produce food for the farmer's own family, is called:",
+        "om": "Agriculture practiced on small plots of land using simple hand tools, where the primary purpose is to produce food for the farmer's own family, is called:"
+      },
+      "id": 6,
+      "tier": "Tier 1",
+      "correctAnswer": "B",
+      "options": {
+        "C": {
+          "am": "livestock ranching",
+          "om": "livestock ranching",
+          "en": "livestock ranching"
+        },
+        "B": {
+          "am": "subsistence farming",
+          "om": "subsistence farming",
+          "en": "subsistence farming"
+        },
+        "A": {
+          "en": "commercial plantation",
+          "om": "commercial plantation",
+          "am": "commercial plantation"
+        },
+        "D": {
+          "en": "dairy farming",
+          "am": "dairy farming",
+          "om": "dairy farming"
+        }
+      }
+    },
+    {
+      "options": {
+        "C": {
+          "am": "Maize is grown by farmers.",
+          "om": "Maize is grown by farmers.",
+          "en": "Maize is grown by farmers."
+        },
+        "B": {
+          "en": "Maize was grown by farmers.",
+          "om": "Maize was grown by farmers.",
+          "am": "Maize was grown by farmers."
+        },
+        "A": {
+          "om": "Maize are grown by farmers.",
+          "am": "Maize are grown by farmers.",
+          "en": "Maize are grown by farmers."
+        },
+        "D": {
+          "en": "Maize grew by farmers.",
+          "am": "Maize grew by farmers.",
+          "om": "Maize grew by farmers."
+        }
+      },
+      "id": 7,
+      "question": {
+        "om": "Which of the following is the correct Passive Voice equivalent of: \"Farmers grow maize\"?",
+        "am": "Which of the following is the correct Passive Voice equivalent of: \"Farmers grow maize\"?",
+        "en": "Which of the following is the correct Passive Voice equivalent of: \"Farmers grow maize\"?"
+      },
+      "explanation": {
+        "en": "\"Maize\" is an uncountable/singular noun and takes the singular auxiliary \"is.\" The irregular past participle of \"grow\" is \"grown.\" Therefore, \"Maize is grown by farmers\" is grammatically accurate.",
+        "am": "\"Maize\" is an uncountable/singular noun and takes the singular auxiliary \"is.\" The irregular past participle of \"grow\" is \"grown.\" Therefore, \"Maize is grown by farmers\" is grammatically accurate.",
+        "om": "\"Maize\" is an uncountable/singular noun and takes the singular auxiliary \"is.\" The irregular past participle of \"grow\" is \"grown.\" Therefore, \"Maize is grown by farmers\" is grammatically accurate."
+      },
+      "correctAnswer": "C",
+      "tier": "Tier 1"
+    },
+    {
+      "tier": "Tier 1",
+      "explanation": {
+        "om": "A \"bonus\" is an additional cash incentive or gift granted to a worker beyond their normal salary, often as recognition for high productivity or profitability.",
+        "am": "A \"bonus\" is an additional cash incentive or gift granted to a worker beyond their normal salary, often as recognition for high productivity or profitability.",
+        "en": "A \"bonus\" is an additional cash incentive or gift granted to a worker beyond their normal salary, often as recognition for high productivity or profitability."
+      },
+      "question": {
+        "en": "An extra monetary reward paid to an employee above their regular wage for outstanding work performance is called a:",
+        "om": "An extra monetary reward paid to an employee above their regular wage for outstanding work performance is called a:",
+        "am": "An extra monetary reward paid to an employee above their regular wage for outstanding work performance is called a:"
+      },
+      "options": {
+        "A": {
+          "en": "penalty",
+          "am": "penalty",
+          "om": "penalty"
+        },
+        "D": {
+          "en": "bonus",
+          "om": "bonus",
+          "am": "bonus"
+        },
+        "C": {
+          "om": "tariff",
+          "am": "tariff",
+          "en": "tariff"
+        },
+        "B": {
+          "om": "fee",
+          "am": "fee",
+          "en": "fee"
+        }
+      },
+      "correctAnswer": "D",
+      "id": 8
+    },
+    {
+      "explanation": {
+        "en": "Dairy farming is the agricultural practice focused on breeding and managing animals to produce fresh milk and dairy derivatives such as butter, cheese, and yogurt.",
+        "om": "Dairy farming is the agricultural practice focused on breeding and managing animals to produce fresh milk and dairy derivatives such as butter, cheese, and yogurt.",
+        "am": "Dairy farming is the agricultural practice focused on breeding and managing animals to produce fresh milk and dairy derivatives such as butter, cheese, and yogurt."
+      },
+      "question": {
+        "en": "The specialized branch of agriculture concerned with raising cows, goats, or camels specifically for milk and milk products is:",
+        "om": "The specialized branch of agriculture concerned with raising cows, goats, or camels specifically for milk and milk products is:",
+        "am": "The specialized branch of agriculture concerned with raising cows, goats, or camels specifically for milk and milk products is:"
+      },
+      "tier": "Tier 1",
+      "options": {
+        "A": {
+          "am": "dairy farming",
+          "om": "dairy farming",
+          "en": "dairy farming"
+        },
+        "D": {
+          "am": "subsistence farming",
+          "om": "subsistence farming",
+          "en": "subsistence farming"
+        },
+        "C": {
+          "en": "arable farming",
+          "om": "arable farming",
+          "am": "arable farming"
+        },
+        "B": {
+          "om": "shifting cultivation",
+          "am": "shifting cultivation",
+          "en": "shifting cultivation"
+        }
+      },
+      "correctAnswer": "A",
+      "id": 9
+    },
+    {
+      "explanation": {
+        "en": "\"Milk\" is a liquid, uncountable mass noun that functions as a singular grammatical subject. In the Simple Present passive, it requires the singular auxiliary \"is.\"",
+        "am": "\"Milk\" is a liquid, uncountable mass noun that functions as a singular grammatical subject. In the Simple Present passive, it requires the singular auxiliary \"is.\"",
+        "om": "\"Milk\" is a liquid, uncountable mass noun that functions as a singular grammatical subject. In the Simple Present passive, it requires the singular auxiliary \"is.\""
+      },
+      "tier": "Tier 1",
+      "options": {
+        "B": {
+          "en": "is",
+          "om": "is",
+          "am": "is"
+        },
+        "C": {
+          "en": "were",
+          "om": "were",
+          "am": "were"
+        },
+        "D": {
+          "om": "have",
+          "am": "have",
+          "en": "have"
+        },
+        "A": {
+          "en": "are",
+          "am": "are",
+          "om": "are"
+        }
+      },
+      "id": 10,
+      "correctAnswer": "B",
+      "question": {
+        "am": "In the passive sentence: \"Fresh milk ________ delivered to the processing plant every morning,\" choose the correct auxiliary:",
+        "om": "In the passive sentence: \"Fresh milk ________ delivered to the processing plant every morning,\" choose the correct auxiliary:",
+        "en": "In the passive sentence: \"Fresh milk ________ delivered to the processing plant every morning,\" choose the correct auxiliary:"
+      }
+    },
+    {
+      "explanation": {
+        "am": "A \"loss\" occurs when total expenditures exceed total revenue. A \"profit\" occurs only when revenues exceed expenditures.",
+        "om": "A \"loss\" occurs when total expenditures exceed total revenue. A \"profit\" occurs only when revenues exceed expenditures.",
+        "en": "A \"loss\" occurs when total expenditures exceed total revenue. A \"profit\" occurs only when revenues exceed expenditures."
+      },
+      "id": 11,
+      "correctAnswer": "C",
+      "question": {
+        "en": "When a business enterprise spends more money on operational costs than it earns from sales, it experiences a financial:",
+        "om": "When a business enterprise spends more money on operational costs than it earns from sales, it experiences a financial:",
+        "am": "When a business enterprise spends more money on operational costs than it earns from sales, it experiences a financial:"
+      },
+      "tier": "Tier 1",
+      "options": {
+        "B": {
+          "am": "profit",
+          "om": "profit",
+          "en": "profit"
+        },
+        "C": {
+          "am": "loss",
+          "om": "loss",
+          "en": "loss"
+        },
+        "D": {
+          "om": "benefit",
+          "am": "benefit",
+          "en": "benefit"
+        },
+        "A": {
+          "om": "bonus",
+          "am": "bonus",
+          "en": "bonus"
+        }
+      }
+    },
+    {
+      "options": {
+        "D": {
+          "en": "shifting cultivation",
+          "am": "shifting cultivation",
+          "om": "shifting cultivation"
+        },
+        "A": {
+          "am": "livestock ranching",
+          "om": "livestock ranching",
+          "en": "livestock ranching"
+        },
+        "B": {
+          "am": "mixed farming",
+          "om": "mixed farming",
+          "en": "mixed farming"
+        },
+        "C": {
+          "om": "arable farming",
+          "am": "arable farming",
+          "en": "arable farming"
+        }
+      },
+      "tier": "Tier 1",
+      "explanation": {
+        "am": "Shifting cultivation (also known as slash-and-burn agriculture) involves clearing forest plots by burning, farming until soil nutrients decline, and moving to a new plot while the old plot regenerates naturally.",
+        "om": "Shifting cultivation (also known as slash-and-burn agriculture) involves clearing forest plots by burning, farming until soil nutrients decline, and moving to a new plot while the old plot regenerates naturally.",
+        "en": "Shifting cultivation (also known as slash-and-burn agriculture) involves clearing forest plots by burning, farming until soil nutrients decline, and moving to a new plot while the old plot regenerates naturally."
+      },
+      "id": 12,
+      "correctAnswer": "D",
+      "question": {
+        "om": "An agricultural method where farmers clear land by cutting down wild trees and burning brush, cultivate the plot for several years, and then abandon it is:",
+        "am": "An agricultural method where farmers clear land by cutting down wild trees and burning brush, cultivate the plot for several years, and then abandon it is:",
+        "en": "An agricultural method where farmers clear land by cutting down wild trees and burning brush, cultivate the plot for several years, and then abandon it is:"
+      }
+    },
+    {
+      "question": {
+        "am": "An economic activity where a rural family works directly on their own family farmland to grow crops or tend their own cattle is classified as:",
+        "om": "An economic activity where a rural family works directly on their own family farmland to grow crops or tend their own cattle is classified as:",
+        "en": "An economic activity where a rural family works directly on their own family farmland to grow crops or tend their own cattle is classified as:"
+      },
+      "correctAnswer": "A",
+      "options": {
+        "A": {
+          "en": "an on-farm activity",
+          "am": "an on-farm activity",
+          "om": "an on-farm activity"
+        },
+        "D": {
+          "om": "an industrial manufacturing activity",
+          "am": "an industrial manufacturing activity",
+          "en": "an industrial manufacturing activity"
+        },
+        "C": {
+          "am": "an urban non-farm activity",
+          "om": "an urban non-farm activity",
+          "en": "an urban non-farm activity"
+        },
+        "B": {
+          "en": "an off-farm activity",
+          "om": "an off-farm activity",
+          "am": "an off-farm activity"
+        }
+      },
+      "tier": "Tier 1",
+      "explanation": {
+        "om": "\"On-farm activities\" comprise agricultural production (crop growing and animal husbandry) performed directly on land owned or operated by the household itself.",
+        "am": "\"On-farm activities\" comprise agricultural production (crop growing and animal husbandry) performed directly on land owned or operated by the household itself.",
+        "en": "\"On-farm activities\" comprise agricultural production (crop growing and animal husbandry) performed directly on land owned or operated by the household itself."
+      },
+      "id": 13
+    },
+    {
+      "explanation": {
+        "am": "The object \"milk\" becomes the subject. Since \"milk\" is uncountable and singular, it takes the auxiliary \"is.\" The past participle of \"give\" is \"given,\" followed by \"by cows.\"",
+        "om": "The object \"milk\" becomes the subject. Since \"milk\" is uncountable and singular, it takes the auxiliary \"is.\" The past participle of \"give\" is \"given,\" followed by \"by cows.\"",
+        "en": "The object \"milk\" becomes the subject. Since \"milk\" is uncountable and singular, it takes the auxiliary \"is.\" The past participle of \"give\" is \"given,\" followed by \"by cows.\""
+      },
+      "id": 14,
+      "correctAnswer": "B",
+      "options": {
+        "D": {
+          "en": "Milk was given by cows.",
+          "am": "Milk was given by cows.",
+          "om": "Milk was given by cows."
+        },
+        "A": {
+          "om": "Cows are given by milk.",
+          "am": "Cows are given by milk.",
+          "en": "Cows are given by milk."
+        },
+        "B": {
+          "en": "Milk is given by cows.",
+          "om": "Milk is given by cows.",
+          "am": "Milk is given by cows."
+        },
+        "C": {
+          "en": "Milk are given by cows.",
+          "am": "Milk are given by cows.",
+          "om": "Milk are given by cows."
+        }
+      },
+      "question": {
+        "om": "Select the correct Passive Voice conversion of: \"Cows give milk.\"",
+        "am": "Select the correct Passive Voice conversion of: \"Cows give milk.\"",
+        "en": "Select the correct Passive Voice conversion of: \"Cows give milk.\""
+      },
+      "tier": "Tier 1"
+    },
+    {
+      "correctAnswer": "C",
+      "question": {
+        "en": "The financial cost or monetary payment required to purchase farming tools, fertilizers, or livestock feed is defined as an:",
+        "am": "The financial cost or monetary payment required to purchase farming tools, fertilizers, or livestock feed is defined as an:",
+        "om": "The financial cost or monetary payment required to purchase farming tools, fertilizers, or livestock feed is defined as an:"
+      },
+      "tier": "Tier 1",
+      "explanation": {
+        "en": "An \"expense\" represents the money spent or cost incurred in carrying out an activity, running a business, or maintaining a household.",
+        "om": "An \"expense\" represents the money spent or cost incurred in carrying out an activity, running a business, or maintaining a household.",
+        "am": "An \"expense\" represents the money spent or cost incurred in carrying out an activity, running a business, or maintaining a household."
+      },
+      "options": {
+        "C": {
+          "om": "expense",
+          "am": "expense",
+          "en": "expense"
+        },
+        "B": {
+          "am": "asset",
+          "om": "asset",
+          "en": "asset"
+        },
+        "A": {
+          "om": "income",
+          "am": "income",
+          "en": "income"
+        },
+        "D": {
+          "om": "award",
+          "am": "award",
+          "en": "award"
+        }
+      },
+      "id": 15
+    },
+    {
+      "id": 16,
+      "options": {
+        "D": {
+          "en": "Spices were sown in between the rows of onions by us.",
+          "am": "Spices were sown in between the rows of onions by us.",
+          "om": "Spices were sown in between the rows of onions by us."
+        },
+        "A": {
+          "en": "Spices are sown in between the rows of onions by us.",
+          "am": "Spices are sown in between the rows of onions by us.",
+          "om": "Spices are sown in between the rows of onions by us."
+        },
+        "B": {
+          "am": "Spices is sown in between the rows of onions by us.",
+          "om": "Spices is sown in between the rows of onions by us.",
+          "en": "Spices is sown in between the rows of onions by us."
+        },
+        "C": {
+          "om": "Spices are sowed in between the rows of onions by we.",
+          "am": "Spices are sowed in between the rows of onions by we.",
+          "en": "Spices are sowed in between the rows of onions by we."
+        }
+      },
+      "correctAnswer": "A",
+      "explanation": {
+        "en": "\"Spices\" is plural and requires the plural auxiliary \"are.\" The irregular past participle of \"sow\" is \"sown.\" When the subject pronoun \"we\" moves after the preposition \"by,\" it transforms into the objective pronoun \"us.\"",
+        "om": "\"Spices\" is plural and requires the plural auxiliary \"are.\" The irregular past participle of \"sow\" is \"sown.\" When the subject pronoun \"we\" moves after the preposition \"by,\" it transforms into the objective pronoun \"us.\"",
+        "am": "\"Spices\" is plural and requires the plural auxiliary \"are.\" The irregular past participle of \"sow\" is \"sown.\" When the subject pronoun \"we\" moves after the preposition \"by,\" it transforms into the objective pronoun \"us.\""
+      },
+      "question": {
+        "am": "Transform the active sentence into the correct passive voice: \"We sow spices in between the rows of onions.\"",
+        "om": "Transform the active sentence into the correct passive voice: \"We sow spices in between the rows of onions.\"",
+        "en": "Transform the active sentence into the correct passive voice: \"We sow spices in between the rows of onions.\""
+      },
+      "tier": "Tier 2"
+    },
+    {
+      "id": 17,
+      "options": {
+        "D": {
+          "om": "Sowing barley seeds",
+          "am": "Sowing barley seeds",
+          "en": "Sowing barley seeds"
+        },
+        "A": {
+          "om": "Weeding a teff field",
+          "am": "Weeding a teff field",
+          "en": "Weeding a teff field"
+        },
+        "B": {
+          "am": "Repairing horse carts and weaving wool blankets",
+          "om": "Repairing horse carts and weaving wool blankets",
+          "en": "Repairing horse carts and weaving wool blankets"
+        },
+        "C": {
+          "en": "Milking dairy goats",
+          "om": "Milking dairy goats",
+          "am": "Milking dairy goats"
+        }
+      },
+      "question": {
+        "am": "Which of the following is considered a rural \"non-farm\" economic activity?",
+        "om": "Which of the following is considered a rural \"non-farm\" economic activity?",
+        "en": "Which of the following is considered a rural \"non-farm\" economic activity?"
+      },
+      "tier": "Tier 2",
+      "explanation": {
+        "am": "Non-farm activities take place outside the farming sector entirely. Repairing transportation carts and weaving blankets are artisanal, non-agricultural trades. Options A, C, and D are on-farm agricultural pursuits.",
+        "om": "Non-farm activities take place outside the farming sector entirely. Repairing transportation carts and weaving blankets are artisanal, non-agricultural trades. Options A, C, and D are on-farm agricultural pursuits.",
+        "en": "Non-farm activities take place outside the farming sector entirely. Repairing transportation carts and weaving blankets are artisanal, non-agricultural trades. Options A, C, and D are on-farm agricultural pursuits."
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "options": {
+        "D": {
+          "en": "Using manual labor to fish in freshwater lakes",
+          "om": "Using manual labor to fish in freshwater lakes",
+          "am": "Using manual labor to fish in freshwater lakes"
+        },
+        "A": {
+          "en": "Growing only tree crops on large plantation estates",
+          "om": "Growing only tree crops on large plantation estates",
+          "am": "Growing only tree crops on large plantation estates"
+        },
+        "B": {
+          "en": "Moving herds continuously in search of seasonal pastures",
+          "om": "Moving herds continuously in search of seasonal pastures",
+          "am": "Moving herds continuously in search of seasonal pastures"
+        },
+        "C": {
+          "om": "Integrating crop cultivation and animal husbandry on the same farm",
+          "am": "Integrating crop cultivation and animal husbandry on the same farm",
+          "en": "Integrating crop cultivation and animal husbandry on the same farm"
+        }
+      },
+      "correctAnswer": "C",
+      "explanation": {
+        "en": "Mixed farming is an integrated agricultural system where crops and livestock are raised on the same farm. Animals provide manure for the fields and draft power, while crop residues provide animal fodder.",
+        "om": "Mixed farming is an integrated agricultural system where crops and livestock are raised on the same farm. Animals provide manure for the fields and draft power, while crop residues provide animal fodder.",
+        "am": "Mixed farming is an integrated agricultural system where crops and livestock are raised on the same farm. Animals provide manure for the fields and draft power, while crop residues provide animal fodder."
+      },
+      "id": 18,
+      "question": {
+        "en": "What is the defining characteristic of \"mixed farming\"?",
+        "am": "What is the defining characteristic of \"mixed farming\"?",
+        "om": "What is the defining characteristic of \"mixed farming\"?"
+      },
+      "tier": "Tier 2"
+    },
+    {
+      "tier": "Tier 2",
+      "explanation": {
+        "en": "Profit = Total Revenue - Total Expenses. Here, 8,000 Birr - 5,500 Birr = +2,500 Birr. Because revenue exceeds expenses, the trader earned a net profit of 2,500 Birr.",
+        "am": "Profit = Total Revenue - Total Expenses. Here, 8,000 Birr - 5,500 Birr = +2,500 Birr. Because revenue exceeds expenses, the trader earned a net profit of 2,500 Birr.",
+        "om": "Profit = Total Revenue - Total Expenses. Here, 8,000 Birr - 5,500 Birr = +2,500 Birr. Because revenue exceeds expenses, the trader earned a net profit of 2,500 Birr."
+      },
+      "correctAnswer": "D",
+      "question": {
+        "en": "A rural poultry trader records total sales revenue of 8,000 Birr. Her total expenses for poultry feed, medicine, and transport equal 5,500 Birr. What is her net financial outcome?",
+        "om": "A rural poultry trader records total sales revenue of 8,000 Birr. Her total expenses for poultry feed, medicine, and transport equal 5,500 Birr. What is her net financial outcome?",
+        "am": "A rural poultry trader records total sales revenue of 8,000 Birr. Her total expenses for poultry feed, medicine, and transport equal 5,500 Birr. What is her net financial outcome?"
+      },
+      "options": {
+        "B": {
+          "en": "A fee of 5,500 Birr",
+          "am": "A fee of 5,500 Birr",
+          "om": "A fee of 5,500 Birr"
+        },
+        "C": {
+          "om": "An expense of 8,000 Birr",
+          "am": "An expense of 8,000 Birr",
+          "en": "An expense of 8,000 Birr"
+        },
+        "D": {
+          "am": "A profit of 2,500 Birr",
+          "om": "A profit of 2,500 Birr",
+          "en": "A profit of 2,500 Birr"
+        },
+        "A": {
+          "om": "A loss of 2,500 Birr",
+          "am": "A loss of 2,500 Birr",
+          "en": "A loss of 2,500 Birr"
+        }
+      },
+      "id": 19
+    },
+    {
+      "tier": "Tier 2",
+      "options": {
+        "D": {
+          "en": "A horse is rode by me to inspect the cattle.",
+          "om": "A horse is rode by me to inspect the cattle.",
+          "am": "A horse is rode by me to inspect the cattle."
+        },
+        "A": {
+          "en": "A horse is ridden by me to inspect the cattle.",
+          "am": "A horse is ridden by me to inspect the cattle.",
+          "om": "A horse is ridden by me to inspect the cattle."
+        },
+        "B": {
+          "en": "A horse are ridden by I to inspect the cattle.",
+          "am": "A horse are ridden by I to inspect the cattle.",
+          "om": "A horse are ridden by I to inspect the cattle."
+        },
+        "C": {
+          "om": "A horse was rode by me to inspect the cattle.",
+          "am": "A horse was rode by me to inspect the cattle.",
+          "en": "A horse was rode by me to inspect the cattle."
+        }
+      },
+      "correctAnswer": "A",
+      "explanation": {
+        "en": "\"A horse\" is a singular object that becomes the subject, taking the singular auxiliary \"is.\" The irregular past participle of \"ride\" is \"ridden.\" The subject pronoun \"I\" transforms into the object pronoun \"me\" after \"by.\"",
+        "om": "\"A horse\" is a singular object that becomes the subject, taking the singular auxiliary \"is.\" The irregular past participle of \"ride\" is \"ridden.\" The subject pronoun \"I\" transforms into the object pronoun \"me\" after \"by.\"",
+        "am": "\"A horse\" is a singular object that becomes the subject, taking the singular auxiliary \"is.\" The irregular past participle of \"ride\" is \"ridden.\" The subject pronoun \"I\" transforms into the object pronoun \"me\" after \"by.\""
+      },
+      "id": 20,
+      "question": {
+        "en": "Convert the following active sentence into the passive voice: \"I ride a horse to inspect the cattle.\"",
+        "om": "Convert the following active sentence into the passive voice: \"I ride a horse to inspect the cattle.\"",
+        "am": "Convert the following active sentence into the passive voice: \"I ride a horse to inspect the cattle.\""
+      }
+    },
+    {
+      "options": {
+        "C": {
+          "en": "Because non-farm activities require no physical effort or time",
+          "am": "Because non-farm activities require no physical effort or time",
+          "om": "Because non-farm activities require no physical effort or time"
+        },
+        "B": {
+          "en": "To balance income shortfalls caused by the seasonality of crop agriculture",
+          "om": "To balance income shortfalls caused by the seasonality of crop agriculture",
+          "am": "To balance income shortfalls caused by the seasonality of crop agriculture"
+        },
+        "A": {
+          "en": "Because farming is legally prohibited during dry months",
+          "om": "Because farming is legally prohibited during dry months",
+          "am": "Because farming is legally prohibited during dry months"
+        },
+        "D": {
+          "om": "To permanently abandon their rural heritage and migrate",
+          "am": "To permanently abandon their rural heritage and migrate",
+          "en": "To permanently abandon their rural heritage and migrate"
+        }
+      },
+      "explanation": {
+        "en": "Crop agriculture is seasonal, generating cash income only during harvest periods. During slack or dry seasons, non-farm work provides a continuous cash flow to support household living expenses.",
+        "am": "Crop agriculture is seasonal, generating cash income only during harvest periods. During slack or dry seasons, non-farm work provides a continuous cash flow to support household living expenses.",
+        "om": "Crop agriculture is seasonal, generating cash income only during harvest periods. During slack or dry seasons, non-farm work provides a continuous cash flow to support household living expenses."
+      },
+      "id": 21,
+      "question": {
+        "en": "Why do many rural farming families participate in non-farm employment during the dry season?",
+        "am": "Why do many rural farming families participate in non-farm employment during the dry season?",
+        "om": "Why do many rural farming families participate in non-farm employment during the dry season?"
+      },
+      "tier": "Tier 2",
+      "correctAnswer": "B"
+    },
+    {
+      "correctAnswer": "C",
+      "tier": "Tier 2",
+      "options": {
+        "C": {
+          "en": "The auxiliary verb \"is\" should be \"are\" because the subject \"beehives\" is plural.",
+          "am": "The auxiliary verb \"is\" should be \"are\" because the subject \"beehives\" is plural.",
+          "om": "The auxiliary verb \"is\" should be \"are\" because the subject \"beehives\" is plural."
+        },
+        "B": {
+          "om": "The past participle \"kept\" should be \"keeped.\"",
+          "am": "The past participle \"kept\" should be \"keeped.\"",
+          "en": "The past participle \"kept\" should be \"keeped.\""
+        },
+        "A": {
+          "en": "The preposition \"by\" is incorrect.",
+          "om": "The preposition \"by\" is incorrect.",
+          "am": "The preposition \"by\" is incorrect."
+        },
+        "D": {
+          "en": "\"Beekeepers\" cannot be the agent of a passive sentence.",
+          "om": "\"Beekeepers\" cannot be the agent of a passive sentence.",
+          "am": "\"Beekeepers\" cannot be the agent of a passive sentence."
+        }
+      },
+      "id": 22,
+      "question": {
+        "om": "Identify the grammatical error in this passive sentence: \"Modern beehives is kept near the forest edge by experienced beekeepers.\"",
+        "am": "Identify the grammatical error in this passive sentence: \"Modern beehives is kept near the forest edge by experienced beekeepers.\"",
+        "en": "Identify the grammatical error in this passive sentence: \"Modern beehives is kept near the forest edge by experienced beekeepers.\""
+      },
+      "explanation": {
+        "om": "The noun \"beehives\" is plural. In the Simple Present passive, plural subjects require the auxiliary \"are,\" making \"beehives is kept\" a subject-verb agreement error.",
+        "am": "The noun \"beehives\" is plural. In the Simple Present passive, plural subjects require the auxiliary \"are,\" making \"beehives is kept\" a subject-verb agreement error.",
+        "en": "The noun \"beehives\" is plural. In the Simple Present passive, plural subjects require the auxiliary \"are,\" making \"beehives is kept\" a subject-verb agreement error."
+      }
+    },
+    {
+      "explanation": {
+        "en": "Livestock ranching is a settled, commercial system where animals graze on permanent fenced pastures. Nomadic pastoralists do not have fixed residences; they travel continually across unfenced natural lands in search of pasture and water.",
+        "am": "Livestock ranching is a settled, commercial system where animals graze on permanent fenced pastures. Nomadic pastoralists do not have fixed residences; they travel continually across unfenced natural lands in search of pasture and water.",
+        "om": "Livestock ranching is a settled, commercial system where animals graze on permanent fenced pastures. Nomadic pastoralists do not have fixed residences; they travel continually across unfenced natural lands in search of pasture and water."
+      },
+      "tier": "Tier 2",
+      "correctAnswer": "D",
+      "question": {
+        "en": "How does \"livestock ranching\" differ fundamentally from \"nomadic pastoralism\"?",
+        "om": "How does \"livestock ranching\" differ fundamentally from \"nomadic pastoralism\"?",
+        "am": "How does \"livestock ranching\" differ fundamentally from \"nomadic pastoralism\"?"
+      },
+      "options": {
+        "C": {
+          "am": "Nomads keep their animals on permanently fenced plots of land.",
+          "om": "Nomads keep their animals on permanently fenced plots of land.",
+          "en": "Nomads keep their animals on permanently fenced plots of land."
+        },
+        "B": {
+          "am": "Ranchers never sell their animals for commercial profit.",
+          "om": "Ranchers never sell their animals for commercial profit.",
+          "en": "Ranchers never sell their animals for commercial profit."
+        },
+        "A": {
+          "en": "Ranching is practiced exclusively in humid tropical rain forests.",
+          "am": "Ranching is practiced exclusively in humid tropical rain forests.",
+          "om": "Ranching is practiced exclusively in humid tropical rain forests."
+        },
+        "D": {
+          "en": "Ranchers operate on permanent, fenced land with fixed settlements, while nomads travel continuously.",
+          "om": "Ranchers operate on permanent, fenced land with fixed settlements, while nomads travel continuously.",
+          "am": "Ranchers operate on permanent, fenced land with fixed settlements, while nomads travel continuously."
+        }
+      },
+      "id": 23
+    },
+    {
+      "explanation": {
+        "om": "A \"fee\" is an established, non-negotiable charge paid to an institution or professional body for a specific right, registration, license, or administrative service.",
+        "am": "A \"fee\" is an established, non-negotiable charge paid to an institution or professional body for a specific right, registration, license, or administrative service.",
+        "en": "A \"fee\" is an established, non-negotiable charge paid to an institution or professional body for a specific right, registration, license, or administrative service."
+      },
+      "question": {
+        "en": "A fixed amount of money paid to a local government or municipality for a market trading permit is called a:",
+        "om": "A fixed amount of money paid to a local government or municipality for a market trading permit is called a:",
+        "am": "A fixed amount of money paid to a local government or municipality for a market trading permit is called a:"
+      },
+      "options": {
+        "C": {
+          "am": "benefit",
+          "om": "benefit",
+          "en": "benefit"
+        },
+        "B": {
+          "om": "bonus",
+          "am": "bonus",
+          "en": "bonus"
+        },
+        "A": {
+          "am": "fee",
+          "om": "fee",
+          "en": "fee"
+        },
+        "D": {
+          "am": "loss",
+          "om": "loss",
+          "en": "loss"
+        }
+      },
+      "correctAnswer": "A",
+      "tier": "Tier 2",
+      "id": 24
+    },
+    {
+      "correctAnswer": "C",
+      "options": {
+        "A": {
+          "en": "Sturdy wooden chairs is made by skilled carpenters.",
+          "om": "Sturdy wooden chairs is made by skilled carpenters.",
+          "am": "Sturdy wooden chairs is made by skilled carpenters."
+        },
+        "D": {
+          "en": "Sturdy wooden chairs were made by skilled carpenters.",
+          "am": "Sturdy wooden chairs were made by skilled carpenters.",
+          "om": "Sturdy wooden chairs were made by skilled carpenters."
+        },
+        "C": {
+          "om": "Sturdy wooden chairs are made by skilled carpenters.",
+          "am": "Sturdy wooden chairs are made by skilled carpenters.",
+          "en": "Sturdy wooden chairs are made by skilled carpenters."
+        },
+        "B": {
+          "en": "Sturdy wooden chairs are make by skilled carpenters.",
+          "am": "Sturdy wooden chairs are make by skilled carpenters.",
+          "om": "Sturdy wooden chairs are make by skilled carpenters."
+        }
+      },
+      "explanation": {
+        "am": "\"Sturdy wooden chairs\" is plural and requires \"are.\" The irregular past participle of \"make\" is \"made.\" Therefore, Option C is grammatically correct.",
+        "om": "\"Sturdy wooden chairs\" is plural and requires \"are.\" The irregular past participle of \"make\" is \"made.\" Therefore, Option C is grammatically correct.",
+        "en": "\"Sturdy wooden chairs\" is plural and requires \"are.\" The irregular past participle of \"make\" is \"made.\" Therefore, Option C is grammatically correct."
+      },
+      "tier": "Tier 2",
+      "question": {
+        "om": "What is the correct Passive Voice form of: \"Skilled carpenters make sturdy wooden chairs\"?",
+        "am": "What is the correct Passive Voice form of: \"Skilled carpenters make sturdy wooden chairs\"?",
+        "en": "What is the correct Passive Voice form of: \"Skilled carpenters make sturdy wooden chairs\"?"
+      },
+      "id": 25
+    },
+    {
+      "id": 26,
+      "tier": "Tier 2",
+      "question": {
+        "en": "If a rural worker is employed to weed a neighbor's agricultural field in exchange for daily cash wages, this labor is categorized as:",
+        "am": "If a rural worker is employed to weed a neighbor's agricultural field in exchange for daily cash wages, this labor is categorized as:",
+        "om": "If a rural worker is employed to weed a neighbor's agricultural field in exchange for daily cash wages, this labor is categorized as:"
+      },
+      "correctAnswer": "B",
+      "explanation": {
+        "en": "\"Off-farm activities\" refer to agricultural wage labor performed on farms owned by other individuals, as opposed to labor performed on one's own family land (on-farm).",
+        "am": "\"Off-farm activities\" refer to agricultural wage labor performed on farms owned by other individuals, as opposed to labor performed on one's own family land (on-farm).",
+        "om": "\"Off-farm activities\" refer to agricultural wage labor performed on farms owned by other individuals, as opposed to labor performed on one's own family land (on-farm)."
+      },
+      "options": {
+        "D": {
+          "am": "a commercial ranching activity",
+          "om": "a commercial ranching activity",
+          "en": "a commercial ranching activity"
+        },
+        "A": {
+          "am": "an on-farm activity",
+          "om": "an on-farm activity",
+          "en": "an on-farm activity"
+        },
+        "B": {
+          "en": "an off-farm activity",
+          "om": "an off-farm activity",
+          "am": "an off-farm activity"
+        },
+        "C": {
+          "en": "an urban non-farm activity",
+          "am": "an urban non-farm activity",
+          "om": "an urban non-farm activity"
+        }
+      }
+    },
+    {
+      "id": 27,
+      "tier": "Tier 2",
+      "explanation": {
+        "en": "\"The smallest income\" is a singular noun phrase requiring the singular auxiliary \"is.\" The regular past participle is \"earned,\" followed by the agent \"by daily laborers.\"",
+        "am": "\"The smallest income\" is a singular noun phrase requiring the singular auxiliary \"is.\" The regular past participle is \"earned,\" followed by the agent \"by daily laborers.\"",
+        "om": "\"The smallest income\" is a singular noun phrase requiring the singular auxiliary \"is.\" The regular past participle is \"earned,\" followed by the agent \"by daily laborers.\""
+      },
+      "options": {
+        "D": {
+          "en": "The smallest income is earned by daily laborers.",
+          "om": "The smallest income is earned by daily laborers.",
+          "am": "The smallest income is earned by daily laborers."
+        },
+        "A": {
+          "en": "The smallest income are earned by daily laborers.",
+          "am": "The smallest income are earned by daily laborers.",
+          "om": "The smallest income are earned by daily laborers."
+        },
+        "B": {
+          "en": "The smallest income was earned by daily laborers.",
+          "om": "The smallest income was earned by daily laborers.",
+          "am": "The smallest income was earned by daily laborers."
+        },
+        "C": {
+          "om": "The smallest income is earn by daily laborers.",
+          "am": "The smallest income is earn by daily laborers.",
+          "en": "The smallest income is earn by daily laborers."
+        }
+      },
+      "correctAnswer": "D",
+      "question": {
+        "om": "Choose the correct passive conversion of: \"Daily laborers earn the smallest income.\"",
+        "am": "Choose the correct passive conversion of: \"Daily laborers earn the smallest income.\"",
+        "en": "Choose the correct passive conversion of: \"Daily laborers earn the smallest income.\""
+      }
+    },
+    {
+      "question": {
+        "om": "Commercial plantation agriculture is best described as:",
+        "am": "Commercial plantation agriculture is best described as:",
+        "en": "Commercial plantation agriculture is best described as:"
+      },
+      "correctAnswer": "A",
+      "tier": "Tier 2",
+      "id": 28,
+      "options": {
+        "B": {
+          "en": "small-scale family farming aimed only at feeding household members",
+          "om": "small-scale family farming aimed only at feeding household members",
+          "am": "small-scale family farming aimed only at feeding household members"
+        },
+        "C": {
+          "om": "clearing forest land by fire and moving every two years",
+          "am": "clearing forest land by fire and moving every two years",
+          "en": "clearing forest land by fire and moving every two years"
+        },
+        "D": {
+          "en": "keeping dairy cows indoors for family cheese production",
+          "am": "keeping dairy cows indoors for family cheese production",
+          "om": "keeping dairy cows indoors for family cheese production"
+        },
+        "A": {
+          "en": "large-scale cultivation of a single cash crop (e.g., coffee, tea, sugarcane) for commercial sale",
+          "om": "large-scale cultivation of a single cash crop (e.g., coffee, tea, sugarcane) for commercial sale",
+          "am": "large-scale cultivation of a single cash crop (e.g., coffee, tea, sugarcane) for commercial sale"
+        }
+      },
+      "explanation": {
+        "om": "Commercial plantations cover extensive land areas and focus on the intensive monoculture of high-value cash crops destined for national or international commercial trade.",
+        "am": "Commercial plantations cover extensive land areas and focus on the intensive monoculture of high-value cash crops destined for national or international commercial trade.",
+        "en": "Commercial plantations cover extensive land areas and focus on the intensive monoculture of high-value cash crops destined for national or international commercial trade."
+      }
+    },
+    {
+      "correctAnswer": "C",
+      "options": {
+        "A": {
+          "en": "bonus",
+          "am": "bonus",
+          "om": "bonus"
+        },
+        "D": {
+          "om": "expense",
+          "am": "expense",
+          "en": "expense"
+        },
+        "C": {
+          "om": "profit",
+          "am": "profit",
+          "en": "profit"
+        },
+        "B": {
+          "om": "fee",
+          "am": "fee",
+          "en": "fee"
+        }
+      },
+      "id": 29,
+      "explanation": {
+        "am": "\"Profit\" is the economic surplus remaining when all production costs and expenses have been fully deducted from total revenue.",
+        "om": "\"Profit\" is the economic surplus remaining when all production costs and expenses have been fully deducted from total revenue.",
+        "en": "\"Profit\" is the economic surplus remaining when all production costs and expenses have been fully deducted from total revenue."
+      },
+      "tier": "Tier 2",
+      "question": {
+        "en": "The net monetary surplus that remains after all operational expenditures are subtracted from gross business income is called:",
+        "om": "The net monetary surplus that remains after all operational expenditures are subtracted from gross business income is called:",
+        "am": "The net monetary surplus that remains after all operational expenditures are subtracted from gross business income is called:"
+      }
+    },
+    {
+      "tier": "Tier 2",
+      "question": {
+        "om": "Complete the sentence with the correct passive construction: \"In Ethiopia, high-grade teff ________ by millions of smallholder farmers across the highlands.\"",
+        "am": "Complete the sentence with the correct passive construction: \"In Ethiopia, high-grade teff ________ by millions of smallholder farmers across the highlands.\"",
+        "en": "Complete the sentence with the correct passive construction: \"In Ethiopia, high-grade teff ________ by millions of smallholder farmers across the highlands.\""
+      },
+      "explanation": {
+        "am": "\"Teff\" is an uncountable singular grain noun. In the Simple Present passive, it takes the singular auxiliary \"is\" followed by the regular past participle \"cultivated.\"",
+        "om": "\"Teff\" is an uncountable singular grain noun. In the Simple Present passive, it takes the singular auxiliary \"is\" followed by the regular past participle \"cultivated.\"",
+        "en": "\"Teff\" is an uncountable singular grain noun. In the Simple Present passive, it takes the singular auxiliary \"is\" followed by the regular past participle \"cultivated.\""
+      },
+      "id": 30,
+      "correctAnswer": "D",
+      "options": {
+        "C": {
+          "en": "was cultivated",
+          "am": "was cultivated",
+          "om": "was cultivated"
+        },
+        "B": {
+          "en": "is cultivate",
+          "am": "is cultivate",
+          "om": "is cultivate"
+        },
+        "A": {
+          "om": "are cultivated",
+          "am": "are cultivated",
+          "en": "are cultivated"
+        },
+        "D": {
+          "am": "is cultivated",
+          "om": "is cultivated",
+          "en": "is cultivated"
+        }
+      }
+    },
+    {
+      "question": {
+        "am": "In academic writing and process descriptions, why is the \"by + agent\" phrase frequently omitted in passive sentences (e.g., \"Seeds are sown before the rainy season\")?",
+        "om": "In academic writing and process descriptions, why is the \"by + agent\" phrase frequently omitted in passive sentences (e.g., \"Seeds are sown before the rainy season\")?",
+        "en": "In academic writing and process descriptions, why is the \"by + agent\" phrase frequently omitted in passive sentences (e.g., \"Seeds are sown before the rainy season\")?"
+      },
+      "tier": "Tier 3",
+      "options": {
+        "D": {
+          "en": "Because \"by\" can only be used when referring to inanimate machines.",
+          "am": "Because \"by\" can only be used when referring to inanimate machines.",
+          "om": "Because \"by\" can only be used when referring to inanimate machines."
+        },
+        "A": {
+          "am": "Because passive sentences with \"by\" are considered grammatically illegal in English.",
+          "om": "Because passive sentences with \"by\" are considered grammatically illegal in English.",
+          "en": "Because passive sentences with \"by\" are considered grammatically illegal in English."
+        },
+        "B": {
+          "en": "Because the doer of the action is either unknown, obvious from context, or less important than the process itself.",
+          "om": "Because the doer of the action is either unknown, obvious from context, or less important than the process itself.",
+          "am": "Because the doer of the action is either unknown, obvious from context, or less important than the process itself."
+        },
+        "C": {
+          "om": "Because the subject of an active sentence can never become the agent of a passive sentence.",
+          "am": "Because the subject of an active sentence can never become the agent of a passive sentence.",
+          "en": "Because the subject of an active sentence can never become the agent of a passive sentence."
+        }
+      },
+      "correctAnswer": "B",
+      "id": 31,
+      "explanation": {
+        "en": "The passive voice is utilized precisely to emphasize the action or the receiver. When the agent is obvious (such as farmers sowing seeds), unknown, or secondary, omitting \"by + agent\" creates concise, professional prose.",
+        "am": "The passive voice is utilized precisely to emphasize the action or the receiver. When the agent is obvious (such as farmers sowing seeds), unknown, or secondary, omitting \"by + agent\" creates concise, professional prose.",
+        "om": "The passive voice is utilized precisely to emphasize the action or the receiver. When the agent is obvious (such as farmers sowing seeds), unknown, or secondary, omitting \"by + agent\" creates concise, professional prose."
+      }
+    },
+    {
+      "options": {
+        "C": {
+          "am": "Low-productivity activities require minimal starting capital and simple skills, serving as an accessible survival safety net.",
+          "om": "Low-productivity activities require minimal starting capital and simple skills, serving as an accessible survival safety net.",
+          "en": "Low-productivity activities require minimal starting capital and simple skills, serving as an accessible survival safety net."
+        },
+        "B": {
+          "om": "Landless households prefer lower incomes over higher wages.",
+          "am": "Landless households prefer lower incomes over higher wages.",
+          "en": "Landless households prefer lower incomes over higher wages."
+        },
+        "A": {
+          "en": "High-productivity activities are legally reserved only for foreign corporations.",
+          "om": "High-productivity activities are legally reserved only for foreign corporations.",
+          "am": "High-productivity activities are legally reserved only for foreign corporations."
+        },
+        "D": {
+          "en": "Rural banks provide free equipment to landless families.",
+          "om": "Rural banks provide free equipment to landless families.",
+          "am": "Rural banks provide free equipment to landless families."
+        }
+      },
+      "question": {
+        "en": "Economists observe that rural households with little or no agricultural land engage disproportionately in \"low-productivity\" non-farm activities. What is the structural reason for this?",
+        "om": "Economists observe that rural households with little or no agricultural land engage disproportionately in \"low-productivity\" non-farm activities. What is the structural reason for this?",
+        "am": "Economists observe that rural households with little or no agricultural land engage disproportionately in \"low-productivity\" non-farm activities. What is the structural reason for this?"
+      },
+      "explanation": {
+        "en": "High-productivity non-farm activities (like trucking or mechanized grain milling) require substantial financial capital and technical skills. Poorer, landless households lack access to credit, compelling them to fall back on low-barrier, labor-intensive activities (such as firewood collection or handcrafts) to survive.",
+        "om": "High-productivity non-farm activities (like trucking or mechanized grain milling) require substantial financial capital and technical skills. Poorer, landless households lack access to credit, compelling them to fall back on low-barrier, labor-intensive activities (such as firewood collection or handcrafts) to survive.",
+        "am": "High-productivity non-farm activities (like trucking or mechanized grain milling) require substantial financial capital and technical skills. Poorer, landless households lack access to credit, compelling them to fall back on low-barrier, labor-intensive activities (such as firewood collection or handcrafts) to survive."
+      },
+      "tier": "Tier 3",
+      "id": 32,
+      "correctAnswer": "C"
+    },
+    {
+      "options": {
+        "A": {
+          "en": "Traditional farming skills are taught their sons and daughters by fathers.",
+          "om": "Traditional farming skills are taught their sons and daughters by fathers.",
+          "am": "Traditional farming skills are taught their sons and daughters by fathers."
+        },
+        "D": {
+          "om": "Sons and daughters are taught traditional farming skills by their fathers.",
+          "am": "Sons and daughters are taught traditional farming skills by their fathers.",
+          "en": "Sons and daughters are taught traditional farming skills by their fathers."
+        },
+        "C": {
+          "om": "Sons and daughters were taught traditional farming skills by their fathers.",
+          "am": "Sons and daughters were taught traditional farming skills by their fathers.",
+          "en": "Sons and daughters were taught traditional farming skills by their fathers."
+        },
+        "B": {
+          "om": "Sons and daughters are teach traditional farming skills by their fathers.",
+          "am": "Sons and daughters are teach traditional farming skills by their fathers.",
+          "en": "Sons and daughters are teach traditional farming skills by their fathers."
+        }
+      },
+      "id": 33,
+      "correctAnswer": "D",
+      "explanation": {
+        "en": "The active verb \"teach\" takes two objects: the indirect object (\"their sons and daughters\") and the direct object (\"traditional farming skills\"). When the indirect object is made the subject, \"Sons and daughters\" (plural) takes \"are\" + irregular V3 \"taught\" + the retained direct object, concluding with the agent \"by their fathers.\"",
+        "am": "The active verb \"teach\" takes two objects: the indirect object (\"their sons and daughters\") and the direct object (\"traditional farming skills\"). When the indirect object is made the subject, \"Sons and daughters\" (plural) takes \"are\" + irregular V3 \"taught\" + the retained direct object, concluding with the agent \"by their fathers.\"",
+        "om": "The active verb \"teach\" takes two objects: the indirect object (\"their sons and daughters\") and the direct object (\"traditional farming skills\"). When the indirect object is made the subject, \"Sons and daughters\" (plural) takes \"are\" + irregular V3 \"taught\" + the retained direct object, concluding with the agent \"by their fathers.\""
+      },
+      "tier": "Tier 3",
+      "question": {
+        "om": "Consider the sentence: \"Fathers teach their sons and daughters traditional farming skills.\" Which of the following represents the most accurate passive transformation focusing on the people being taught?",
+        "am": "Consider the sentence: \"Fathers teach their sons and daughters traditional farming skills.\" Which of the following represents the most accurate passive transformation focusing on the people being taught?",
+        "en": "Consider the sentence: \"Fathers teach their sons and daughters traditional farming skills.\" Which of the following represents the most accurate passive transformation focusing on the people being taught?"
+      }
+    },
+    {
+      "options": {
+        "A": {
+          "om": "Nomadic pastoralism is adapted to arid and semi-arid drylands, whereas shifting cultivation is practiced in humid tropical forest regions.",
+          "am": "Nomadic pastoralism is adapted to arid and semi-arid drylands, whereas shifting cultivation is practiced in humid tropical forest regions.",
+          "en": "Nomadic pastoralism is adapted to arid and semi-arid drylands, whereas shifting cultivation is practiced in humid tropical forest regions."
+        },
+        "D": {
+          "om": "Neither system is influenced by local climate or soil characteristics.",
+          "am": "Neither system is influenced by local climate or soil characteristics.",
+          "en": "Neither system is influenced by local climate or soil characteristics."
+        },
+        "C": {
+          "en": "Shifting cultivation occurs exclusively in desert environments, while pastoralism occurs in wetlands.",
+          "om": "Shifting cultivation occurs exclusively in desert environments, while pastoralism occurs in wetlands.",
+          "am": "Shifting cultivation occurs exclusively in desert environments, while pastoralism occurs in wetlands."
+        },
+        "B": {
+          "am": "Both systems require cold alpine mountain terrain and heavy mechanical equipment.",
+          "om": "Both systems require cold alpine mountain terrain and heavy mechanical equipment.",
+          "en": "Both systems require cold alpine mountain terrain and heavy mechanical equipment."
+        }
+      },
+      "explanation": {
+        "om": "Nomadic pastoralism is an adaptation to sparse vegetation and water scarcity in arid/semi-arid ecosystems. In contrast, shifting cultivation relies on rapid vegetation regrowth and biomass burning characteristic of tropical forest zones.",
+        "am": "Nomadic pastoralism is an adaptation to sparse vegetation and water scarcity in arid/semi-arid ecosystems. In contrast, shifting cultivation relies on rapid vegetation regrowth and biomass burning characteristic of tropical forest zones.",
+        "en": "Nomadic pastoralism is an adaptation to sparse vegetation and water scarcity in arid/semi-arid ecosystems. In contrast, shifting cultivation relies on rapid vegetation regrowth and biomass burning characteristic of tropical forest zones."
+      },
+      "correctAnswer": "A",
+      "tier": "Tier 3",
+      "id": 34,
+      "question": {
+        "om": "How do the geographic and ecological environments of \"nomadic pastoralism\" and \"shifting cultivation\" compare?",
+        "am": "How do the geographic and ecological environments of \"nomadic pastoralism\" and \"shifting cultivation\" compare?",
+        "en": "How do the geographic and ecological environments of \"nomadic pastoralism\" and \"shifting cultivation\" compare?"
+      }
+    },
+    {
+      "options": {
+        "A": {
+          "en": "A net profit of 1,500 Birr",
+          "om": "A net profit of 1,500 Birr",
+          "am": "A net profit of 1,500 Birr"
+        },
+        "D": {
+          "am": "A service fee of 16,500 Birr",
+          "om": "A service fee of 16,500 Birr",
+          "en": "A service fee of 16,500 Birr"
+        },
+        "C": {
+          "am": "A performance bonus of 15,000 Birr",
+          "om": "A performance bonus of 15,000 Birr",
+          "en": "A performance bonus of 15,000 Birr"
+        },
+        "B": {
+          "en": "A net loss of 1,500 Birr",
+          "om": "A net loss of 1,500 Birr",
+          "am": "A net loss of 1,500 Birr"
+        }
+      },
+      "explanation": {
+        "en": "Revenue (15,000 Birr) minus Expenses (16,500 Birr) = -1,500 Birr. When expenditures exceed sales income, the negative balance is classified as a loss.",
+        "om": "Revenue (15,000 Birr) minus Expenses (16,500 Birr) = -1,500 Birr. When expenditures exceed sales income, the negative balance is classified as a loss.",
+        "am": "Revenue (15,000 Birr) minus Expenses (16,500 Birr) = -1,500 Birr. When expenditures exceed sales income, the negative balance is classified as a loss."
+      },
+      "question": {
+        "om": "A rural cooperative harvests 100 sacks of barley. Due to storage pest damage, total sales generate only 15,000 Birr, while total expenditures for seeds, labor, and transport were 16,500 Birr. How should this financial outcome be classified?",
+        "am": "A rural cooperative harvests 100 sacks of barley. Due to storage pest damage, total sales generate only 15,000 Birr, while total expenditures for seeds, labor, and transport were 16,500 Birr. How should this financial outcome be classified?",
+        "en": "A rural cooperative harvests 100 sacks of barley. Due to storage pest damage, total sales generate only 15,000 Birr, while total expenditures for seeds, labor, and transport were 16,500 Birr. How should this financial outcome be classified?"
+      },
+      "correctAnswer": "B",
+      "id": 35,
+      "tier": "Tier 3"
+    },
+    {
+      "id": 36,
+      "question": {
+        "om": "What is the correct Passive Voice transformation of the double-object sentence: \"The cooperative awards hardworking farmers a cash bonus every season\"?",
+        "am": "What is the correct Passive Voice transformation of the double-object sentence: \"The cooperative awards hardworking farmers a cash bonus every season\"?",
+        "en": "What is the correct Passive Voice transformation of the double-object sentence: \"The cooperative awards hardworking farmers a cash bonus every season\"?"
+      },
+      "correctAnswer": "C",
+      "explanation": {
+        "en": "Promoting the indirect object \"hardworking farmers\" (plural) requires \"are\" + past participle \"awarded\" + the retained direct object \"a cash bonus\" + the agent \"by the cooperative.\" Option C is grammatically sound.",
+        "om": "Promoting the indirect object \"hardworking farmers\" (plural) requires \"are\" + past participle \"awarded\" + the retained direct object \"a cash bonus\" + the agent \"by the cooperative.\" Option C is grammatically sound.",
+        "am": "Promoting the indirect object \"hardworking farmers\" (plural) requires \"are\" + past participle \"awarded\" + the retained direct object \"a cash bonus\" + the agent \"by the cooperative.\" Option C is grammatically sound."
+      },
+      "tier": "Tier 3",
+      "options": {
+        "C": {
+          "en": "Hardworking farmers are awarded a cash bonus every season by the cooperative.",
+          "am": "Hardworking farmers are awarded a cash bonus every season by the cooperative.",
+          "om": "Hardworking farmers are awarded a cash bonus every season by the cooperative."
+        },
+        "B": {
+          "om": "A cash bonus are awarded hardworking farmers by the cooperative.",
+          "am": "A cash bonus are awarded hardworking farmers by the cooperative.",
+          "en": "A cash bonus are awarded hardworking farmers by the cooperative."
+        },
+        "A": {
+          "am": "Hardworking farmers are awarded of a cash bonus every season.",
+          "om": "Hardworking farmers are awarded of a cash bonus every season.",
+          "en": "Hardworking farmers are awarded of a cash bonus every season."
+        },
+        "D": {
+          "am": "Hardworking farmers were awarded a cash bonus by the cooperative.",
+          "om": "Hardworking farmers were awarded a cash bonus by the cooperative.",
+          "en": "Hardworking farmers were awarded a cash bonus by the cooperative."
+        }
+      }
+    },
+    {
+      "tier": "Tier 3",
+      "id": 37,
+      "options": {
+        "A": {
+          "en": "planted, cultivated, harvested, weeded",
+          "om": "planted, cultivated, harvested, weeded",
+          "am": "planted, cultivated, harvested, weeded"
+        },
+        "D": {
+          "en": "sown, kept, sold, ridden",
+          "om": "sown, kept, sold, ridden",
+          "am": "sown, kept, sold, ridden"
+        },
+        "C": {
+          "am": "inspected, balanced, increased, produced",
+          "om": "inspected, balanced, increased, produced",
+          "en": "inspected, balanced, increased, produced"
+        },
+        "B": {
+          "en": "repaired, cleaned, traded, earned",
+          "om": "repaired, cleaned, traded, earned",
+          "am": "repaired, cleaned, traded, earned"
+        }
+      },
+      "correctAnswer": "D",
+      "explanation": {
+        "en": "\"Sown\" (from sow), \"kept\" (from keep), \"sold\" (from sell), and \"ridden\" (from ride) are all irregular past participles. The verbs in Groups A, B, and C are regular verbs formed by adding \"-ed.\"",
+        "am": "\"Sown\" (from sow), \"kept\" (from keep), \"sold\" (from sell), and \"ridden\" (from ride) are all irregular past participles. The verbs in Groups A, B, and C are regular verbs formed by adding \"-ed.\"",
+        "om": "\"Sown\" (from sow), \"kept\" (from keep), \"sold\" (from sell), and \"ridden\" (from ride) are all irregular past participles. The verbs in Groups A, B, and C are regular verbs formed by adding \"-ed.\""
+      },
+      "question": {
+        "om": "Which group of verbs contains exclusively irregular past participles (V3) commonly used in agricultural descriptions?",
+        "am": "Which group of verbs contains exclusively irregular past participles (V3) commonly used in agricultural descriptions?",
+        "en": "Which group of verbs contains exclusively irregular past participles (V3) commonly used in agricultural descriptions?"
+      }
+    },
+    {
+      "options": {
+        "A": {
+          "en": "Because it employs a substantial percentage of the national labor force and supplies raw food and industrial inputs.",
+          "am": "Because it employs a substantial percentage of the national labor force and supplies raw food and industrial inputs.",
+          "om": "Because it employs a substantial percentage of the national labor force and supplies raw food and industrial inputs."
+        },
+        "D": {
+          "en": "Because industrial manufacturing has been completely abolished in rural regions.",
+          "am": "Because industrial manufacturing has been completely abolished in rural regions.",
+          "om": "Because industrial manufacturing has been completely abolished in rural regions."
+        },
+        "C": {
+          "en": "Because modern farmers do not require land, water, or tools to produce food.",
+          "am": "Because modern farmers do not require land, water, or tools to produce food.",
+          "om": "Because modern farmers do not require land, water, or tools to produce food."
+        },
+        "B": {
+          "am": "Because agriculture produces no financial expenses or operational risks for workers.",
+          "om": "Because agriculture produces no financial expenses or operational risks for workers.",
+          "en": "Because agriculture produces no financial expenses or operational risks for workers."
+        }
+      },
+      "id": 38,
+      "correctAnswer": "A",
+      "question": {
+        "om": "Why is the agricultural sector widely described as the primary foundation of rural development in emerging economies?",
+        "am": "Why is the agricultural sector widely described as the primary foundation of rural development in emerging economies?",
+        "en": "Why is the agricultural sector widely described as the primary foundation of rural development in emerging economies?"
+      },
+      "explanation": {
+        "en": "Agriculture employs the vast majority of the rural population, ensures national food security, and supplies raw materials to agro-processing and manufacturing industries.",
+        "am": "Agriculture employs the vast majority of the rural population, ensures national food security, and supplies raw materials to agro-processing and manufacturing industries.",
+        "om": "Agriculture employs the vast majority of the rural population, ensures national food security, and supplies raw materials to agro-processing and manufacturing industries."
+      },
+      "tier": "Tier 3"
+    },
+    {
+      "question": {
+        "en": "Which pair of rural activities represents \"high-productivity / high-income\" non-farm enterprises?",
+        "am": "Which pair of rural activities represents \"high-productivity / high-income\" non-farm enterprises?",
+        "om": "Which pair of rural activities represents \"high-productivity / high-income\" non-farm enterprises?"
+      },
+      "options": {
+        "C": {
+          "om": "Subsistence basket weaving and basic clay molding",
+          "am": "Subsistence basket weaving and basic clay molding",
+          "en": "Subsistence basket weaving and basic clay molding"
+        },
+        "B": {
+          "om": "Operating a motorized grain mill and commercial freight trucking",
+          "am": "Operating a motorized grain mill and commercial freight trucking",
+          "en": "Operating a motorized grain mill and commercial freight trucking"
+        },
+        "A": {
+          "am": "Gathering wild firewood and manual stone chipping",
+          "om": "Gathering wild firewood and manual stone chipping",
+          "en": "Gathering wild firewood and manual stone chipping"
+        },
+        "D": {
+          "en": "Casual daily weeding and ditch cleaning",
+          "am": "Casual daily weeding and ditch cleaning",
+          "om": "Casual daily weeding and ditch cleaning"
+        }
+      },
+      "tier": "Tier 3",
+      "correctAnswer": "B",
+      "explanation": {
+        "am": "High-productivity non-farm activities require machinery, specialized skills, and capital investment, generating substantial commercial profits. Operating grain mills and freight transport are prominent examples.",
+        "om": "High-productivity non-farm activities require machinery, specialized skills, and capital investment, generating substantial commercial profits. Operating grain mills and freight transport are prominent examples.",
+        "en": "High-productivity non-farm activities require machinery, specialized skills, and capital investment, generating substantial commercial profits. Operating grain mills and freight transport are prominent examples."
+      },
+      "id": 39
+    },
+    {
+      "id": 40,
+      "explanation": {
+        "en": "\"Soybean\" (treated here as an uncountable crop noun) requires the singular auxiliary \"is.\" Furthermore, the standard, preferred irregular past participle of \"sow\" in academic English is \"sown.\" Option C corrects both the subject-verb agreement and the participle form.",
+        "om": "\"Soybean\" (treated here as an uncountable crop noun) requires the singular auxiliary \"is.\" Furthermore, the standard, preferred irregular past participle of \"sow\" in academic English is \"sown.\" Option C corrects both the subject-verb agreement and the participle form.",
+        "am": "\"Soybean\" (treated here as an uncountable crop noun) requires the singular auxiliary \"is.\" Furthermore, the standard, preferred irregular past participle of \"sow\" in academic English is \"sown.\" Option C corrects both the subject-verb agreement and the participle form."
+      },
+      "options": {
+        "B": {
+          "en": "Every planting season, soybean were sown by my uncle.",
+          "om": "Every planting season, soybean were sown by my uncle.",
+          "am": "Every planting season, soybean were sown by my uncle."
+        },
+        "C": {
+          "om": "Every planting season, soybean is sown by my uncle.",
+          "am": "Every planting season, soybean is sown by my uncle.",
+          "en": "Every planting season, soybean is sown by my uncle."
+        },
+        "D": {
+          "am": "Every planting season, soybean are sown by my uncle.",
+          "om": "Every planting season, soybean are sown by my uncle.",
+          "en": "Every planting season, soybean are sown by my uncle."
+        },
+        "A": {
+          "am": "Every planting season, soybean is sowed by my uncle.",
+          "om": "Every planting season, soybean is sowed by my uncle.",
+          "en": "Every planting season, soybean is sowed by my uncle."
+        }
+      },
+      "question": {
+        "am": "Identify the sentence that resolves BOTH grammatical errors in: \"Every planting season, soybean are sowed by my uncle.\"",
+        "om": "Identify the sentence that resolves BOTH grammatical errors in: \"Every planting season, soybean are sowed by my uncle.\"",
+        "en": "Identify the sentence that resolves BOTH grammatical errors in: \"Every planting season, soybean are sowed by my uncle.\""
+      },
+      "tier": "Tier 3",
+      "correctAnswer": "C"
+    },
+    {
+      "question": {
+        "en": "In an integrated \"mixed farming\" system, what is the primary ecological and economic synergy between crops and livestock?",
+        "am": "In an integrated \"mixed farming\" system, what is the primary ecological and economic synergy between crops and livestock?",
+        "om": "In an integrated \"mixed farming\" system, what is the primary ecological and economic synergy between crops and livestock?"
+      },
+      "id": 41,
+      "correctAnswer": "D",
+      "tier": "Tier 3",
+      "explanation": {
+        "om": "The fundamental advantage of mixed farming is nutrient recycling: cattle and sheep eat leftover crop straw and stalks, while their dung is applied directly to crop beds as organic fertilizer, reducing chemical fertilizer costs.",
+        "am": "The fundamental advantage of mixed farming is nutrient recycling: cattle and sheep eat leftover crop straw and stalks, while their dung is applied directly to crop beds as organic fertilizer, reducing chemical fertilizer costs.",
+        "en": "The fundamental advantage of mixed farming is nutrient recycling: cattle and sheep eat leftover crop straw and stalks, while their dung is applied directly to crop beds as organic fertilizer, reducing chemical fertilizer costs."
+      },
+      "options": {
+        "D": {
+          "en": "Crop residues provide nutritious animal fodder, while livestock manure restores vital soil fertility.",
+          "am": "Crop residues provide nutritious animal fodder, while livestock manure restores vital soil fertility.",
+          "om": "Crop residues provide nutritious animal fodder, while livestock manure restores vital soil fertility."
+        },
+        "A": {
+          "am": "Animals are trained to harvest commercial plantation crops without human assistance.",
+          "om": "Animals are trained to harvest commercial plantation crops without human assistance.",
+          "en": "Animals are trained to harvest commercial plantation crops without human assistance."
+        },
+        "B": {
+          "om": "Crop seeds are replaced entirely by industrial chemicals.",
+          "am": "Crop seeds are replaced entirely by industrial chemicals.",
+          "en": "Crop seeds are replaced entirely by industrial chemicals."
+        },
+        "C": {
+          "am": "Animals destroy agricultural fields to accelerate shifting cultivation.",
+          "om": "Animals destroy agricultural fields to accelerate shifting cultivation.",
+          "en": "Animals destroy agricultural fields to accelerate shifting cultivation."
+        }
+      }
+    },
+    {
+      "tier": "Tier 3",
+      "options": {
+        "D": {
+          "om": "Both terms refer to financial losses suffered during seasonal droughts.",
+          "am": "Both terms refer to financial losses suffered during seasonal droughts.",
+          "en": "Both terms refer to financial losses suffered during seasonal droughts."
+        },
+        "A": {
+          "en": "A fee is a mandatory cost paid out for a specific service or permit, whereas a bonus is an extra financial reward received for high productivity.",
+          "om": "A fee is a mandatory cost paid out for a specific service or permit, whereas a bonus is an extra financial reward received for high productivity.",
+          "am": "A fee is a mandatory cost paid out for a specific service or permit, whereas a bonus is an extra financial reward received for high productivity."
+        },
+        "B": {
+          "en": "A fee is paid only to agricultural laborers, while a bonus is paid only to government ministers.",
+          "am": "A fee is paid only to agricultural laborers, while a bonus is paid only to government ministers.",
+          "om": "A fee is paid only to agricultural laborers, while a bonus is paid only to government ministers."
+        },
+        "C": {
+          "en": "A fee is always an illegal transaction, whereas a bonus is a legal tax.",
+          "am": "A fee is always an illegal transaction, whereas a bonus is a legal tax.",
+          "om": "A fee is always an illegal transaction, whereas a bonus is a legal tax."
+        }
+      },
+      "question": {
+        "en": "How does a commercial \"fee\" differ fundamentally from a \"bonus\" in rural employment?",
+        "am": "How does a commercial \"fee\" differ fundamentally from a \"bonus\" in rural employment?",
+        "om": "How does a commercial \"fee\" differ fundamentally from a \"bonus\" in rural employment?"
+      },
+      "explanation": {
+        "en": "A fee represents an expenditure or cost incurred to obtain an administrative permit, legal right, or professional service. A bonus is additional income awarded to an employee for superior work output.",
+        "om": "A fee represents an expenditure or cost incurred to obtain an administrative permit, legal right, or professional service. A bonus is additional income awarded to an employee for superior work output.",
+        "am": "A fee represents an expenditure or cost incurred to obtain an administrative permit, legal right, or professional service. A bonus is additional income awarded to an employee for superior work output."
+      },
+      "correctAnswer": "A",
+      "id": 42
+    },
+    {
+      "id": 43,
+      "tier": "Tier 3",
+      "explanation": {
+        "am": "Both \"teff\" and \"grain\" are singular/uncountable nouns requiring the singular auxiliary \"is\" in the Simple Present. The past participles \"harvested\" and \"transported\" maintain accurate tense and semantic agency.",
+        "om": "Both \"teff\" and \"grain\" are singular/uncountable nouns requiring the singular auxiliary \"is\" in the Simple Present. The past participles \"harvested\" and \"transported\" maintain accurate tense and semantic agency.",
+        "en": "Both \"teff\" and \"grain\" are singular/uncountable nouns requiring the singular auxiliary \"is\" in the Simple Present. The past participles \"harvested\" and \"transported\" maintain accurate tense and semantic agency."
+      },
+      "options": {
+        "B": {
+          "en": "Ripe teff is harvested by farmers, and the grain is transported to regional cities by merchants.",
+          "am": "Ripe teff is harvested by farmers, and the grain is transported to regional cities by merchants.",
+          "om": "Ripe teff is harvested by farmers, and the grain is transported to regional cities by merchants."
+        },
+        "C": {
+          "en": "Ripe teff was harvested by farmers, and the grain was transported by merchants.",
+          "om": "Ripe teff was harvested by farmers, and the grain was transported by merchants.",
+          "am": "Ripe teff was harvested by farmers, and the grain was transported by merchants."
+        },
+        "D": {
+          "om": "Ripe teff is harvested by merchants, and the grain is transported by farmers.",
+          "am": "Ripe teff is harvested by merchants, and the grain is transported by farmers.",
+          "en": "Ripe teff is harvested by merchants, and the grain is transported by farmers."
+        },
+        "A": {
+          "en": "Ripe teff are harvested by farmers, and the grain are transported to regional cities by merchants.",
+          "om": "Ripe teff are harvested by farmers, and the grain are transported to regional cities by merchants.",
+          "am": "Ripe teff are harvested by farmers, and the grain are transported to regional cities by merchants."
+        }
+      },
+      "correctAnswer": "B",
+      "question": {
+        "en": "Choose the correct Passive Voice conversion of the compound active sentence: \"Farmers harvest ripe teff, and merchants transport the grain to regional cities.\"",
+        "om": "Choose the correct Passive Voice conversion of the compound active sentence: \"Farmers harvest ripe teff, and merchants transport the grain to regional cities.\"",
+        "am": "Choose the correct Passive Voice conversion of the compound active sentence: \"Farmers harvest ripe teff, and merchants transport the grain to regional cities.\""
+      }
+    },
+    {
+      "question": {
+        "om": "Why has \"shifting cultivation\" become increasingly unsustainable in modern tropical regions?",
+        "am": "Why has \"shifting cultivation\" become increasingly unsustainable in modern tropical regions?",
+        "en": "Why has \"shifting cultivation\" become increasingly unsustainable in modern tropical regions?"
+      },
+      "correctAnswer": "C",
+      "id": 44,
+      "tier": "Tier 3",
+      "options": {
+        "C": {
+          "om": "Because rapid population growth has severely shortened fallow periods, giving soils insufficient time to regenerate naturally.",
+          "am": "Because rapid population growth has severely shortened fallow periods, giving soils insufficient time to regenerate naturally.",
+          "en": "Because rapid population growth has severely shortened fallow periods, giving soils insufficient time to regenerate naturally."
+        },
+        "B": {
+          "om": "Because tropical soils naturally become permanently fertile without human effort.",
+          "am": "Because tropical soils naturally become permanently fertile without human effort.",
+          "en": "Because tropical soils naturally become permanently fertile without human effort."
+        },
+        "A": {
+          "om": "Because wild forest vegetation has evolved to resist burning.",
+          "am": "Because wild forest vegetation has evolved to resist burning.",
+          "en": "Because wild forest vegetation has evolved to resist burning."
+        },
+        "D": {
+          "en": "Because all tropical nations have banned the consumption of farm crops.",
+          "am": "Because all tropical nations have banned the consumption of farm crops.",
+          "om": "Because all tropical nations have banned the consumption of farm crops."
+        }
+      },
+      "explanation": {
+        "om": "Historically, shifting cultivation succeeded because small populations left abandoned plots fallow for 15 to 20 years. Modern demographic pressure forces farmers to return to plots too quickly, depleting soil fertility and accelerating deforestation.",
+        "am": "Historically, shifting cultivation succeeded because small populations left abandoned plots fallow for 15 to 20 years. Modern demographic pressure forces farmers to return to plots too quickly, depleting soil fertility and accelerating deforestation.",
+        "en": "Historically, shifting cultivation succeeded because small populations left abandoned plots fallow for 15 to 20 years. Modern demographic pressure forces farmers to return to plots too quickly, depleting soil fertility and accelerating deforestation."
+      }
+    },
+    {
+      "explanation": {
+        "om": "The object \"heavy diesel tractors\" is plural and becomes the subject. In the negative Simple Present passive, plural subjects take \"are not\" followed by the regular past participle \"manufactured\" and the agent phrase \"by local blacksmiths.\"",
+        "am": "The object \"heavy diesel tractors\" is plural and becomes the subject. In the negative Simple Present passive, plural subjects take \"are not\" followed by the regular past participle \"manufactured\" and the agent phrase \"by local blacksmiths.\"",
+        "en": "The object \"heavy diesel tractors\" is plural and becomes the subject. In the negative Simple Present passive, plural subjects take \"are not\" followed by the regular past participle \"manufactured\" and the agent phrase \"by local blacksmiths.\""
+      },
+      "correctAnswer": "D",
+      "tier": "Tier 3",
+      "id": 45,
+      "options": {
+        "A": {
+          "en": "Heavy diesel tractors is not manufactured by local blacksmiths.",
+          "om": "Heavy diesel tractors is not manufactured by local blacksmiths.",
+          "am": "Heavy diesel tractors is not manufactured by local blacksmiths."
+        },
+        "D": {
+          "en": "Heavy diesel tractors are not manufactured by local blacksmiths.",
+          "om": "Heavy diesel tractors are not manufactured by local blacksmiths.",
+          "am": "Heavy diesel tractors are not manufactured by local blacksmiths."
+        },
+        "C": {
+          "om": "Heavy diesel tractors were not manufactured by local blacksmiths.",
+          "am": "Heavy diesel tractors were not manufactured by local blacksmiths.",
+          "en": "Heavy diesel tractors were not manufactured by local blacksmiths."
+        },
+        "B": {
+          "en": "Heavy diesel tractors are not manufacture by local blacksmiths.",
+          "om": "Heavy diesel tractors are not manufacture by local blacksmiths.",
+          "am": "Heavy diesel tractors are not manufacture by local blacksmiths."
+        }
+      },
+      "question": {
+        "om": "What is the correct Passive Voice form of the negative present simple sentence: \"Local blacksmiths do not manufacture heavy diesel tractors\"?",
+        "am": "What is the correct Passive Voice form of the negative present simple sentence: \"Local blacksmiths do not manufacture heavy diesel tractors\"?",
+        "en": "What is the correct Passive Voice form of the negative present simple sentence: \"Local blacksmiths do not manufacture heavy diesel tractors\"?"
+      }
+    }
+  ]
+}

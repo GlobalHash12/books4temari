@@ -1,0 +1,1114 @@
+{
+  "ch-1795688383763-2": [
+    {
+      "question": {
+        "om": "Safartuun hundi kutaa lama qaba. Isaanis:",
+        "am": "እያንዳንዱ መለኪያ ሁለት ክፍሎች አሉት። እነሱም፦",
+        "en": "Every measurement has two parts. They are:"
+      },
+      "tier": "Tier 1",
+      "id": 1,
+      "explanation": {
+        "en": "The number shows the size (magnitude) and the unit shows the standard used. For example, in \"32 kg\", 32 is the number and kg is the unit.",
+        "om": "Lakkoofsichi hamma (magnitude) agarsiisa; yuunitiin immoo wanta sirnaa'aa itti fayyadame agarsiisa. Fakkeenyaaf \"kg 32\" keessatti 32 lakkoofsa, kg immoo yuunitii dha.",
+        "am": "ቁጥሩ መጠኑን (magnitude) ያሳያል፣ አሃዱ ደግሞ ጥቅም ላይ የዋለውን መደበኛ ማጣቀሻ ያሳያል። ለምሳሌ \"32 kg\" ውስጥ 32 ቁጥር ነው፣ kg ደግሞ አሃድ ነው።"
+      },
+      "correctAnswer": "A",
+      "options": {
+        "D": {
+          "am": "መላምትና መደምደሚያ",
+          "om": "yaada tilmaamaa fi xumura",
+          "en": "a hypothesis and a conclusion"
+        },
+        "A": {
+          "am": "ቁጥርና አሃድ",
+          "om": "lakkoofsaa fi yuunitii",
+          "en": "a number and a unit"
+        },
+        "B": {
+          "am": "ክብደትና ርዝመት",
+          "om": "massii fi dheerina",
+          "en": "a mass and a length"
+        },
+        "C": {
+          "om": "meeshaa fi safartuu (scale)",
+          "am": "መሣሪያና ሚዛን (scale)",
+          "en": "an instrument and a scale"
+        }
+      }
+    },
+    {
+      "id": 2,
+      "options": {
+        "B": {
+          "en": "Centimeter",
+          "am": "ሴንቲሜትር",
+          "om": "Sentimeetira"
+        },
+        "C": {
+          "en": "Meter",
+          "om": "Meetira",
+          "am": "ሜትር"
+        },
+        "D": {
+          "en": "Foot",
+          "om": "Miila (Foot)",
+          "am": "እግር (Foot)"
+        },
+        "A": {
+          "am": "ኪሎሜትር",
+          "om": "Kiloomeetira",
+          "en": "Kilometer"
+        }
+      },
+      "explanation": {
+        "en": "The meter (m) is the SI base unit of length. Kilometer and centimeter are multiples and fractions of the meter; the foot is an indigenous (body-based) unit.",
+        "am": "ሜትር (m) የርዝመት SI መሠረታዊ አሃድ ነው። ኪሎሜትርና ሴንቲሜትር የሜትር ብዜቶችና ክፍልፋዮች ናቸው፤ እግር ደግሞ የሀገር በቀል (በሰውነት ላይ የተመሠረተ) አሃድ ነው።",
+        "om": "Meetirri (m) yuunitii bu'uuraa SI dheerinaa dha. Kiloomeetirii fi sentimeetirri baay'ina fi kutaa meetiraa dha; miilli immoo yuunitii aadaa (qaama namaa irratti hundaa'e) dha."
+      },
+      "correctAnswer": "C",
+      "tier": "Tier 1",
+      "question": {
+        "om": "Yuunitiin SI dheerinaa kami?",
+        "am": "የርዝመት SI አሃድ ምንድን ነው?",
+        "en": "What is the SI unit of length?"
+      }
+    },
+    {
+      "tier": "Tier 1",
+      "id": 3,
+      "explanation": {
+        "en": "A balance compares an unknown mass with known masses. A thermometer measures temperature, a stopwatch measures time and a ruler measures length.",
+        "am": "ሚዛን የማይታወቅ ክብደትን ከታወቁ ክብደቶች ጋር ያነጻጽራል። ቴርሞሜትር የሙቀት መጠንን፣ ስቶፕዎች ጊዜን፣ ሩለር ደግሞ ርዝመትን ይለካል።",
+        "om": "Madaaliin massii hin beekamne massii beekamaa wajjin wal bira qaba. Termoomeetirri ho'ina, istoop-waachiin yeroo, ruuleran immoo dheerina safara."
+      },
+      "question": {
+        "en": "Which instrument is used to measure mass?",
+        "om": "Meeshaan massii safaruuf oolu kami?",
+        "am": "ክብደትን (mass) ለመለካት የሚያገለግል መሣሪያ የትኛው ነው?"
+      },
+      "options": {
+        "A": {
+          "en": "Thermometer",
+          "am": "ቴርሞሜትር",
+          "om": "Termoomeetira"
+        },
+        "D": {
+          "en": "Meter ruler",
+          "om": "Meetira safaru (ruulera)",
+          "am": "የሜትር መለኪያ (ሩለር)"
+        },
+        "C": {
+          "en": "Stopwatch",
+          "om": "Istoop-waachii",
+          "am": "ስቶፕዎች"
+        },
+        "B": {
+          "en": "Balance",
+          "om": "Madaalii (Balance)",
+          "am": "ሚዛን (Balance)"
+        }
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": {
+        "en": "Which of the following is an indigenous unit of length?",
+        "am": "ከሚከተሉት ውስጥ የሀገር በቀል የርዝመት አሃድ የትኛው ነው?",
+        "om": "Kanneen armaan gadii keessaa yuunitiin dheerinaa aadaa (indigenous) kami?"
+      },
+      "options": {
+        "A": {
+          "en": "Kilogram",
+          "om": "Kiloogiraama",
+          "am": "ኪሎግራም"
+        },
+        "D": {
+          "en": "Cubit",
+          "om": "Cubit",
+          "am": "ክንድ (Cubit)"
+        },
+        "C": {
+          "en": "Second",
+          "am": "ሰከንድ",
+          "om": "Sekondii"
+        },
+        "B": {
+          "en": "Kelvin",
+          "om": "Kelvinii",
+          "am": "ኬልቪን"
+        }
+      },
+      "id": 4,
+      "explanation": {
+        "en": "A cubit is the distance from the elbow to the tip of the middle finger. Kilogram is a unit of mass, kelvin of temperature and second of time.",
+        "om": "Cubit fageenya gungumaa irraa hanga fiixee quba giddu-galeessaati. Kiloogiraamni yuunitii massii, kelvinii yuunitii ho'inaa, sekondiin immoo yuunitii yeroo dha.",
+        "am": "ክንድ ከክርን እስከ የመሃል ጣት ጫፍ ያለ ርቀት ነው። ኪሎግራም የክብደት፣ ኬልቪን የሙቀት መጠን፣ ሰከንድ ደግሞ የጊዜ አሃድ ነው።"
+      },
+      "correctAnswer": "D",
+      "tier": "Tier 1"
+    },
+    {
+      "id": 5,
+      "explanation": {
+        "om": "Kelvinii (K) yuunitii SI ho'inaa dha. Seelsiyasii fi faaranhayit yuunitiiwwan biroo baay'inaan fayyadaman dha. Juuliin annisaa (energy) safara.",
+        "am": "ኬልቪን (K) የሙቀት መጠን SI አሃድ ነው። ሴልሲየስና ፋራናይት በብዛት የሚጠቀሙ ሌሎች አሃዶች ናቸው። ጁል ደግሞ ኃይልን (energy) ይለካል።",
+        "en": "Kelvin (K) is the SI unit of temperature. Celsius and Fahrenheit are other units commonly used. The joule measures energy."
+      },
+      "tier": "Tier 1",
+      "options": {
+        "D": {
+          "en": "Joule",
+          "am": "ጁል",
+          "om": "Juulii"
+        },
+        "A": {
+          "am": "ኬልቪን",
+          "om": "Kelvinii",
+          "en": "Kelvin"
+        },
+        "B": {
+          "en": "Degree Celsius",
+          "om": "Digirii seelsiyasii",
+          "am": "ዲግሪ ሴልሲየስ"
+        },
+        "C": {
+          "en": "Degree Fahrenheit",
+          "om": "Digirii faaranhayit",
+          "am": "ዲግሪ ፋራናይት"
+        }
+      },
+      "question": {
+        "en": "Which is the SI base unit of temperature?",
+        "am": "የሙቀት መጠን SI መሠረታዊ አሃድ የትኛው ነው?",
+        "om": "Yuunitiin bu'uuraa SI ho'inaa kami?"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "correctAnswer": "D",
+      "options": {
+        "D": {
+          "en": "1000 m",
+          "om": "m 1000",
+          "am": "1000 m"
+        },
+        "A": {
+          "en": "10 m",
+          "om": "m 10",
+          "am": "10 m"
+        },
+        "B": {
+          "am": "100 m",
+          "om": "m 100",
+          "en": "100 m"
+        },
+        "C": {
+          "am": "10 000 m",
+          "om": "m 10 000",
+          "en": "10 000 m"
+        }
+      },
+      "tier": "Tier 1",
+      "id": 6,
+      "explanation": {
+        "en": "The prefix \"kilo\" means one thousand, so 1 km = 1000 m.",
+        "am": "\"ኪሎ\" ቅድመ ቅጥያ አንድ ሺህ ማለት ነው፤ ስለዚህ 1 km = 1000 m።",
+        "om": "Dursaan \"kiloo\" kuma tokko jechuu dha; kanaaf 1 km = 1000 m."
+      },
+      "question": {
+        "am": "1 ኪሎሜትር ከሚከተለው ጋር እኩል ነው፦",
+        "om": "Kiloomeetira 1 wajjin walqixa kan ta'e:",
+        "en": "1 kilometer is equal to:"
+      }
+    },
+    {
+      "tier": "Tier 1",
+      "question": {
+        "en": "How many seconds are there in one hour?",
+        "om": "Sa'aatii tokko keessa sekondiin meeqa jira?",
+        "am": "በአንድ ሰዓት ውስጥ ስንት ሰከንዶች አሉ?"
+      },
+      "options": {
+        "C": {
+          "om": "3600",
+          "am": "3600",
+          "en": "3600"
+        },
+        "B": {
+          "om": "360",
+          "am": "360",
+          "en": "360"
+        },
+        "A": {
+          "en": "60",
+          "am": "60",
+          "om": "60"
+        },
+        "D": {
+          "am": "86 400",
+          "om": "86 400",
+          "en": "86 400"
+        }
+      },
+      "explanation": {
+        "am": "1 ሰዓት = 60 ደቂቃ፣ 1 ደቂቃ = 60 ሰከንድ፤ ስለዚህ 60 × 60 = 3600 s። 86 400 s አንድ ሙሉ ቀን ነው።",
+        "om": "Sa'aatii 1 = daqiiqaa 60, daqiiqaa 1 = sekondii 60; kanaaf 60 × 60 = 3600 s. 86 400 s guyyaa guutuu dha.",
+        "en": "1 hour = 60 minutes and 1 minute = 60 seconds, so 60 × 60 = 3600 s. The value 86 400 s is one whole day."
+      },
+      "id": 7,
+      "correctAnswer": "C"
+    },
+    {
+      "id": 8,
+      "correctAnswer": "B",
+      "explanation": {
+        "om": "Kuntaala 1 = 100 kg. Feresulli (17 kg) buna fi barbaree madaaluuf kan oolu; 1000 kg immoo toonii tokko dha.",
+        "am": "1 ኩንታል = 100 kg። ፍሬሱላ (17 kg) ለቡናና ለበርበሬ ያገለግላል፤ 1000 kg ደግሞ አንድ ቶን ነው።",
+        "en": "1 quntal = 100 kg. The feresula (17 kg) is used for coffee and pepper, and 1000 kg is one tonne."
+      },
+      "question": {
+        "en": "The quntal, used in Ethiopian markets to measure grain, is equal to:",
+        "om": "Kuntaalli gabaa Itoophiyaa keessatti midhaan madaaluuf oolu kun wajjin walqixa:",
+        "am": "በኢትዮጵያ ገበያዎች እህል ለመመዘን የሚያገለግለው ኩንታል ከሚከተለው ጋር እኩል ነው፦"
+      },
+      "options": {
+        "B": {
+          "om": "kg 100",
+          "am": "100 kg",
+          "en": "100 kg"
+        },
+        "C": {
+          "om": "kg 1000",
+          "am": "1000 kg",
+          "en": "1000 kg"
+        },
+        "D": {
+          "en": "17 kg",
+          "am": "17 kg",
+          "om": "kg 17"
+        },
+        "A": {
+          "en": "10 kg",
+          "om": "kg 10",
+          "am": "10 kg"
+        }
+      },
+      "tier": "Tier 1"
+    },
+    {
+      "tier": "Tier 1",
+      "options": {
+        "C": {
+          "en": "Speed",
+          "am": "ፍጥነት",
+          "om": "Saffisa"
+        },
+        "B": {
+          "om": "Massii",
+          "am": "ክብደት",
+          "en": "Mass"
+        },
+        "A": {
+          "en": "Length",
+          "om": "Dheerina",
+          "am": "ርዝመት"
+        },
+        "D": {
+          "en": "Time",
+          "am": "ጊዜ",
+          "om": "Yeroo"
+        }
+      },
+      "correctAnswer": "C",
+      "id": 9,
+      "explanation": {
+        "en": "Speed = distance ÷ time, so it is built from two fundamental quantities (length and time). Length, mass and time are fundamental.",
+        "om": "Saffisa = fageenya ÷ yeroo; kanaaf hammoota bu'uuraa lamaan (dheerina fi yeroo) irraa ijaarame. Dheerinni, massiin fi yeroon hammoota bu'uuraa dha.",
+        "am": "ፍጥነት = ርቀት ÷ ጊዜ፤ ስለዚህ ከሁለት መሠረታዊ ብዛቶች (ርዝመትና ጊዜ) የተገነባ ነው። ርዝመት፣ ክብደትና ጊዜ መሠረታዊ ናቸው።"
+      },
+      "question": {
+        "en": "Which of the following is a derived quantity?",
+        "om": "Kanneen armaan gadii keessaa hamma maddisiifame (derived) kami?",
+        "am": "ከሚከተሉት ውስጥ ተወላጅ (derived) ብዛት የትኛው ነው?"
+      }
+    },
+    {
+      "id": 10,
+      "question": {
+        "om": "Sadarkaan jalqabaa mala saayinsaawaa kami?",
+        "am": "የሳይንሳዊ ዘዴ የመጀመሪያ ደረጃ የትኛው ነው?",
+        "en": "Which is the FIRST step of the scientific method?"
+      },
+      "tier": "Tier 1",
+      "explanation": {
+        "am": "ምርመራ የሚጀምረው ጥያቄን በሚያስነሳ ምልከታ ነው። ቅደም ተከተሉ፦ ጠይቅ → የዳራ ምርምር → መላምት → ፈትን → ተንትን → አሳውቅ።",
+        "om": "Qorannoon mul'ata gaaffii kakaasu irraa jalqaba. Tartiibni isaa: Gaafadhu → Qorannoo duubaa → Yaada tilmaamaa → Qori → Xiinxali → Beeksisi.",
+        "en": "An investigation begins with an observation that leads to a question. The order is: Ask → Background research → Hypothesis → Test → Analyze → Communicate."
+      },
+      "options": {
+        "A": {
+          "om": "Yaada tilmaamaa hundeessuu",
+          "am": "መላምት ማቋቋም",
+          "en": "Establish a hypothesis"
+        },
+        "D": {
+          "en": "Test the hypothesis",
+          "om": "Yaada tilmaamaa qoruu",
+          "am": "መላምቱን መፈተን"
+        },
+        "C": {
+          "en": "Communicate results",
+          "am": "ውጤቶችን ማሳወቅ",
+          "om": "Bu'aa beeksisuu"
+        },
+        "B": {
+          "om": "Gaaffii gaaffachuu",
+          "am": "ጥያቄ መጠየቅ",
+          "en": "Ask a question"
+        }
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "explanation": {
+        "en": "Moving from kg to g means moving to a smaller unit, so the number grows: 3.5 × 1000 = 3500 g.",
+        "om": "kg irraa gara g deemuun gara yuunitii xiqqaatti deemuu dha; kanaaf lakkoofsi guddata: 3.5 × 1000 = 3500 g.",
+        "am": "ከkg ወደ g መሄድ ወደ ትንሽ አሃድ መሄድ ነው፤ ስለዚህ ቁጥሩ ይጨምራል፦ 3.5 × 1000 = 3500 g።"
+      },
+      "question": {
+        "en": "Convert 3.5 kg into grams.",
+        "om": "kg 3.5 gara giraamaatti jijjiiri.",
+        "am": "3.5 kg ወደ ግራም ቀይር።"
+      },
+      "id": 11,
+      "tier": "Tier 2",
+      "correctAnswer": "C",
+      "options": {
+        "A": {
+          "om": "35 g",
+          "am": "35 g",
+          "en": "35 g"
+        },
+        "D": {
+          "om": "0.0035 g",
+          "am": "0.0035 g",
+          "en": "0.0035 g"
+        },
+        "C": {
+          "en": "3500 g",
+          "om": "3500 g",
+          "am": "3500 g"
+        },
+        "B": {
+          "en": "350 g",
+          "am": "350 g",
+          "om": "350 g"
+        }
+      }
+    },
+    {
+      "id": 12,
+      "options": {
+        "A": {
+          "en": "m²",
+          "am": "m²",
+          "om": "m²"
+        },
+        "D": {
+          "en": "kg/m³",
+          "om": "kg/m³",
+          "am": "kg/m³"
+        },
+        "C": {
+          "en": "m/s",
+          "om": "m/s",
+          "am": "m/s"
+        },
+        "B": {
+          "en": "m³",
+          "am": "m³",
+          "om": "m³"
+        }
+      },
+      "tier": "Tier 2",
+      "question": {
+        "en": "What is the SI unit of volume?",
+        "am": "የመጠን (volume) SI አሃድ ምንድን ነው?",
+        "om": "Yuunitiin SI vooluumii kami?"
+      },
+      "correctAnswer": "B",
+      "explanation": {
+        "om": "Vooluumii = dheerina × bal'ina cinaa × olka'aa; kanaaf yuunitiin isaa m × m × m = m³ dha. m² yuunitii bal'inaa, m/s yuunitii saffisaa, kg/m³ immoo yuunitii dentiitii dha.",
+        "am": "መጠን = ርዝመት × ወርድ × ቁመት፤ ስለዚህ አሃዱ m × m × m = m³ ነው። m² የስፋት፣ m/s የፍጥነት፣ kg/m³ ደግሞ የክብደት መጠጋጋት (density) አሃድ ነው።",
+        "en": "Volume = length × width × height, so the unit is m × m × m = m³. The unit m² is for area, m/s for speed and kg/m³ for density."
+      }
+    },
+    {
+      "tier": "Tier 2",
+      "options": {
+        "C": {
+          "en": "Centi",
+          "om": "Seentii",
+          "am": "ሴንቲ"
+        },
+        "B": {
+          "am": "ሜጋ",
+          "om": "Meegaa",
+          "en": "Mega"
+        },
+        "A": {
+          "en": "Kilo",
+          "om": "Kiloo",
+          "am": "ኪሎ"
+        },
+        "D": {
+          "am": "ሚሊ",
+          "om": "Miilii",
+          "en": "Milli"
+        }
+      },
+      "correctAnswer": "D",
+      "question": {
+        "am": "አንድ ሺኛን (0.001) የሚወክለው ቅድመ ቅጥያ የትኛው ነው?",
+        "om": "Dursaan kumeentaa tokko (0.001) bakka bu'u kami?",
+        "en": "Which prefix represents one thousandth (0.001)?"
+      },
+      "id": 13,
+      "explanation": {
+        "am": "ሚሊ = 0.001። ኪሎ = 1000፣ ሜጋ = 1 000 000፣ ሴንቲ = 0.01።",
+        "om": "Miilii = 0.001. Kiloo = 1000, meegaa = 1 000 000, seentii = 0.01.",
+        "en": "Milli = 0.001. Kilo = 1000, mega = 1 000 000 and centi = 0.01."
+      }
+    },
+    {
+      "options": {
+        "B": {
+          "om": "Waan fayyadamuuf ta'u caalaa baay'ee sirrii dha.",
+          "am": "ለአገልግሎት ከሚሆነው በላይ ትክክለኛ ናቸው።",
+          "en": "They are too accurate to be used."
+        },
+        "C": {
+          "en": "They can measure only liquids.",
+          "om": "Dhangala'aa qofa safaru.",
+          "am": "ፈሳሾችን ብቻ ነው የሚለኩት።"
+        },
+        "D": {
+          "en": "They are not used in Ethiopia.",
+          "am": "በኢትዮጵያ ውስጥ አያገለግሉም።",
+          "om": "Itoophiyaa keessatti hin fayyadaman."
+        },
+        "A": {
+          "om": "Nama hundaaf tokko miti; iddoo irraa iddootti ni jijjiiramu.",
+          "am": "ለሁሉም ሰው አንድ ዓይነት አይደሉም፤ ከቦታ ቦታም ይለያያሉ።",
+          "en": "They are not the same for everybody and vary from place to place."
+        }
+      },
+      "correctAnswer": "A",
+      "id": 14,
+      "question": {
+        "en": "Why are indigenous units (such as the hand-span) not suitable for scientific work?",
+        "om": "Yuunitiiwwan aadaa (fkn hand-span) hojii saayinsaawaaf maaliif hin mijaa'u?",
+        "am": "የሀገር በቀል አሃዶች (ለምሳሌ ስንዝር) ለሳይንሳዊ ሥራ ተስማሚ ያልሆኑት ለምንድን ነው?"
+      },
+      "tier": "Tier 2",
+      "explanation": {
+        "om": "Guddinni qaamaa fi qodaawwan ni garaagarra; kanaaf wanti tokko lakkoofsa adda addaa kenna. Saayinsiin yuunitii sirnaa'aa nama hundaaf wal fakkaatu barbaada. Yuunitiiwwan aadaa naannoo keessatti baay'inaan ni fayyadu; garuu sirnaa'aa fi sirrii miti.",
+        "am": "የሰውነት መጠንና ዕቃዎች ይለያያሉ፤ ስለዚህ አንድ ዓይነት ነገር የተለያዩ ቁጥሮችን ይሰጣል። ሳይንስ ለሁሉም ሰው ተመሳሳይ የሆኑ መደበኛ አሃዶችን ይፈልጋል። የሀገር በቀል አሃዶች በአካባቢው በስፋት ያገለግላሉ፤ ነገር ግን መደበኛና ትክክለኛ አይደሉም።",
+        "en": "Body sizes and containers differ, so the same object gives different numbers. Science needs standard units that are the same for everyone. Indigenous units are widely used locally, but they are not accurate or standard."
+      }
+    },
+    {
+      "explanation": {
+        "en": "Precision is about agreement between repeated readings. Option A describes accuracy.",
+        "am": "ጥብቅነት በተደጋጋሚ ንባቦች መካከል ያለ ስምምነት ነው። አማራጭ A ትክክለኛነትን (accuracy) ይገልጻል።",
+        "om": "Walitti dhiyeenyi dubbisoota irra deddeebi'anii fudhataman gidduu walii galtee dha. Filannoon A sirrummaa (accuracy) ibsa."
+      },
+      "question": {
+        "en": "Precision in measurement means:",
+        "am": "በመለኪያ ውስጥ ጥብቅነት (precision) ማለት፦",
+        "om": "Safartuu keessatti walitti dhiyeenyi (precision) jechuun:"
+      },
+      "correctAnswer": "D",
+      "tier": "Tier 2",
+      "options": {
+        "C": {
+          "en": "how fast a measurement can be taken",
+          "am": "መለኪያ ምን ያህል ፈጥኖ ሊወሰድ እንደሚችል",
+          "om": "safartuun saffisaan hangam akka fudhatamuu danda'u"
+        },
+        "B": {
+          "en": "how big the measured quantity is",
+          "am": "የሚለካው ብዛት ምን ያህል ትልቅ እንደሆነ",
+          "om": "hamma safaramu guddina isaa"
+        },
+        "A": {
+          "en": "how close a measurement is to the true value",
+          "am": "አንድ መለኪያ ወደ እውነተኛው እሴት ምን ያህል እንደቀረበ",
+          "om": "safartuun tokko gatii dhugaatti hangam akka dhiyaate"
+        },
+        "D": {
+          "om": "safartuuwwan irra deddeebi'anii fudhataman wal-irraa hangam akka dhiyaatan",
+          "am": "ተደጋጋሚ መለኪያዎች እርስ በርስ ምን ያህል እንደተቀራረቡ",
+          "en": "how close repeated measurements are to each other"
+        }
+      },
+      "id": 15
+    },
+    {
+      "question": {
+        "en": "Which is the correct way to use a laboratory thermometer?",
+        "am": "የላቦራቶሪ ቴርሞሜትርን ለመጠቀም ትክክለኛው መንገድ የትኛው ነው?",
+        "om": "Termoomeetira laaboraatoorii fayyadamuuf karaan sirriin kami?"
+      },
+      "explanation": {
+        "am": "ቡልቡን መያዝ ወይም መስታወቱን መንካት ንባቡን ይለውጣል፤ የላቦራቶሪ ቴርሞሜትርም በፍጹም በአፍ ውስጥ መግባት የለበትም።",
+        "om": "Bulbii qabuun ykn galaanaa tuquun dubbisa jijjiira; termoomeetirri laaboraatoorii gonkumaa afaan keessa galuu hin qabu.",
+        "en": "Holding the bulb or touching the glass changes the reading, and a laboratory thermometer must never be put in the mouth."
+      },
+      "id": 16,
+      "correctAnswer": "B",
+      "options": {
+        "A": {
+          "en": "Hold it by the bulb to keep it steady.",
+          "am": "እንዲረጋ ቡልቡን ያዝ።",
+          "om": "Akka hin sochoofneef bulbii qabi."
+        },
+        "D": {
+          "en": "Leave the bulb touching the bottom of the beaker.",
+          "am": "ቡልቡ የቢከሩን ታች እንዲነካ ተወው።",
+          "om": "Bulbiin gad-gaʼa bikeera tuqee haa jiru."
+        },
+        "C": {
+          "am": "መጀመሪያ ለመሞከር በአፍህ ውስጥ አስገባ።",
+          "om": "Dura qorachuuf afaan keessa kaa'i.",
+          "en": "Put it in your mouth to test it first."
+        },
+        "B": {
+          "en": "Hold it near the top and do not let the bulb touch the glass.",
+          "om": "Kutaa gubbaa isaatiin qabi; bulbiin galaanaa akka hin tuqne.",
+          "am": "በላይኛው ክፍሉ ያዝ፤ ቡልቡ መስታወቱን እንዲነካ አትፍቀድ።"
+        }
+      },
+      "tier": "Tier 2"
+    },
+    {
+      "question": {
+        "en": "Convert 0.5 hour into seconds.",
+        "am": "0.5 ሰዓት ወደ ሰከንድ ቀይር።",
+        "om": "Sa'aatii 0.5 gara sekondiitti jijjiiri."
+      },
+      "id": 17,
+      "options": {
+        "A": {
+          "en": "1800 s",
+          "om": "1800 s",
+          "am": "1800 s"
+        },
+        "D": {
+          "en": "3600 s",
+          "am": "3600 s",
+          "om": "3600 s"
+        },
+        "C": {
+          "am": "900 s",
+          "om": "900 s",
+          "en": "900 s"
+        },
+        "B": {
+          "en": "180 s",
+          "am": "180 s",
+          "om": "180 s"
+        }
+      },
+      "explanation": {
+        "en": "0.5 × 60 × 60 = 1800 s. Half an hour is 30 minutes, and 30 × 60 = 1800 s.",
+        "om": "0.5 × 60 × 60 = 1800 s. Walakkaa sa'aatii daqiiqaa 30 dha; 30 × 60 = 1800 s.",
+        "am": "0.5 × 60 × 60 = 1800 s። ግማሽ ሰዓት 30 ደቂቃ ነው፤ 30 × 60 = 1800 s።"
+      },
+      "correctAnswer": "A",
+      "tier": "Tier 2"
+    },
+    {
+      "options": {
+        "A": {
+          "am": "ለስላሳ ጨርቅ ላይ ማስቀመጥ",
+          "om": "huccuu laaffaa irra kaa'uu",
+          "en": "place it on a soft cloth"
+        },
+        "D": {
+          "en": "read it as quickly as possible",
+          "om": "saffisaan dubbisuu",
+          "am": "በተቻለ ፍጥነት ማንበብ"
+        },
+        "C": {
+          "om": "iddoo sirriitti qixa ta'e irra jiraachuu isaa fi ba'aa tokko malee zeeroo dubbisuu isaa mirkaneessuu",
+          "am": "ደረጃውን በጠበቀ ወለል ላይ መሆኑንና ምንም ጭነት ሳይኖርበት ዜሮ ማንበቡን ማረጋገጥ",
+          "en": "make sure it is on a level surface and reads zero with no load"
+        },
+        "B": {
+          "en": "hold it in the hand",
+          "om": "harkaan qabachuu",
+          "am": "በእጅ መያዝ"
+        }
+      },
+      "explanation": {
+        "om": "Madaaliin iddoo gaadduu irra kaa'ame ykn zeeroo irraa hin jalqabne dubbisa dogoggoraa kenna.",
+        "am": "ዘንበል ባለ ቦታ ላይ የተቀመጠ ወይም ከዜሮ የማይጀምር ሚዛን የተሳሳተ ንባብ ይሰጣል።",
+        "en": "A balance on a slope or not starting at zero gives wrong readings."
+      },
+      "id": 18,
+      "question": {
+        "en": "Before using a balance, a student should:",
+        "om": "Madaalii osoo hin fayyadamin dura barataan gochuu qabu:",
+        "am": "ሚዛን ከመጠቀም በፊት ተማሪ ማድረግ ያለበት፦"
+      },
+      "correctAnswer": "C",
+      "tier": "Tier 2"
+    },
+    {
+      "correctAnswer": "D",
+      "options": {
+        "B": {
+          "en": "kg·m",
+          "am": "kg·m",
+          "om": "kg·m"
+        },
+        "C": {
+          "am": "m²/kg",
+          "om": "m²/kg",
+          "en": "m²/kg"
+        },
+        "D": {
+          "en": "kg/m³",
+          "om": "kg/m³",
+          "am": "kg/m³"
+        },
+        "A": {
+          "om": "m/s",
+          "am": "m/s",
+          "en": "m/s"
+        }
+      },
+      "question": {
+        "en": "What is the SI unit of density?",
+        "am": "የክብደት መጠጋጋት (density) SI አሃድ ምንድን ነው?",
+        "om": "Yuunitiin SI dentiitii kami?"
+      },
+      "id": 19,
+      "tier": "Tier 2",
+      "explanation": {
+        "am": "ክብደት መጠጋጋት = ክብደት ÷ መጠን = kg ÷ m³ = kg/m³።",
+        "om": "Dentiitii = massii ÷ vooluumii = kg ÷ m³ = kg/m³.",
+        "en": "Density = mass ÷ volume = kg ÷ m³ = kg/m³."
+      }
+    },
+    {
+      "options": {
+        "D": {
+          "en": "Choose the result you like best.",
+          "am": "በጣም የወደድከውን ውጤት መምረጥ።",
+          "om": "Bu'aa baay'ee jaallatte filachuu."
+        },
+        "A": {
+          "om": "Sababoota hunda yeroo tokkicha jijjiiruu.",
+          "am": "ሁሉንም ምክንያቶች በአንድ ጊዜ መለወጥ።",
+          "en": "Change all the factors at the same time."
+        },
+        "B": {
+          "am": "አንድ ምክንያት ብቻ መለወጥና ሌሎቹን ሁሉ እንዳሉ ማቆየት።",
+          "om": "Sababa tokko qofa jijjiiruu fi kan hafe hunda akkuma jiruutti tursiisuu.",
+          "en": "Change only one factor and keep all the others the same."
+        },
+        "C": {
+          "en": "Do the experiment only once.",
+          "am": "ሙከራውን አንድ ጊዜ ብቻ ማድረግ።",
+          "om": "Yaaliicha altokko qofa gochuu."
+        }
+      },
+      "question": {
+        "om": "Himni yaaliii haqa qabeessa (fair test) ibsu kami?",
+        "am": "ፍትሃዊ ሙከራን (fair test) የሚገልጸው አባባል የትኛው ነው?",
+        "en": "Which statement describes a fair test?"
+      },
+      "tier": "Tier 2",
+      "explanation": {
+        "en": "In a fair test only one factor is changed so that any difference in results can be linked to that factor. The experiment should also be repeated.",
+        "om": "Yaaliin haqa qabeessa keessatti garaagarummaan bu'aa sababa sana waliin walitti hidhamuuf sababni tokko qofa jijjiirama. Yaaliichi irra deddeebi'amuu qaba.",
+        "am": "በፍትሃዊ ሙከራ ውስጥ በውጤቱ ላይ የሚታየው ልዩነት ከዚያ ምክንያት ጋር እንዲያያዝ አንድ ምክንያት ብቻ ይለወጣል። ሙከራውም መደገም አለበት።"
+      },
+      "correctAnswer": "B",
+      "id": 20
+    },
+    {
+      "id": 21,
+      "correctAnswer": "C",
+      "question": {
+        "om": "mg 6400 gara kiloogiraamaatti jijjiiri.",
+        "am": "6400 mg ወደ ኪሎግራም ቀይር።",
+        "en": "Convert 6400 mg into kilograms."
+      },
+      "tier": "Tier 3",
+      "explanation": {
+        "om": "Tarkaanfii lama: mg irraa gara g: 6400 ÷ 1000 = 6.4 g. Itti aansuun g irraa gara kg: 6.4 ÷ 1000 = 0.0064 kg. (Tarkaanfiin lamaanuu gara yuunitii guddaatti waan deemuuf altokko hunda qoodi.)",
+        "am": "ሁለት ደረጃዎች፦ mg ወደ g፦ 6400 ÷ 1000 = 6.4 g። ከዚያ g ወደ kg፦ 6.4 ÷ 1000 = 0.0064 kg። (ሁለቱም ደረጃዎች ወደ ትልቅ አሃድ ስለሚሄዱ በእያንዳንዱ ጊዜ አካፍል።)",
+        "en": "Two steps: mg to g: 6400 ÷ 1000 = 6.4 g. Then g to kg: 6.4 ÷ 1000 = 0.0064 kg. (Both steps go to a larger unit, so divide each time.)"
+      },
+      "options": {
+        "A": {
+          "en": "6.4 kg",
+          "om": "6.4 kg",
+          "am": "6.4 kg"
+        },
+        "D": {
+          "en": "64 kg",
+          "om": "64 kg",
+          "am": "64 kg"
+        },
+        "C": {
+          "om": "0.0064 kg",
+          "am": "0.0064 kg",
+          "en": "0.0064 kg"
+        },
+        "B": {
+          "am": "0.64 kg",
+          "om": "0.64 kg",
+          "en": "0.64 kg"
+        }
+      }
+    },
+    {
+      "id": 22,
+      "options": {
+        "B": {
+          "om": "3 m/s",
+          "am": "3 m/s",
+          "en": "3 m/s"
+        },
+        "C": {
+          "en": "30 m/s",
+          "om": "30 m/s",
+          "am": "30 m/s"
+        },
+        "D": {
+          "en": "480 000 m/s",
+          "om": "480 000 m/s",
+          "am": "480 000 m/s"
+        },
+        "A": {
+          "en": "0.003 m/s",
+          "am": "0.003 m/s",
+          "om": "0.003 m/s"
+        }
+      },
+      "question": {
+        "om": "Fiigichi tokko km 1.2 s 400 keessatti fiiga. Saffisni giddu-galeessaa isaa m/s hangam?",
+        "am": "አንድ ሯጭ 1.2 km በ400 s ይሸፍናል። አማካይ ፍጥነቱ በm/s ስንት ነው?",
+        "en": "A runner covers 1.2 km in 400 s. What is the average speed in m/s?"
+      },
+      "explanation": {
+        "am": "መጀመሪያ ርቀቱን ወደ ሜትር ቀይር፦ 1.2 km = 1200 m። ፍጥነት = ርቀት ÷ ጊዜ = 1200 m ÷ 400 s = 3 m/s።",
+        "om": "Dura fageenya gara meetiraatti jijjiiri: 1.2 km = 1200 m. Saffisa = fageenya ÷ yeroo = 1200 m ÷ 400 s = 3 m/s.",
+        "en": "First change the distance to meters: 1.2 km = 1200 m. Speed = distance ÷ time = 1200 m ÷ 400 s = 3 m/s."
+      },
+      "correctAnswer": "B",
+      "tier": "Tier 3"
+    },
+    {
+      "id": 23,
+      "options": {
+        "B": {
+          "en": "300 kg/m³",
+          "am": "300 kg/m³",
+          "om": "300 kg/m³"
+        },
+        "C": {
+          "en": "30 kg/m³",
+          "am": "30 kg/m³",
+          "om": "30 kg/m³"
+        },
+        "D": {
+          "en": "0.3 kg/m³",
+          "om": "0.3 kg/m³",
+          "am": "0.3 kg/m³"
+        },
+        "A": {
+          "om": "3000 kg/m³",
+          "am": "3000 kg/m³",
+          "en": "3000 kg/m³"
+        }
+      },
+      "correctAnswer": "A",
+      "explanation": {
+        "en": "Change the mass to the SI unit: 600 g = 0.6 kg. Density = 0.6 kg ÷ 0.0002 m³ = 3000 kg/m³.",
+        "om": "Massii gara yuunitii SI jijjiiri: 600 g = 0.6 kg. Dentiitii = 0.6 kg ÷ 0.0002 m³ = 3000 kg/m³.",
+        "am": "ክብደቱን ወደ SI አሃድ ቀይር፦ 600 g = 0.6 kg። ክብደት መጠጋጋት = 0.6 kg ÷ 0.0002 m³ = 3000 kg/m³።"
+      },
+      "question": {
+        "am": "አንድ ድንጋይ 600 g ክብደትና 0.0002 m³ መጠን አለው። ክብደት መጠጋጋቱ ስንት ነው?",
+        "om": "Dhagni tokko massii g 600 fi vooluumii m³ 0.0002 qaba. Dentiitiin isaa hangam?",
+        "en": "A stone has a mass of 600 g and a volume of 0.0002 m³. What is its density?"
+      },
+      "tier": "Tier 3"
+    },
+    {
+      "options": {
+        "D": {
+          "en": "neither accurate nor precise",
+          "om": "sirriis miti, walitti dhiyaatus miti",
+          "am": "ትክክለኛም ጥብቅም አይደሉም"
+        },
+        "A": {
+          "en": "accurate and precise",
+          "am": "ትክክለኛና ጥብቅ ናቸው",
+          "om": "sirrii fi walitti dhiyaatoo dha"
+        },
+        "B": {
+          "am": "ትክክለኛ ግን ጥብቅ አይደሉም",
+          "om": "sirrii garuu walitti dhiyaatoo miti",
+          "en": "accurate but not precise"
+        },
+        "C": {
+          "om": "walitti dhiyaatoo garuu sirrii miti",
+          "am": "ጥብቅ ግን ትክክለኛ አይደሉም",
+          "en": "precise but not accurate"
+        }
+      },
+      "correctAnswer": "C",
+      "tier": "Tier 3",
+      "id": 24,
+      "explanation": {
+        "am": "ንባቦቹ እርስ በርስ ተቀራርበዋል (ጥብቅ)፤ ሆኖም ሁሉም ከእውነተኛው እሴት በ0.8 kg ገደማ ያንሳሉ (ትክክለኛ አይደሉም)። ሊሆን የሚችል ምክንያት ሚዛኑ ዜሮ ላይ አለመስተካከሉ ነው።",
+        "om": "Dubbisoonni wal-irraa dhiyoo dha (walitti dhiyaatoo); garuu hundi isaanii gatii dhugaa irraa kg 0.8 wal-caalaan gadi bu'aniiru (sirrii miti). Sababni ta'uu danda'u madaaliin zeeroo irratti hin sirreeffamne dha.",
+        "en": "The readings are close to each other (precise), but all are about 0.8 kg below the true value (not accurate). A likely cause is a balance that was not set to zero."
+      },
+      "question": {
+        "om": "Massiin dhugaa dhagaa tokkoo kg 5.0 dha. Barataan tokko altokko sadii madaalee kg 4.2, kg 4.3 fi kg 4.2 argata. Safartuuwwan kun:",
+        "am": "የአንድ ድንጋይ እውነተኛ ክብደት 5.0 kg ነው። አንድ ተማሪ ሦስት ጊዜ ይመዝነውና 4.2 kg፣ 4.3 kg እና 4.2 kg ያገኛል። መለኪያዎቹ፦",
+        "en": "The true mass of a stone is 5.0 kg. A student measures it three times and gets 4.2 kg, 4.3 kg and 4.2 kg. The measurements are:"
+      }
+    },
+    {
+      "tier": "Tier 3",
+      "options": {
+        "D": {
+          "en": "accurate but not precise",
+          "om": "sirrii garuu walitti dhiyaatoo miti",
+          "am": "ትክክለኛ ግን ጥብቅ አይደለም"
+        },
+        "A": {
+          "om": "sirrii fi walitti dhiyaatoo dha",
+          "am": "ትክክለኛና ጥብቅ ነው",
+          "en": "accurate and precise"
+        },
+        "B": {
+          "en": "precise but not accurate",
+          "om": "walitti dhiyaatoo garuu sirrii miti",
+          "am": "ጥብቅ ግን ትክክለኛ አይደለም"
+        },
+        "C": {
+          "am": "ትክክለኛም ጥብቅም አይደለም",
+          "om": "sirriis miti, walitti dhiyaatus miti",
+          "en": "neither accurate nor precise"
+        }
+      },
+      "explanation": {
+        "am": "ፍላጻዎቹ እርስ በርስ አልተቀራረቡም (ጥብቅ አይደሉም)፤ ሆኖም በአማካይ በዒላማው መሃል ላይ ያተኩራሉ (ትክክለኛ ናቸው)። ትክክለኛነትና ጥብቅነት እርስ በርስ ነጻ ናቸው።",
+        "om": "Daartiin wal-irraa hin dhiyaatan (walitti dhiyaatoo miti); garuu giddu-galeessaan isaanii kaayyoo irratti ni xiyyeeffata (sirrii dha). Sirrummaa fi walitti dhiyeenyi wal-irraa bilisa dha.",
+        "en": "The darts are not close to each other (not precise), but on average they are centered on the target (accurate). Precision and accuracy are independent of each other."
+      },
+      "correctAnswer": "D",
+      "id": 25,
+      "question": {
+        "en": "On a dartboard, the darts are spread widely around the bullseye, but their average position is at the center. This result is:",
+        "am": "በዳርት ሰሌዳ ላይ ፍላጻዎቹ በዒላማው መሃል ዙሪያ በሰፊው ተበታትነዋል፤ አማካይ ቦታቸው ግን መሃል ላይ ነው። ይህ ውጤት፦",
+        "om": "Gabatee daartii irratti daartiin giddu-galeessa kaayyoo irra bal'inaan facaafamaniiru; iddoon giddu-galeessaa isaanii garuu giddu-galeessa irratti dha. Bu'aan kun:"
+      }
+    },
+    {
+      "options": {
+        "C": {
+          "en": "A candle is made of wax.",
+          "om": "Ciraa'iin (candle) coomaa irraa kan hojjetame dha.",
+          "am": "ሻማ ከሰም የተሠራ ነው።"
+        },
+        "B": {
+          "om": "Gubachuuf hawwaan ni barbaachisa.",
+          "am": "ለመቃጠል አየር ያስፈልጋል።",
+          "en": "There will be air needed for burning."
+        },
+        "A": {
+          "om": "Gubachuuf hawwaan hin barbaachisu.",
+          "am": "ለመቃጠል አየር አያስፈልግም።",
+          "en": "There will be no air needed for burning."
+        },
+        "D": {
+          "am": "ሻማ ሲቃጠል ጭስ ይወጣል።",
+          "om": "Ciraa'iin yeroo gubatu aaduu baasa.",
+          "en": "Smoke is produced when a candle burns."
+        }
+      },
+      "tier": "Tier 3",
+      "correctAnswer": "A",
+      "explanation": {
+        "am": "ባዶ መላምት ምክንያቱ ምንም ተጽእኖ እንደሌለው ይናገራል (አየር አያስፈልግም)። አማራጭ መላምት (አማራጭ B) ደግሞ ተጽእኖ እንዳለው ይናገራል።",
+        "om": "Yaadni tilmaamaa duwwaa sababni sun dhiibbaa akka hin qabne ibsa (hawwaan hin barbaachisu). Yaadni tilmaamaa filannoo (filannoo B) immoo dhiibbaa akka qabu ibsa.",
+        "en": "The null hypothesis says the factor has no effect (air is not needed). The alternative hypothesis (option B) says it does have an effect."
+      },
+      "id": 26,
+      "question": {
+        "en": "In the investigation \"Is air necessary for burning?\", which is the null hypothesis?",
+        "am": "\"አየር ለመቃጠል አስፈላጊ ነው?\" በሚለው ምርመራ ውስጥ ባዶ መላምት (null hypothesis) የቱ ነው?",
+        "om": "Qorannoo \"Hawwaan gubachuuf barbaachisaa dhaa?\" jedhu keessatti yaadni tilmaamaa duwwaa (null hypothesis) kami?"
+      }
+    },
+    {
+      "correctAnswer": "D",
+      "tier": "Tier 3",
+      "options": {
+        "A": {
+          "en": "Candles burn better without air.",
+          "am": "ሻማ ያለ አየር በተሻለ ሁኔታ ይቃጠላል።",
+          "om": "Ciraa'iin hawwaa malee caalaatti gubata."
+        },
+        "D": {
+          "om": "Gubachuuf hawwaan (oksijiiniin) barbaachisaa dha.",
+          "am": "ለመቃጠል አየር (ኦክስጅን) አስፈላጊ ነው።",
+          "en": "Air (oxygen) is necessary for burning."
+        },
+        "C": {
+          "en": "Candle wax evaporates when it is covered.",
+          "om": "Ciraa'iin yeroo uwwifamu coomaan ni xaxaa'a.",
+          "am": "ሻማ ሲሸፈን ሰሙ ይተናል።"
+        },
+        "B": {
+          "en": "The gas jar puts out the flame by cooling the wax.",
+          "om": "Qodaan sun coomaa qabbanaa'isuudhaan ibidda dhaamsa.",
+          "am": "ማሰሮው ሰሙን በማቀዝቀዝ ነበልባሉን ያጠፋል።"
+        }
+      },
+      "explanation": {
+        "om": "Qodaa keessatti oksijiiniin ni dhumata, hawwaan haaraan hin seenu; kanaaf ciraa'iin ni dhaamsa. Bakka banaa irratti garuu hawwaan haaraan oksijiinii dhiyeessuu itti fufa; ciraa'iinis gubachuu itti fufa.",
+        "am": "በማሰሮው ውስጥ ኦክስጅኑ ያልቃል፣ አዲስ አየርም አይገባም፤ ስለዚህ ሻማው ይጠፋል። ክፍት ቦታ ላይ ግን አዲስ አየር ኦክስጅንን ማቅረቡን ይቀጥላል፤ ሻማውም መቃጠሉን ይቀጥላል።",
+        "en": "Inside the jar the oxygen is used up and no fresh air enters, so the candle goes out. In the open, fresh air keeps supplying oxygen and the candle continues to burn."
+      },
+      "question": {
+        "en": "A burning candle is covered with an inverted gas jar and goes out after a short time. Which conclusion is best supported?",
+        "om": "Ciraa'iin gubachaa jiru qodaa gaazii (gas jar) maxxanfameen yommuu uwwifamu yeroo gabaabaa booda dhaamsa. Xumurri kami caalaatti deeggarama?",
+        "am": "የሚነድ ሻማ በተገለበጠ የጋዝ ማሰሮ (gas jar) ሲሸፈን ከአጭር ጊዜ በኋላ ይጠፋል። የትኛው መደምደሚያ በተሻለ ሁኔታ ይደገፋል?"
+      },
+      "id": 27
+    },
+    {
+      "id": 28,
+      "explanation": {
+        "om": "Kan adda ta'u hamma ifa aduu qofa. B fi C keessatti sababoonni lama yeroo tokkicha jijjiiramu; D immoo garee wal bira qabamu hin qabu, daataan isaas baay'ee xiqqaa dha.",
+        "am": "የሚለያየው የፀሐይ ብርሃን መጠን ብቻ ነው። በB እና C ውስጥ ሁለት ምክንያቶች በአንድ ጊዜ ይለወጣሉ፤ D ደግሞ የንጽጽር ቡድን የለውም፣ መረጃውም በጣም ጥቂት ነው።",
+        "en": "Only the amount of sunlight differs. In B and C two factors change at the same time, and D has no comparison group and too little data."
+      },
+      "options": {
+        "D": {
+          "om": "Biqiltuun tokko ifa aduu keessatti; altokko tokko qofa safarame",
+          "am": "አንድ ተክል በፀሐይ ብርሃን ውስጥ፤ አንድ ጊዜ ብቻ የተለካ",
+          "en": "One plant in sunlight, measured only once"
+        },
+        "A": {
+          "en": "Same seeds, soil and water; one plant in sunlight and one in a dark place",
+          "am": "ተመሳሳይ ዘር፣ አፈርና ውሃ፤ አንድ ተክል በፀሐይ ብርሃን ውስጥ፣ አንድ ተክል ደግሞ በጨለማ ቦታ",
+          "om": "Sanyii, biyyee fi bishaan wal fakkaataa; biqiltuun tokko ifa aduu keessatti, biqiltuun tokko iddoo dukkanaa'aa keessatti"
+        },
+        "B": {
+          "en": "One plant in sunlight with plenty of water; one in the dark with little water",
+          "om": "Biqiltuun tokko bishaan baay'ee qabatee ifa aduu keessatti; biqiltuun tokko bishaan xiqqoo qabatee dukkana keessatti",
+          "am": "አንድ ተክል ብዙ ውሃ ይዞ በፀሐይ ብርሃን ውስጥ፤ አንድ ተክል ትንሽ ውሃ ይዞ በጨለማ ውስጥ"
+        },
+        "C": {
+          "am": "የተለያዩ የባቄላ ዓይነቶች፤ አንዱ በፀሐይ ብርሃን፣ አንዱ በጨለማ",
+          "om": "Gosoonni fuduraa adda addaa; tokko ifa aduu keessatti, tokko dukkana keessatti",
+          "en": "Different bean types, one in sunlight and one in the dark"
+        }
+      },
+      "tier": "Tier 3",
+      "correctAnswer": "A",
+      "question": {
+        "en": "A student wants to test \"Does sunlight affect the growth of bean plants?\" Which set-up is a fair test?",
+        "om": "Barataan tokko \"Ifni aduu guddina biqiltuu fuduraa irratti dhiibbaa qabaa?\" jedhu qorachuu barbaada. Qophiin kami yaaliii haqa qabeessa?",
+        "am": "አንድ ተማሪ \"የፀሐይ ብርሃን በባቄላ ተክል እድገት ላይ ተጽእኖ አለው?\" የሚለውን መፈተን ይፈልጋል። የትኛው አደረጃጀት ፍትሃዊ ሙከራ ነው?"
+      }
+    },
+    {
+      "tier": "Tier 3",
+      "id": 29,
+      "correctAnswer": "B",
+      "question": {
+        "om": "\"Bu'aa beeksisuun\" sadarkaa qorannoo saayinsaawaa barbaachisaa kan ta'e maaliif?",
+        "am": "\"ውጤቶችን ማሳወቅ\" የሳይንሳዊ ምርመራ ጠቃሚ ደረጃ የሆነው ለምንድን ነው?",
+        "en": "Why is \"communicating results\" an important step of a scientific investigation?"
+      },
+      "options": {
+        "D": {
+          "om": "Yaada tilmaamaa ofumaan mirkaneessa.",
+          "am": "መላምቱን በራሱ ያረጋግጣል።",
+          "en": "It automatically proves the hypothesis."
+        },
+        "A": {
+          "en": "It allows scientists to hide their mistakes.",
+          "om": "Saayintistoonni dogoggora isaanii dhoksuuf isaan dandeessisa.",
+          "am": "ሳይንቲስቶች ስህተታቸውን እንዲደብቁ ያስችላቸዋል።"
+        },
+        "B": {
+          "am": "ሌሎች ዘዴዎቹንና ውጤቶቹን እንዲያረጋግጡ ያስችላቸዋል።",
+          "om": "Namoonni biroo mala fi bu'aa mirkaneeffachuu akka danda'an isaan dandeessisa.",
+          "en": "It allows others to verify the methods and results."
+        },
+        "C": {
+          "en": "It means the experiment never needs to be repeated.",
+          "am": "ሙከራው መደገም እንደማያስፈልገው ያመለክታል።",
+          "om": "Yaaliin deebi'amuu akka hin barbaachifne agarsiisa."
+        }
+      },
+      "explanation": {
+        "om": "Namoonni biroo hojicha irra deddeebi'anii bu'aa wal fakkaataa yoo argatan yaadni tilmaamaa ni cima. Bu'aan adda ta'e yoo argame shakkii uuma. Gabaasni gaariin mala ibsa, rakkoo kamiyyuu dhugaadhaan ni eeru.",
+        "am": "ሌሎች ሥራውን ደግመው ተመሳሳይ ውጤት ሲያገኙ መላምቱ ይጠነክራል። የተለየ ውጤት ከተገኘ ጥርጣሬ ይፈጥራል። ጥሩ ሪፖርቶች ዘዴዎቹን ይገልጻሉ፣ ማንኛውንም ችግርም በታማኝነት ይጠቅሳሉ።",
+        "en": "When others repeat the work and get the same results, the hypothesis becomes stronger. Different results cast doubt on it. Good reports also describe the methods and honestly mention any problems."
+      }
+    },
+    {
+      "question": {
+        "am": "የሳይንሳዊ ዘዴን በትክክለኛ ቅደም ተከተል የሚያሳየው ቅደም ተከተል የቱ ነው?",
+        "om": "Tartiibni mala saayinsaawaa sirrii ta'e kami?",
+        "en": "Which sequence shows the scientific method in the correct order?"
+      },
+      "options": {
+        "B": {
+          "om": "Gaaffii → Yaada tilmaamaa → Qorannoo → Xiinxali → Qori → Beeksisi",
+          "am": "ጥያቄ → መላምት → ምርምር → ትንተና → ሙከራ → ማሳወቅ",
+          "en": "Question → Hypothesis → Research → Analyze → Test → Communicate"
+        },
+        "C": {
+          "om": "Gaaffii → Qorannoo duubaa → Yaada tilmaamaa → Qori → Xiinxali → Beeksisi",
+          "am": "ጥያቄ → የዳራ ምርምር → መላምት → ሙከራ → ትንተና → ማሳወቅ",
+          "en": "Question → Background research → Hypothesis → Test → Analyze → Communicate"
+        },
+        "D": {
+          "om": "Qorannoo → Qori → Gaaffii → Yaada tilmaamaa → Beeksisi → Xiinxali",
+          "am": "ምርምር → ሙከራ → ጥያቄ → መላምት → ማሳወቅ → ትንተና",
+          "en": "Research → Test → Question → Hypothesis → Communicate → Analyze"
+        },
+        "A": {
+          "om": "Yaada tilmaamaa → Gaaffii → Qorannoo → Qori → Xumura → Gabaasa",
+          "am": "መላምት → ጥያቄ → ምርምር → ሙከራ → መደምደሚያ → ሪፖርት",
+          "en": "Hypothesis → Question → Research → Test → Conclusion → Report"
+        }
+      },
+      "correctAnswer": "C",
+      "id": 30,
+      "tier": "Tier 3",
+      "explanation": {
+        "om": "Tartiibni sirriin: Gaaffii gaafachuu → Qorannoo duubaa gochuu → Yaada tilmaamaa hundeessuu → Qoruu (yaaliifi daataa funaanuu) → Xiinxaluu fi xumura baasuu → Beeksisuu. Yaadni tilmaamaa yoo hin deeggaramne gara sadarkaa yaada tilmaamaatti deebi'ee deebi'ee qoruu barbaachisa.",
+        "am": "ትክክለኛው ቅደም ተከተል፦ ጥያቄ መጠየቅ → የዳራ ምርምር ማድረግ → መላምት ማቋቋም → መፈተን (ሙከራና መረጃ መሰብሰብ) → መተንተንና መደምደም → ማሳወቅ። መላምቱ ካልተደገፈ ወደ መላምት ደረጃ ተመልሶ እንደገና መፈተን ይገባል።",
+        "en": "The correct order is Ask a question → Do background research → Establish a hypothesis → Test (experiment and collect data) → Analyze and conclude → Communicate. If the hypothesis is not supported, return to the hypothesis stage and test again."
+      }
+    }
+  ]
+}
