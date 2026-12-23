@@ -1,177 +1,227 @@
 import React, { createContext, useCallback, useContext, useEffect, useState } from 'react';
-import { AcademicStream, Book, GradeLevel, Language } from '../types';
-import { loadStaticCatalog } from '../services/storage';
-import { safeGetItem, safeSetItem } from '../services/safeLocalStorage';
+import {
+  AcademicStream,
+  Book,
+  GradeLevel,
+  Language,
+  ReaderProfile,
+} from '../types';
+import { loadStaticCatalog } from '../services/staticBooks';
+import { getCachedCatalog } from '../services/indexedDbCache';
+import {
+  purgeLegacyBooksCache,
+  safeGetItem,
+  safeRemoveItem,
+  safeSetItem,
+} from '../services/safeLocalStorage';
+import { initMonetagInAppInterstitial } from '../config/adsConfig';
 
-const LANG_KEY = 'b4t_language';
-const BOOKMARKS_KEY = 'b4t_bookmarks_v1';
-const GRADE_KEY = 'ewket_store_grade';
-const STREAM_KEY = 'ewket_store_stream';
-
-export interface TelegramIdentity {
-  displayName: string;
-  watermarkLabel: string;
-  username?: string;
-  id?: number;
-}
+const LANG_STORAGE_KEY = 'ewket_lang';
+const PROFILE_STORAGE_KEY = 'books4temari_reader_profile_v1';
 
 interface AppContextType {
   language: Language;
   setLanguage: (lang: Language) => void;
   toggleLanguage: () => void;
+
   currentTab: 'store' | 'library' | 'settings';
   setCurrentTab: (tab: 'store' | 'library' | 'settings') => void;
 
-  // Static Catalog
   books: Book[];
   isLoadingCatalog: boolean;
+  catalogSource: 'network' | 'cache' | 'empty' | 'loading';
   reloadCatalog: () => Promise<void>;
 
-  // Active Reader
   activeReaderBook: Book | null;
   openReader: (book: Book) => void;
   closeReader: () => void;
 
-  // Local Preferences & Bookmarks (My Library / My Shelf)
-  preferredGrade: GradeLevel;
-  setPreferredGrade: (g: GradeLevel) => void;
-  preferredStream: AcademicStream;
-  setPreferredStream: (s: AcademicStream) => void;
-  bookmarkedBookIds: string[];
-  isBookmarked: (bookId: string) => boolean;
-  toggleBookmark: (bookId: string) => void;
-
-  // Telegram user identity for watermark & greeting (no registration required)
-  telegramIdentity: TelegramIdentity;
+  profile: ReaderProfile;
+  setProfileGrade: (grade: GradeLevel) => void;
+  setProfileStream: (stream: AcademicStream) => void;
+  toggleSavedBook: (bookId: string) => void;
+  isBookSaved: (bookId: string) => boolean;
 }
 
 const AppContext = createContext<AppContextType | undefined>(undefined);
 
-function readTelegramIdentity(): TelegramIdentity {
+function readInitialProfile(): ReaderProfile {
   try {
-    const user = typeof window !== 'undefined' ? window.Telegram?.WebApp?.initDataUnsafe?.user : undefined;
-    if (user) {
-      const fullName = [user.first_name, user.last_name].filter(Boolean).join(' ').trim();
-      const username = user.username ? `@${user.username}` : undefined;
-      const id = typeof user.id === 'number' ? user.id : undefined;
-      const watermarkParts = [username || fullName || 'Reader', id ? `ID:${id}` : ''].filter(Boolean);
-      return {
-        displayName: fullName || username || 'Reader',
-        watermarkLabel: watermarkParts.join(' • ') || 'Reader',
-        username,
-        id,
-      };
+    const saved = safeGetItem(PROFILE_STORAGE_KEY);
+    if (saved) {
+      const parsed = JSON.parse(saved);
+      if (parsed && typeof parsed === 'object') {
+        const grade = [6, 7, 8, 9, 10, 11, 12].includes(Number(parsed.grade))
+          ? (Number(parsed.grade) as GradeLevel)
+          : 12;
+        return {
+          name: typeof parsed.name === 'string' && parsed.name.trim() ? parsed.name.trim() : 'Reader',
+          grade,
+          stream: parsed.stream === 'social' ? 'social' : 'natural',
+          savedBookIds: Array.isArray(parsed.savedBookIds)
+            ? parsed.savedBookIds.filter((id: unknown): id is string => typeof id === 'string')
+            : [],
+          recentBookIds: Array.isArray(parsed.recentBookIds)
+            ? parsed.recentBookIds.filter((id: unknown): id is string => typeof id === 'string')
+            : [],
+          telegramUsername:
+            typeof parsed.telegramUsername === 'string' ? parsed.telegramUsername : undefined,
+          telegramId: typeof parsed.telegramId === 'number' ? parsed.telegramId : undefined,
+        };
+      }
     }
   } catch {
-    // Ignore outside Telegram
+    // Fallback to clean default
   }
   return {
-    displayName: 'Reader',
-    watermarkLabel: 'Reader',
+    name: 'Reader',
+    grade: 12,
+    stream: 'natural',
+    savedBookIds: [],
+    recentBookIds: [],
   };
 }
 
-function readInitialBookmarks(): string[] {
-  const raw = safeGetItem(BOOKMARKS_KEY);
-  if (!raw) return [];
-  try {
-    const parsed = JSON.parse(raw);
-    return Array.isArray(parsed) ? parsed.filter((id): id is string => typeof id === 'string') : [];
-  } catch {
-    return [];
-  }
-}
-
 export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
+  useEffect(() => {
+    purgeLegacyBooksCache();
+    // Clean up legacy auth/payment keys if present on returning devices
+    safeRemoveItem('ewket_owner_session');
+    safeRemoveItem('ewket_student_txns');
+  }, []);
+
   const [language, setLanguageState] = useState<Language>(() => {
-    const saved = safeGetItem(LANG_KEY);
-    return saved === 'en' || saved === 'om' || saved === 'am' ? saved : 'am';
+    const saved = safeGetItem(LANG_STORAGE_KEY);
+    if (saved === 'en' || saved === 'am' || saved === 'om') return saved;
+    return 'am';
   });
-
-  const [currentTab, setCurrentTab] = useState<'store' | 'library' | 'settings'>('store');
-  const [books, setBooks] = useState<Book[]>([]);
-  const [isLoadingCatalog, setIsLoadingCatalog] = useState(true);
-  const [activeReaderBook, setActiveReaderBook] = useState<Book | null>(null);
-
-  const [preferredGrade, setPreferredGradeState] = useState<GradeLevel>(() => {
-    const saved = Number(safeGetItem(GRADE_KEY));
-    return ([6, 7, 8, 9, 10, 11, 12].includes(saved) ? saved : 12) as GradeLevel;
-  });
-
-  const [preferredStream, setPreferredStreamState] = useState<AcademicStream>(() => {
-    return safeGetItem(STREAM_KEY) === 'social' ? 'social' : 'natural';
-  });
-
-  const [bookmarkedBookIds, setBookmarkedBookIds] = useState<string[]>(() => readInitialBookmarks());
-  const [telegramIdentity] = useState<TelegramIdentity>(() => readTelegramIdentity());
-
-  // Initialize Telegram WebApp viewport cleanly when running inside Telegram
-  useEffect(() => {
-    try {
-      window.Telegram?.WebApp?.ready?.();
-      window.Telegram?.WebApp?.expand?.();
-    } catch {
-      // Safe no-op outside Telegram
-    }
-  }, []);
-
-  const reloadCatalog = useCallback(async () => {
-    setIsLoadingCatalog(true);
-    try {
-      const loaded = await loadStaticCatalog();
-      setBooks(loaded);
-    } finally {
-      setIsLoadingCatalog(false);
-    }
-  }, []);
-
-  useEffect(() => {
-    void reloadCatalog();
-  }, [reloadCatalog]);
 
   const setLanguage = useCallback((lang: Language) => {
     setLanguageState(lang);
-    safeSetItem(LANG_KEY, lang);
+    safeSetItem(LANG_STORAGE_KEY, lang);
   }, []);
 
   const toggleLanguage = useCallback(() => {
     setLanguageState((prev) => {
       const next: Language = prev === 'am' ? 'en' : prev === 'en' ? 'om' : 'am';
-      safeSetItem(LANG_KEY, next);
+      safeSetItem(LANG_STORAGE_KEY, next);
       return next;
     });
   }, []);
 
-  const setPreferredGrade = useCallback((g: GradeLevel) => {
-    setPreferredGradeState(g);
-    safeSetItem(GRADE_KEY, String(g));
+  const [currentTab, setCurrentTab] = useState<'store' | 'library' | 'settings'>('store');
+  const [books, setBooks] = useState<Book[]>([]);
+  const [isLoadingCatalog, setIsLoadingCatalog] = useState<boolean>(true);
+  const [catalogSource, setCatalogSource] = useState<'network' | 'cache' | 'empty' | 'loading'>('loading');
+  const [activeReaderBook, setActiveReaderBook] = useState<Book | null>(null);
+  const [profile, setProfile] = useState<ReaderProfile>(readInitialProfile);
+
+  // Sync Telegram Mini App identity silently
+  useEffect(() => {
+    try {
+      const tg = typeof window !== 'undefined' ? (window as any).Telegram?.WebApp : null;
+      if (tg) {
+        tg.ready?.();
+        tg.expand?.();
+        const tgUser = tg.initDataUnsafe?.user;
+        if (tgUser) {
+          const username = tgUser.username ? `@${tgUser.username}` : undefined;
+          const fullName =
+            [tgUser.first_name, tgUser.last_name].filter(Boolean).join(' ').trim() ||
+            username ||
+            'Reader';
+          const tgId = typeof tgUser.id === 'number' ? tgUser.id : undefined;
+
+          setProfile((prev) => {
+            const next: ReaderProfile = {
+              ...prev,
+              name: fullName,
+              telegramUsername: username || prev.telegramUsername,
+              telegramId: tgId ?? prev.telegramId,
+            };
+            safeSetItem(PROFILE_STORAGE_KEY, JSON.stringify(next));
+            return next;
+          });
+        }
+      }
+    } catch {
+      // Non-fatal outside Telegram
+    }
+
+    void initMonetagInAppInterstitial();
   }, []);
 
-  const setPreferredStream = useCallback((s: AcademicStream) => {
-    setPreferredStreamState(s);
-    safeSetItem(STREAM_KEY, s);
+  useEffect(() => {
+    safeSetItem(PROFILE_STORAGE_KEY, JSON.stringify(profile));
+  }, [profile]);
+
+  const reloadCatalog = useCallback(async () => {
+    setIsLoadingCatalog(true);
+    try {
+      const result = await loadStaticCatalog();
+      setBooks(result.books);
+      setCatalogSource(result.source);
+    } finally {
+      setIsLoadingCatalog(false);
+    }
   }, []);
 
-  const toggleBookmark = useCallback((bookId: string) => {
-    setBookmarkedBookIds((prev) => {
-      const next = prev.includes(bookId) ? prev.filter((id) => id !== bookId) : [bookId, ...prev];
-      safeSetItem(BOOKMARKS_KEY, JSON.stringify(next));
-      return next;
+  // Hydrate catalog from IndexedDB immediately, then refresh from `/books/catalog.json`
+  useEffect(() => {
+    let active = true;
+    void getCachedCatalog().then((cached) => {
+      if (active && cached && cached.books.length > 0) {
+        setBooks((prev) => (prev.length === 0 ? cached.books : prev));
+        setCatalogSource((prev) => (prev === 'loading' ? 'cache' : prev));
+      }
     });
-  }, []);
 
-  const isBookmarked = useCallback(
-    (bookId: string) => bookmarkedBookIds.includes(bookId),
-    [bookmarkedBookIds]
-  );
+    void loadStaticCatalog().then((result) => {
+      if (!active) return;
+      setBooks(result.books);
+      setCatalogSource(result.source);
+      setIsLoadingCatalog(false);
+    });
+
+    return () => {
+      active = false;
+    };
+  }, []);
 
   const openReader = useCallback((book: Book) => {
     setActiveReaderBook(book);
+    setProfile((prev) => {
+      const recent = [book.id, ...prev.recentBookIds.filter((id) => id !== book.id)].slice(0, 30);
+      return { ...prev, recentBookIds: recent };
+    });
   }, []);
 
   const closeReader = useCallback(() => {
     setActiveReaderBook(null);
   }, []);
+
+  const setProfileGrade = useCallback((grade: GradeLevel) => {
+    setProfile((prev) => ({ ...prev, grade }));
+  }, []);
+
+  const setProfileStream = useCallback((stream: AcademicStream) => {
+    setProfile((prev) => ({ ...prev, stream }));
+  }, []);
+
+  const toggleSavedBook = useCallback((bookId: string) => {
+    setProfile((prev) => {
+      const exists = prev.savedBookIds.includes(bookId);
+      const nextSaved = exists
+        ? prev.savedBookIds.filter((id) => id !== bookId)
+        : [bookId, ...prev.savedBookIds];
+      return { ...prev, savedBookIds: nextSaved };
+    });
+  }, []);
+
+  const isBookSaved = useCallback(
+    (bookId: string) => profile.savedBookIds.includes(bookId),
+    [profile.savedBookIds]
+  );
 
   return (
     <AppContext.Provider
@@ -183,18 +233,16 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
         setCurrentTab,
         books,
         isLoadingCatalog,
+        catalogSource,
         reloadCatalog,
         activeReaderBook,
         openReader,
         closeReader,
-        preferredGrade,
-        setPreferredGrade,
-        preferredStream,
-        setPreferredStream,
-        bookmarkedBookIds,
-        isBookmarked,
-        toggleBookmark,
-        telegramIdentity,
+        profile,
+        setProfileGrade,
+        setProfileStream,
+        toggleSavedBook,
+        isBookSaved,
       }}
     >
       {children}
@@ -202,10 +250,8 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
   );
 };
 
-export function useApp(): AppContextType {
-  const ctx = useContext(AppContext);
-  if (!ctx) {
-    throw new Error('useApp must be used inside AppProvider');
-  }
-  return ctx;
-}
+export const useApp = () => {
+  const context = useContext(AppContext);
+  if (!context) throw new Error('useApp must be used within an AppProvider');
+  return context;
+};

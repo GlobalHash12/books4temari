@@ -3,7 +3,7 @@ import { useApp } from '../context/AppContext';
 import { BookOpen, BookMarked, Settings } from 'lucide-react';
 
 export const BottomNav: React.FC = () => {
-  const { currentTab, setCurrentTab, language, bookmarkedBookIds } = useApp();
+  const { currentTab, setCurrentTab, language } = useApp();
   const isAmharic = language === 'am';
   const isOromoo = language === 'om';
 
@@ -21,7 +21,7 @@ export const BottomNav: React.FC = () => {
         >
           <BookOpen className={`w-5 h-5 mb-0.5 transition-transform ${currentTab === 'store' ? 'scale-110' : ''}`} />
           <span className="text-[11px] tracking-tight">
-            {isAmharic ? 'መደብር' : isOromoo ? 'Kitaabota' : 'Store'}
+            {isAmharic ? 'መደብር' : isOromoo ? 'Kuusaa' : 'Store'}
           </span>
         </button>
 
@@ -34,16 +34,9 @@ export const BottomNav: React.FC = () => {
               : 'text-slate-400 hover:text-slate-200 hover:bg-slate-800/50'
           }`}
         >
-          <div className="relative">
-            <BookMarked className={`w-5 h-5 mb-0.5 transition-transform ${currentTab === 'library' ? 'scale-110' : ''}`} />
-            {bookmarkedBookIds.length > 0 && (
-              <span className="absolute -top-1 -right-2 min-w-[16px] h-4 px-1 rounded-full bg-emerald-500 text-slate-950 text-[9px] font-black flex items-center justify-center">
-                {bookmarkedBookIds.length}
-              </span>
-            )}
-          </div>
+          <BookMarked className={`w-5 h-5 mb-0.5 transition-transform ${currentTab === 'library' ? 'scale-110' : ''}`} />
           <span className="text-[11px] tracking-tight">
-            {isAmharic ? 'ቤተ-መጽሐፍት' : isOromoo ? 'Kuusaa Koo' : 'My Library'}
+            {isAmharic ? 'ቤተ-መጽሐፍት' : isOromoo ? 'Mana Kitaabaa' : 'Library'}
           </span>
         </button>
 

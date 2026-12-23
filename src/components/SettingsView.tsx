@@ -1,92 +1,173 @@
-import React, { useEffect, useState } from 'react';
+import React, { useState } from 'react';
 import { useApp } from '../context/AppContext';
+import { AcademicStream, GradeLevel, Language } from '../types';
 import { GRADES, STREAMS } from '../data/curriculum';
-import { TELEGRAM_CHANNEL_URL } from '../config/adsConfig';
-import { clearBooks4TemariCache, listCachedBookIds } from '../services/indexedDbCache';
+import { clearAllIndexedDbCache } from '../services/indexedDbCache';
 import {
-  User,
+  TELEGRAM_BOT_HANDLE,
+  TELEGRAM_BOT_URL,
+  TELEGRAM_CHANNEL_HANDLE,
+  TELEGRAM_CHANNEL_URL,
+} from '../config/adsConfig';
+import {
   Globe,
-  HardDrive,
   Send,
+  Database,
   Trash2,
   CheckCircle2,
-  GraduationCap,
+  RefreshCw,
 } from 'lucide-react';
-import { GradeLevel } from '../types';
+
+function openTelegramLink(url: string): void {
+  try {
+    const tg = typeof window !== 'undefined' ? (window as any).Telegram?.WebApp : null;
+    if (tg && typeof tg.openTelegramLink === 'function') {
+      tg.openTelegramLink(url);
+      return;
+    }
+  } catch {
+    // Fallback
+  }
+  window.open(url, '_blank', 'noopener,noreferrer');
+}
 
 export const SettingsView: React.FC = () => {
   const {
     language,
     setLanguage,
-    preferredGrade,
-    setPreferredGrade,
-    preferredStream,
-    setPreferredStream,
-    telegramIdentity,
+    profile,
+    setProfileGrade,
+    setProfileStream,
     reloadCatalog,
+    books,
   } = useApp();
 
   const isAmharic = language === 'am';
   const isOromoo = language === 'om';
 
-  const [cachedCount, setCachedCount] = useState(0);
-  const [cacheNotice, setCacheNotice] = useState<string | null>(null);
+  const [cacheMessage, setCacheMessage] = useState<string | null>(null);
+  const [isClearingCache, setIsClearingCache] = useState(false);
 
-  useEffect(() => {
-    void listCachedBookIds().then((ids) => setCachedCount(ids.length));
-  }, []);
+  const displayName =
+    profile.name && profile.name !== 'Reader'
+      ? profile.name
+      : isAmharic
+      ? 'ተማሪ'
+      : isOromoo
+      ? 'Barataa'
+      : 'Reader';
 
   const handleClearCache = async () => {
-    await clearBooks4TemariCache();
-    setCachedCount(0);
-    await reloadCatalog();
-    setCacheNotice(
-      isAmharic
-        ? 'የመሣሪያው መሸጎጫ (cache) በተሳካ ሁኔታ ጸድቷል።'
-        : isOromoo
-        ? 'Kuusaan yeroo qulqullaa’eera.'
-        : 'Offline book cache cleared.'
-    );
-    setTimeout(() => setCacheNotice(null), 3500);
+    setIsClearingCache(true);
+    setCacheMessage(null);
+    try {
+      await clearAllIndexedDbCache();
+      await reloadCatalog();
+      setCacheMessage(
+        isAmharic
+          ? '✅ የተቀመጠው ካሽ ጸድቶ ካታሎጉ ታድሷል።'
+          : isOromoo
+          ? '✅ Kuusaan duraanii qulqullaa’ee haaromfameera.'
+          : 'Offline cache cleared and catalog refreshed.'
+      );
+    } finally {
+      setIsClearingCache(false);
+    }
   };
 
   return (
-    <div className="space-y-5 max-w-xl mx-auto">
-      {/* Reader Identity (No registration or phone required) */}
-      <div className="bg-slate-900 border border-slate-800 rounded-3xl p-5 shadow-xl flex items-center gap-3.5">
-        <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-amber-500 to-emerald-600 text-slate-950 font-black text-lg flex items-center justify-center shadow-lg shrink-0">
-          <User className="w-6 h-6 text-slate-950" />
+    <div className="space-y-6 pb-10 max-w-xl mx-auto">
+      {/* Telegram Student Identity Card */}
+      <div className="bg-slate-900 border border-slate-800 rounded-3xl p-5 sm:p-6 shadow-xl space-y-5">
+        <div className="flex items-center gap-3.5">
+          <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-amber-500 to-emerald-600 text-slate-950 font-black text-xl flex items-center justify-center shadow-lg shrink-0">
+            {displayName.charAt(0).toUpperCase()}
+          </div>
+          <div className="min-w-0 flex-1">
+            <h2 className="text-base sm:text-lg font-black text-white truncate">
+              {displayName}
+            </h2>
+            <div className="text-xs text-slate-400 flex items-center gap-2 mt-1 flex-wrap">
+              {profile.telegramUsername && (
+                <span className="text-sky-400 font-mono font-semibold">
+                  {profile.telegramUsername}
+                </span>
+              )}
+              {profile.telegramId && (
+                <span className="text-slate-500 font-mono text-[11px]">
+                  ID: {profile.telegramId}
+                </span>
+              )}
+              {!profile.telegramUsername && !profile.telegramId && (
+                <span>
+                  {isAmharic
+                    ? 'ነፃ የተማሪ መለያ'
+                    : isOromoo
+                    ? 'Eenyummaa Barataa Bilisaa'
+                    : 'Free Reader Profile'}
+                </span>
+              )}
+            </div>
+          </div>
         </div>
-        <div className="min-w-0 flex-1">
-          <h2 className="text-base font-black text-white truncate">
-            {telegramIdentity.displayName}
-          </h2>
-          <div className="text-xs text-slate-400 flex items-center gap-2 flex-wrap">
-            {telegramIdentity.username && (
-              <span className="text-sky-400 font-mono font-semibold">
-                {telegramIdentity.username}
-              </span>
-            )}
-            <span className="text-emerald-400 font-semibold">
-              {isAmharic ? '100% ነፃ አንባቢ' : '100% Free Access'}
-            </span>
+
+        {/* Preferred Grade & Stream */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2 border-t border-slate-800">
+          <div>
+            <label className="block text-[11px] font-bold text-slate-400 uppercase tracking-wider mb-1.5">
+              {isAmharic ? 'ክፍል' : isOromoo ? 'Kutaa' : 'Grade Level'}
+            </label>
+            <select
+              value={profile.grade}
+              onChange={(e) => setProfileGrade(Number(e.target.value) as GradeLevel)}
+              className="w-full bg-slate-950 border border-slate-800 rounded-xl px-3 py-2.5 text-xs sm:text-sm text-white focus:outline-none focus:border-amber-500"
+            >
+              {GRADES.map((g) => (
+                <option key={g.level} value={g.level}>
+                  {isAmharic ? g.labelAm : isOromoo ? `Kutaa ${g.level}` : g.labelEn}
+                </option>
+              ))}
+            </select>
+          </div>
+
+          <div>
+            <label className="block text-[11px] font-bold text-slate-400 uppercase tracking-wider mb-1.5">
+              {isAmharic ? 'የጥናት ዘርፍ' : isOromoo ? 'Damee' : 'Stream'}
+            </label>
+            <select
+              value={profile.stream}
+              onChange={(e) => setProfileStream(e.target.value as AcademicStream)}
+              className="w-full bg-slate-950 border border-slate-800 rounded-xl px-3 py-2.5 text-xs sm:text-sm text-white focus:outline-none focus:border-amber-500"
+            >
+              {STREAMS.map((s) => (
+                <option key={s.key} value={s.key}>
+                  {isAmharic
+                    ? s.labelAm
+                    : isOromoo
+                    ? s.key === 'natural'
+                      ? 'Saayinsii Uumamaa'
+                      : 'Saayinsii Hawaasaa'
+                    : s.labelEn}
+                </option>
+              ))}
+            </select>
           </div>
         </div>
       </div>
 
-      {/* Language Preference */}
+      {/* App Language */}
       <div className="bg-slate-900 border border-slate-800 rounded-3xl p-5 shadow-xl space-y-3">
-        <h3 className="text-xs font-extrabold uppercase tracking-wider text-slate-300 flex items-center gap-2">
+        <h3 className="font-extrabold text-xs uppercase tracking-wider text-slate-300 flex items-center gap-1.5">
           <Globe className="w-4 h-4 text-emerald-400" />
-          <span>{isAmharic ? 'የመተግበሪያ ቋንቋ' : isOromoo ? 'Afaan' : 'App Language'}</span>
+          <span>{isAmharic ? 'የመተግበሪያ ቋንቋ' : isOromoo ? 'Afaan Appii' : 'App Language'}</span>
         </h3>
         <div className="grid grid-cols-3 gap-2">
           {(
             [
-              { code: 'am', label: '🇪🇹 አማርኛ' },
-              { code: 'en', label: '🇬🇧 English' },
-              { code: 'om', label: '🌳 Oromoo' },
-            ] as const
+              { code: 'am', label: 'አማርኛ' },
+              { code: 'en', label: 'English' },
+              { code: 'om', label: 'Afaan Oromoo' },
+            ] as { code: Language; label: string }[]
           ).map((item) => (
             <button
               key={item.code}
@@ -104,101 +185,104 @@ export const SettingsView: React.FC = () => {
         </div>
       </div>
 
-      {/* Default Grade & Stream */}
-      <div className="bg-slate-900 border border-slate-800 rounded-3xl p-5 shadow-xl space-y-4">
-        <h3 className="text-xs font-extrabold uppercase tracking-wider text-slate-300 flex items-center gap-2">
-          <GraduationCap className="w-4 h-4 text-amber-400" />
-          <span>{isAmharic ? 'ነባሪ ክፍል እና ዘርፍ' : 'Default Grade & Stream'}</span>
-        </h3>
-        <div className="grid grid-cols-4 sm:grid-cols-7 gap-2">
-          {GRADES.map((g) => (
-            <button
-              key={g.level}
-              type="button"
-              onClick={() => setPreferredGrade(g.level as GradeLevel)}
-              className={`py-2 rounded-xl text-xs font-bold border transition cursor-pointer ${
-                preferredGrade === g.level
-                  ? 'bg-amber-500 border-amber-400 text-slate-950'
-                  : 'bg-slate-950 border-slate-800 text-slate-300 hover:bg-slate-800'
-              }`}
-            >
-              {g.level}
-            </button>
-          ))}
-        </div>
-
-        <div className="grid grid-cols-2 gap-2">
-          {STREAMS.map((s) => (
-            <button
-              key={s.key}
-              type="button"
-              onClick={() => setPreferredStream(s.key)}
-              className={`py-2 px-3 rounded-xl text-xs font-bold border transition cursor-pointer ${
-                preferredStream === s.key
-                  ? 'bg-indigo-600 border-indigo-400 text-white'
-                  : 'bg-slate-950 border-slate-800 text-slate-300 hover:bg-slate-800'
-              }`}
-            >
-              {isAmharic ? s.labelAm : s.labelEn}
-            </button>
-          ))}
-        </div>
-      </div>
-
-      {/* Offline Cache Management */}
+      {/* Offline IndexedDB Cache */}
       <div className="bg-slate-900 border border-slate-800 rounded-3xl p-5 shadow-xl space-y-3">
         <div className="flex items-center justify-between gap-2">
-          <h3 className="text-xs font-extrabold uppercase tracking-wider text-slate-300 flex items-center gap-2">
-            <HardDrive className="w-4 h-4 text-sky-400" />
-            <span>{isAmharic ? 'የመሣሪያ መሸጎጫ (IndexedDB)' : 'Offline Book Cache'}</span>
+          <h3 className="font-extrabold text-xs uppercase tracking-wider text-slate-300 flex items-center gap-1.5">
+            <Database className="w-4 h-4 text-amber-400" />
+            <span>
+              {isAmharic
+                ? 'የመስመር ውጭ ካሽ (IndexedDB)'
+                : isOromoo
+                ? 'Kuusaa Offline (IndexedDB)'
+                : 'Local Storage Cache'}
+            </span>
           </h3>
-          <span className="text-[11px] font-bold text-slate-400">
-            {cachedCount} {isAmharic ? 'መጻሕፍት' : 'saved'}
+          <span className="text-[11px] font-mono text-slate-400">
+            {books.length} {isAmharic ? 'መጻሕፍት' : 'guides'}
           </span>
         </div>
+
         <p className="text-xs text-slate-400 leading-relaxed">
           {isAmharic
-            ? 'የከፈቷቸው መጻሕፍት በፍጥነት እንዲከፈቱ በመሣሪያዎ ላይ ይቀመጣሉ።'
-            : 'Opened language packs are cached locally in IndexedDB (books4temari_cache) for fast repeat reading.'}
+            ? 'የተከፈቱ መጻሕፍት እና የፈተና ጥያቄዎች ዳታ ለመቆጠብ በስልክዎ IndexedDB ላይ ይቀመጣሉ።'
+            : isOromoo
+            ? 'Kitaabonni fi gaaffileen dubbifaman daataa qusachuuf bilbila kee keessatti kuufamu.'
+            : 'Loaded chapters and quiz banks are cached in IndexedDB for instant reloading and low data usage.'}
         </p>
 
-        {cacheNotice && (
-          <div className="flex items-center gap-2 text-xs font-semibold text-emerald-300 bg-emerald-950/50 border border-emerald-700/50 rounded-xl px-3 py-2">
+        <div className="flex flex-col sm:flex-row gap-2">
+          <button
+            type="button"
+            onClick={() => void reloadCatalog()}
+            className="flex-1 bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 font-bold py-2.5 px-3 rounded-xl text-xs transition cursor-pointer flex items-center justify-center gap-1.5"
+          >
+            <RefreshCw className="w-3.5 h-3.5 text-amber-400" />
+            <span>
+              {isAmharic ? 'ካታሎግ አድስ' : isOromoo ? 'Kuusaa Haaromsi' : 'Refresh Catalog'}
+            </span>
+          </button>
+
+          <button
+            type="button"
+            disabled={isClearingCache}
+            onClick={() => void handleClearCache()}
+            className="flex-1 bg-slate-950 hover:bg-rose-950/40 text-slate-300 hover:text-rose-300 border border-slate-800 hover:border-rose-500/40 font-bold py-2.5 px-3 rounded-xl text-xs transition cursor-pointer flex items-center justify-center gap-1.5 disabled:opacity-50"
+          >
+            <Trash2 className="w-3.5 h-3.5 text-rose-400" />
+            <span>
+              {isClearingCache
+                ? isAmharic
+                  ? 'በማጽዳት ላይ...'
+                  : 'Clearing...'
+                : isAmharic
+                ? 'ካሽ አጽዳ'
+                : isOromoo
+                ? 'Kuusaa Qulqulleessi'
+                : 'Clear Cache'}
+            </span>
+          </button>
+        </div>
+
+        {cacheMessage && (
+          <div className="text-xs font-semibold text-emerald-300 bg-emerald-950/40 border border-emerald-500/30 px-3 py-2 rounded-xl flex items-center gap-1.5">
             <CheckCircle2 className="w-4 h-4 shrink-0" />
-            <span>{cacheNotice}</span>
+            <span>{cacheMessage}</span>
           </div>
         )}
-
-        <button
-          type="button"
-          onClick={handleClearCache}
-          className="w-full py-2.5 rounded-xl bg-slate-950 hover:bg-rose-950/40 border border-slate-800 hover:border-rose-500/40 text-xs font-bold text-slate-300 hover:text-rose-300 transition flex items-center justify-center gap-2 cursor-pointer"
-        >
-          <Trash2 className="w-3.5 h-3.5" />
-          <span>{isAmharic ? 'መሸጎጫውን አጽዳ' : 'Clear Cached Books'}</span>
-        </button>
       </div>
 
-      {/* Telegram Channel */}
+      {/* Official Telegram Community */}
       <div className="bg-slate-900 border border-slate-800 rounded-3xl p-5 shadow-xl space-y-3">
-        <h3 className="text-xs font-extrabold uppercase tracking-wider text-slate-300 flex items-center gap-2">
+        <h3 className="font-extrabold text-xs uppercase tracking-wider text-slate-300 flex items-center gap-1.5">
           <Send className="w-4 h-4 text-sky-400" />
-          <span>{isAmharic ? 'ኦፊሴላዊ የቴሌግራም ቻናል' : 'Official Telegram Channel'}</span>
+          <span>
+            {isAmharic
+              ? 'የቴሌግራም ቻናል እና ቦት'
+              : isOromoo
+              ? 'Chaanaalii fi Bootii Telegram'
+              : 'Official Telegram'}
+          </span>
         </h3>
-        <p className="text-xs text-slate-400 leading-relaxed">
-          {isAmharic
-            ? 'አዳዲስ መጻሕፍትና ሞዴል ፈተናዎችን ለማግኘት @Books4Temari ይቀላቀሉ።'
-            : 'Follow @Books4Temari for new curriculum guides and exam preparation drops.'}
-        </p>
-        <a
-          href={TELEGRAM_CHANNEL_URL}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="w-full inline-flex items-center justify-center gap-2 bg-sky-500 hover:bg-sky-400 text-slate-950 font-extrabold py-2.5 rounded-xl text-xs sm:text-sm transition active:scale-95"
-        >
-          <Send className="w-4 h-4" />
-          <span>@Books4Temari</span>
-        </a>
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+          <button
+            type="button"
+            onClick={() => openTelegramLink(TELEGRAM_CHANNEL_URL)}
+            className="bg-sky-500/15 hover:bg-sky-500/25 border border-sky-500/40 text-sky-200 font-bold py-2.5 px-3 rounded-xl text-xs transition cursor-pointer flex items-center justify-center gap-1.5"
+          >
+            <Send className="w-3.5 h-3.5" />
+            <span>{TELEGRAM_CHANNEL_HANDLE}</span>
+          </button>
+
+          <button
+            type="button"
+            onClick={() => openTelegramLink(TELEGRAM_BOT_URL)}
+            className="bg-slate-950 hover:bg-slate-800 border border-slate-700 text-slate-200 font-bold py-2.5 px-3 rounded-xl text-xs transition cursor-pointer flex items-center justify-center gap-1.5"
+          >
+            <Send className="w-3.5 h-3.5 text-amber-400" />
+            <span>{TELEGRAM_BOT_HANDLE}</span>
+          </button>
+        </div>
       </div>
     </div>
   );

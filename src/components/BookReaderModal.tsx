@@ -1,26 +1,38 @@
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import { useApp } from '../context/AppContext';
-import { Chapter, LanguageCode } from '../types';
+import { Chapter, LanguageCode, QuizQuestion } from '../types';
 import {
-  getBookSubject,
   getBookTitle,
-  getChapterContent,
   getChapterTitle,
+  getChapterContent,
   getMultilingualText,
 } from '../utils/bookHelpers';
-import { loadBookLanguageChapters } from '../services/storage';
 import {
-  formatRemainingMinutes,
-  getChapterUnlockExpiresAt,
+  loadBookLanguageChapters,
+  loadBookQuizzes,
+  resolveBookLanguage,
+} from '../services/staticBooks';
+import {
+  attemptRewardedAd,
+  formatRemainingTime,
+  getChapterUnlockRemainingMs,
+  getExamTiersUnlockRemainingMs,
+  getRequiredUnlockChapterNumber,
+  grantChapterPairUnlock,
+  grantExamTiersUnlock,
   isChapterUnlocked,
-  showRewardedAdForUnlock,
-  unlockChapterPair,
-} from '../services/adService';
+  isExamTiersUnlocked,
+} from '../services/adUnlock';
+import {
+  TELEGRAM_BOT_HANDLE,
+  TELEGRAM_CHANNEL_HANDLE,
+} from '../config/adsConfig';
 import { safeGetItem, safeSetItem } from '../services/safeLocalStorage';
 import {
   X,
   ChevronLeft,
   ChevronRight,
+  ShieldAlert,
   Sun,
   Moon,
   Coffee,
@@ -31,10 +43,9 @@ import {
   Target,
   Loader2,
   Lock,
-  WifiOff,
   PlayCircle,
+  WifiOff,
   Clock,
-  ShieldAlert,
 } from 'lucide-react';
 
 type ReaderTheme = 'dark' | 'cream' | 'light';
@@ -43,43 +54,53 @@ const MIN_ZOOM = 80;
 const MAX_ZOOM = 170;
 const ZOOM_STEP = 10;
 const DEFAULT_ZOOM = 100;
-const READER_ZOOM_KEY = 'ewket_reader_zoom';
-const READER_THEME_KEY = 'ewket_reader_theme';
+const READER_ZOOM_STORAGE_KEY = 'ewket_reader_zoom';
+
+type PendingUnlockTarget =
+  | { kind: 'chapter_pair'; evenChapterNumber: number }
+  | { kind: 'exam_tiers' };
 
 export const BookReaderModal: React.FC = () => {
-  const { activeReaderBook, closeReader, language, telegramIdentity } = useApp();
+  const { activeReaderBook, closeReader, language, profile } = useApp();
 
   const [activeLang, setActiveLang] = useState<LanguageCode>(language || 'am');
-  const [effectiveLang, setEffectiveLang] = useState<LanguageCode>(language || 'am');
-  const [chapters, setChapters] = useState<Chapter[]>([]);
+  const [effectiveContentLang, setEffectiveContentLang] = useState<LanguageCode>(language || 'am');
   const [currentChapterIdx, setCurrentChapterIdx] = useState(0);
-  const [isLoading, setIsLoading] = useState(false);
-  const [loadError, setLoadError] = useState<string | null>(null);
-  const [reloadTick, setReloadTick] = useState(0);
-
-  // Quiz state
   const [userAnswers, setUserAnswers] = useState<Record<number, 'A' | 'B' | 'C' | 'D'>>({});
   const [tierFilter, setTierFilter] = useState<'all' | 'Tier 1' | 'Tier 2' | 'Tier 3'>('all');
 
-  // Ad unlock state
-  const [unlockVersion, setUnlockVersion] = useState(0);
-  const [isUnlocking, setIsUnlocking] = useState(false);
-  const [fallbackCountdown, setFallbackCountdown] = useState<number | null>(null);
-  const [offlineUnlockError, setOfflineUnlockError] = useState(false);
-  const [nowTs, setNowTs] = useState(() => Date.now());
+  const [chapters, setChapters] = useState<Chapter[]>([]);
+  const [quizzesByChapterId, setQuizzesByChapterId] = useState<Record<string, QuizQuestion[]>>({});
+  const [isLoadingContent, setIsLoadingContent] = useState(false);
+  const [contentError, setContentError] = useState<string | null>(null);
+  const [reloadTrigger, setReloadTrigger] = useState(0);
 
-  // Zoom (80% - 170%) & Theme (Dark / Coffee / Light)
+  // Unlock timer tick (re-evaluates 1-hour expiry every 30s)
+  const [unlockTick, setUnlockTick] = useState(0);
+  const [isUnlockingAd, setIsUnlockingAd] = useState(false);
+  const [adNotice, setAdNotice] = useState<{ type: 'offline' | 'info' | 'unlocked'; text: string } | null>(null);
+
+  // 3-second promo countdown fallback (ONLY when navigator.onLine === true)
+  const [fallbackModalTarget, setFallbackModalTarget] = useState<PendingUnlockTarget | null>(null);
+  const [fallbackCountdown, setFallbackCountdown] = useState(3);
+
+  // Auto-saved Zoom percentage (80% - 170%, step 10%, default 100%)
   const [zoomPercent, setZoomPercent] = useState<number>(() => {
-    const saved = Number(safeGetItem(READER_ZOOM_KEY));
-    if (Number.isFinite(saved) && saved >= MIN_ZOOM && saved <= MAX_ZOOM) {
-      return Math.round(saved / ZOOM_STEP) * ZOOM_STEP;
+    const savedZoom = safeGetItem(READER_ZOOM_STORAGE_KEY);
+    if (savedZoom) {
+      const parsed = Number(savedZoom);
+      if (Number.isFinite(parsed)) {
+        const snapped = Math.round(parsed / ZOOM_STEP) * ZOOM_STEP;
+        return Math.min(MAX_ZOOM, Math.max(MIN_ZOOM, snapped));
+      }
     }
     return DEFAULT_ZOOM;
   });
 
   const [readerTheme, setReaderTheme] = useState<ReaderTheme>(() => {
-    const saved = safeGetItem(READER_THEME_KEY);
-    return saved === 'dark' || saved === 'cream' || saved === 'light' ? saved : 'cream';
+    const saved = safeGetItem('ewket_reader_theme');
+    if (saved === 'dark' || saved === 'cream' || saved === 'light') return saved;
+    return 'cream';
   });
 
   const [isTocOpen, setIsTocOpen] = useState(false);
@@ -88,168 +109,336 @@ export const BookReaderModal: React.FC = () => {
   const mainScrollRef = useRef<HTMLDivElement>(null);
   const quizSectionRef = useRef<HTMLDivElement>(null);
 
-  // Reset reader state when opening a new book
+  // Periodically refresh lock state so 1-hour unlocks re-lock cleanly
+  useEffect(() => {
+    if (!activeReaderBook) return;
+    const interval = window.setInterval(() => setUnlockTick((t) => t + 1), 30000);
+    return () => window.clearInterval(interval);
+  }, [activeReaderBook]);
+
+  // Reset state when switching books
   useEffect(() => {
     if (activeReaderBook) {
-      const initialLang = activeReaderBook.availableLanguages.includes(language)
-        ? language
-        : activeReaderBook.availableLanguages[0] || 'en';
-      setActiveLang(initialLang);
-      setEffectiveLang(initialLang);
-      setChapters([]);
+      const initialLang = resolveBookLanguage(activeReaderBook, language || 'am');
       setCurrentChapterIdx(0);
       setUserAnswers({});
       setTierFilter('all');
-      setLoadError(null);
-      setOfflineUnlockError(false);
-      setFallbackCountdown(null);
+      setActiveLang(language || 'am');
+      setEffectiveContentLang(initialLang);
       setIsTocOpen(false);
-      setNowTs(Date.now());
+      setChapters([]);
+      setQuizzesByChapterId({});
+      setContentError(null);
+      setAdNotice(null);
+      setFallbackModalTarget(null);
     }
   }, [activeReaderBook?.id]);
 
-  // Periodically tick `nowTs` every 30s so 60-minute unlocks re-lock automatically
+  // Load ONLY active language JSON + quizzes.json (both cached in IndexedDB)
   useEffect(() => {
     if (!activeReaderBook) return;
-    const interval = window.setInterval(() => {
-      setNowTs(Date.now());
-    }, 30000);
-    return () => window.clearInterval(interval);
-  }, [activeReaderBook?.id]);
 
-  // Load ONLY `/books/<bookId>/<lang>.json` (cached in IndexedDB `books4temari_cache`)
-  useEffect(() => {
-    if (!activeReaderBook) return;
     let cancelled = false;
-    setIsLoading(true);
-    setLoadError(null);
+    setIsLoadingContent(true);
+    setContentError(null);
 
-    void loadBookLanguageChapters(activeReaderBook, activeLang)
-      .then((res) => {
-        if (!cancelled) {
-          setChapters(res.chapters);
-          setEffectiveLang(res.lang);
-          setIsLoading(false);
+    void Promise.all([
+      loadBookLanguageChapters(activeReaderBook, activeLang),
+      loadBookQuizzes(activeReaderBook),
+    ])
+      .then(([langRes, quizMap]) => {
+        if (cancelled) return;
+        setChapters(langRes.chapters);
+        setEffectiveContentLang(langRes.effectiveLang);
+        setQuizzesByChapterId(quizMap);
+        if (langRes.chapters.length === 0) {
+          setContentError(
+            activeLang === 'am'
+              ? 'የዚህ መጽሐፍ ገጽ አልተገኘም። እባክዎ ኢንተርኔትዎን ያረጋግጡ።'
+              : activeLang === 'om'
+              ? 'Qabiyyeen kitaaba kanaa hin argamne.'
+              : 'Chapter content file could not be loaded for this book.'
+          );
         }
+        setIsLoadingContent(false);
       })
       .catch((err) => {
-        if (!cancelled) {
-          console.error('Failed to load book language pack:', err);
-          setLoadError(
-            err?.message || 'Unable to load this book. Please check your connection and try again.'
-          );
-          setIsLoading(false);
-        }
+        if (cancelled) return;
+        console.error('Error loading static book content:', err);
+        setContentError(err?.message || 'Failed to load book content.');
+        setIsLoadingContent(false);
       });
 
     return () => {
       cancelled = true;
     };
-  }, [activeReaderBook?.id, activeLang, reloadTick]);
+  }, [activeReaderBook?.id, activeLang, reloadTrigger]);
 
   useEffect(() => {
-    safeSetItem(READER_ZOOM_KEY, String(zoomPercent));
+    safeSetItem(READER_ZOOM_STORAGE_KEY, String(zoomPercent));
   }, [zoomPercent]);
 
   useEffect(() => {
-    safeSetItem(READER_THEME_KEY, readerTheme);
+    safeSetItem('ewket_reader_theme', readerTheme);
   }, [readerTheme]);
 
-  // Basic anti-capture protection listeners
+  // 3-second promo countdown fallback (strictly online only!)
+  useEffect(() => {
+    if (!fallbackModalTarget || !activeReaderBook) return;
+
+    if (typeof navigator !== 'undefined' && !navigator.onLine) {
+      setFallbackModalTarget(null);
+      setAdNotice({
+        type: 'offline',
+        text:
+          activeLang === 'am'
+            ? 'ለመክፈት እባክዎ ኢንተርኔትዎን ያብሩ።'
+            : activeLang === 'om'
+            ? 'Banuuf maaloo interneetii bani.'
+            : 'Please turn on internet to unlock.',
+      });
+      return;
+    }
+
+    if (fallbackCountdown <= 0) {
+      // Final online check before granting unlock
+      if (typeof navigator !== 'undefined' && !navigator.onLine) {
+        setFallbackModalTarget(null);
+        setAdNotice({
+          type: 'offline',
+          text:
+            activeLang === 'am'
+              ? 'ለመክፈት እባክዎ ኢንተርኔትዎን ያብሩ።'
+              : activeLang === 'om'
+              ? 'Banuuf maaloo interneetii bani.'
+              : 'Please turn on internet to unlock.',
+        });
+        return;
+      }
+
+      if (fallbackModalTarget.kind === 'chapter_pair') {
+        grantChapterPairUnlock(activeReaderBook.id, fallbackModalTarget.evenChapterNumber);
+        setAdNotice({
+          type: 'unlocked',
+          text:
+            activeLang === 'am'
+              ? `ምዕራፍ ${fallbackModalTarget.evenChapterNumber} እና ${fallbackModalTarget.evenChapterNumber + 1} ለ1 ሰዓት ተከፍተዋል!`
+              : activeLang === 'om'
+              ? `Boqonnaan ${fallbackModalTarget.evenChapterNumber} fi ${fallbackModalTarget.evenChapterNumber + 1} sa’aatii 1f banamaniiru!`
+              : `Unlocked Chapters ${fallbackModalTarget.evenChapterNumber} & ${fallbackModalTarget.evenChapterNumber + 1} for 1 hour!`,
+        });
+      } else {
+        grantExamTiersUnlock(activeReaderBook.id);
+        setAdNotice({
+          type: 'unlocked',
+          text:
+            activeLang === 'am'
+              ? 'Tier 2 እና Tier 3 ጥያቄዎች ለ1 ሰዓት ተከፍተዋል!'
+              : activeLang === 'om'
+              ? 'Gaaffileen Tier 2 fi Tier 3 sa’aatii 1f banamaniiru!'
+              : 'Unlocked Tier 2 & Tier 3 (Questions 21–60) for 1 hour!',
+        });
+      }
+      setFallbackModalTarget(null);
+      setUnlockTick((t) => t + 1);
+      return;
+    }
+
+    const timer = window.setTimeout(() => setFallbackCountdown((c) => c - 1), 1000);
+    return () => window.clearTimeout(timer);
+  }, [fallbackModalTarget, fallbackCountdown, activeReaderBook, activeLang]);
+
+  // Strict Anti-Screenshot & Focus Blackout Protection
   useEffect(() => {
     if (!activeReaderBook) return;
-    const onBlur = () => setIsBlackedOut(true);
-    const onFocus = () => setTimeout(() => setIsBlackedOut(false), 400);
-    const onKeyDown = (e: KeyboardEvent) => {
-      if (e.key === 'PrintScreen') {
-        e.preventDefault();
+
+    const handleVisibilityChange = () => {
+      if (document.visibilityState === 'hidden') {
         setIsBlackedOut(true);
-        setTimeout(() => setIsBlackedOut(false), 2500);
-      } else if ((e.ctrlKey || e.metaKey) && ['p', 's', 'c'].includes(e.key.toLowerCase())) {
-        e.preventDefault();
+      } else {
+        window.setTimeout(() => setIsBlackedOut(false), 600);
       }
     };
-    const onContext = (e: MouseEvent) => e.preventDefault();
-    const onCopy = (e: ClipboardEvent) => e.preventDefault();
 
-    window.addEventListener('blur', onBlur);
-    window.addEventListener('focus', onFocus);
-    window.addEventListener('keydown', onKeyDown, true);
-    window.addEventListener('contextmenu', onContext);
-    window.addEventListener('copy', onCopy);
+    const handleBlur = () => setIsBlackedOut(true);
+    const handleFocus = () => {
+      if (document.visibilityState === 'visible') {
+        window.setTimeout(() => setIsBlackedOut(false), 600);
+      }
+    };
+
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'PrintScreen') {
+        e.preventDefault();
+        e.stopPropagation();
+        setIsBlackedOut(true);
+        window.setTimeout(() => setIsBlackedOut(false), 3000);
+        return;
+      }
+      if ((e.ctrlKey || e.metaKey) && ['p', 's', 'c', 'u'].includes(e.key.toLowerCase())) {
+        e.preventDefault();
+        e.stopPropagation();
+        setIsBlackedOut(true);
+        window.setTimeout(() => setIsBlackedOut(false), 2500);
+        return;
+      }
+      if (
+        (e.metaKey || e.ctrlKey) &&
+        e.shiftKey &&
+        ['3', '4', 's'].includes(e.key.toLowerCase())
+      ) {
+        e.preventDefault();
+        e.stopPropagation();
+        setIsBlackedOut(true);
+        window.setTimeout(() => setIsBlackedOut(false), 3000);
+      }
+    };
+
+    const handleContextMenu = (e: MouseEvent) => e.preventDefault();
+    const handleCopy = (e: ClipboardEvent) => {
+      e.preventDefault();
+      setIsBlackedOut(true);
+      window.setTimeout(() => setIsBlackedOut(false), 2000);
+    };
+
+    window.addEventListener('visibilitychange', handleVisibilityChange);
+    window.addEventListener('blur', handleBlur);
+    window.addEventListener('focus', handleFocus);
+    window.addEventListener('keydown', handleKeyDown, true);
+    window.addEventListener('contextmenu', handleContextMenu);
+    window.addEventListener('copy', handleCopy);
+    window.addEventListener('cut', handleCopy);
+
     return () => {
-      window.removeEventListener('blur', onBlur);
-      window.removeEventListener('focus', onFocus);
-      window.removeEventListener('keydown', onKeyDown, true);
-      window.removeEventListener('contextmenu', onContext);
-      window.removeEventListener('copy', onCopy);
+      window.removeEventListener('visibilitychange', handleVisibilityChange);
+      window.removeEventListener('blur', handleBlur);
+      window.removeEventListener('focus', handleFocus);
+      window.removeEventListener('keydown', handleKeyDown, true);
+      window.removeEventListener('contextmenu', handleContextMenu);
+      window.removeEventListener('copy', handleCopy);
+      window.removeEventListener('cut', handleCopy);
     };
   }, [activeReaderBook]);
 
   if (!activeReaderBook) return null;
 
-  const isAmharic = effectiveLang === 'am';
+  // Read unlockTick so React recomputes lock states on expiry tick
+  const now = Date.now() + unlockTick * 0;
+  const isAmharic = activeLang === 'am';
+
   const currentChapter: Chapter | undefined = chapters[currentChapterIdx] || chapters[0];
-  const currentChapterNumber = currentChapter?.chapterNumber || currentChapterIdx + 1;
-
-  // Read unlockVersion so React refreshes lock checks immediately after unlocking
-  void unlockVersion;
-  const isUnlockedHere = isChapterUnlocked(activeReaderBook.id, currentChapterNumber, nowTs);
-  const currentExpiresAt = getChapterUnlockExpiresAt(
+  const activeChapterNum = currentChapter?.chapterNumber || currentChapterIdx + 1;
+  const isCurrentChapterUnlocked = isChapterUnlocked(activeReaderBook.id, activeChapterNum, now);
+  const requiredEvenNum = getRequiredUnlockChapterNumber(activeChapterNum);
+  const currentChapterRemainingMs = getChapterUnlockRemainingMs(
     activeReaderBook.id,
-    currentChapterNumber,
-    nowTs
+    activeChapterNum,
+    now
   );
-  const isLocked = currentChapter ? !isUnlockedHere : false;
-  const requiredEvenCh =
-    currentChapterNumber <= 1
-      ? 2
-      : currentChapterNumber % 2 === 0
-      ? currentChapterNumber
-      : currentChapterNumber - 1;
 
-  const chapterQuiz = currentChapter?.quiz || [];
+  // Special single-chapter Exam Prep rule:
+  // Tier 1 (first 20 questions) FREE, Tier 2 & Tier 3 (21–60) unlocked by 1 ad for 1 hour!
+  const chapterQuiz: QuizQuestion[] = currentChapter
+    ? quizzesByChapterId[currentChapter.id] || currentChapter.quiz || []
+    : [];
+  const isSingleChapterExamPrep =
+    activeReaderBook.materialType === 'exam_prep' && chapters.length === 1 && chapterQuiz.length > 20;
+  const examTiersUnlocked = isExamTiersUnlocked(activeReaderBook.id, now);
+  const examTiersRemainingMs = getExamTiersUnlockRemainingMs(activeReaderBook.id, now);
+
+  const isQuestionLocked = (q: QuizQuestion, indexInAll: number): boolean => {
+    if (!isSingleChapterExamPrep || examTiersUnlocked) return false;
+    if (q.tier) return q.tier !== 'Tier 1';
+    return indexInAll >= 20;
+  };
+
   const hasTiers = chapterQuiz.some((q) => Boolean(q.tier));
-  const displayedQuiz =
-    tierFilter === 'all' ? chapterQuiz : chapterQuiz.filter((q) => q.tier === tierFilter);
-  const answeredCount = Object.keys(userAnswers).length;
+  const rawDisplayedQuiz =
+    tierFilter === 'all'
+      ? chapterQuiz
+      : chapterQuiz.filter((q) => q.tier === tierFilter);
+
+  const unlockedDisplayedQuiz = rawDisplayedQuiz.filter((q) => {
+    const idxAll = chapterQuiz.indexOf(q);
+    return !isQuestionLocked(q, idxAll);
+  });
+  const lockedQuestionsCount = rawDisplayedQuiz.length - unlockedDisplayedQuiz.length;
+
+  const triggerAdUnlock = async (target: PendingUnlockTarget) => {
+    setAdNotice(null);
+
+    if (typeof navigator !== 'undefined' && !navigator.onLine) {
+      setAdNotice({
+        type: 'offline',
+        text:
+          activeLang === 'am'
+            ? 'ለመክፈት እባክዎ ኢንተርኔትዎን ያብሩ።'
+            : activeLang === 'om'
+            ? 'Banuuf maaloo interneetii bani.'
+            : 'Please turn on internet to unlock.',
+      });
+      return;
+    }
+
+    setIsUnlockingAd(true);
+    try {
+      const result = await attemptRewardedAd();
+      if (result.status === 'offline') {
+        setAdNotice({
+          type: 'offline',
+          text:
+            activeLang === 'am'
+              ? 'ለመክፈት እባክዎ ኢንተርኔትዎን ያብሩ።'
+              : activeLang === 'om'
+              ? 'Banuuf maaloo interneetii bani.'
+              : 'Please turn on internet to unlock.',
+        });
+        return;
+      }
+
+      if (result.status === 'unlocked') {
+        if (target.kind === 'chapter_pair') {
+          grantChapterPairUnlock(activeReaderBook.id, target.evenChapterNumber);
+          setAdNotice({
+            type: 'unlocked',
+            text:
+              activeLang === 'am'
+                ? `ምዕራፍ ${target.evenChapterNumber} እና ${target.evenChapterNumber + 1} ለ1 ሰዓት ተከፍተዋል!`
+                : activeLang === 'om'
+                ? `Boqonnaan ${target.evenChapterNumber} fi ${target.evenChapterNumber + 1} sa’aatii 1f banamaniiru!`
+                : `Unlocked Chapters ${target.evenChapterNumber} & ${target.evenChapterNumber + 1} for 1 hour!`,
+          });
+        } else {
+          grantExamTiersUnlock(activeReaderBook.id);
+          setAdNotice({
+            type: 'unlocked',
+            text:
+              activeLang === 'am'
+                ? 'Tier 2 እና Tier 3 ጥያቄዎች ለ1 ሰዓት ተከፍተዋል!'
+                : activeLang === 'om'
+                ? 'Gaaffileen Tier 2 fi Tier 3 sa’aatii 1f banamaniiru!'
+                : 'Unlocked Tier 2 & Tier 3 (Questions 21–60) for 1 hour!',
+          });
+        }
+        setUnlockTick((t) => t + 1);
+        return;
+      }
+
+      // Online fallback: 3-second promo countdown
+      setFallbackCountdown(3);
+      setFallbackModalTarget(target);
+    } finally {
+      setIsUnlockingAd(false);
+    }
+  };
 
   const handleSelectChapter = (idx: number) => {
     setCurrentChapterIdx(idx);
     setUserAnswers({});
     setTierFilter('all');
-    setOfflineUnlockError(false);
-    setFallbackCountdown(null);
     setIsTocOpen(false);
+    setAdNotice(null);
     mainScrollRef.current?.scrollTo({ top: 0, behavior: 'smooth' });
-  };
-
-  const handleWatchAdToUnlock = async () => {
-    if (isUnlocking) return;
-    setOfflineUnlockError(false);
-    setFallbackCountdown(null);
-
-    if (typeof navigator !== 'undefined' && navigator.onLine === false) {
-      setOfflineUnlockError(true);
-      return;
-    }
-
-    setIsUnlocking(true);
-    try {
-      const result = await showRewardedAdForUnlock((secondsLeft) => {
-        setFallbackCountdown(secondsLeft);
-      });
-      if (result.unlocked) {
-        unlockChapterPair(activeReaderBook.id, currentChapterNumber);
-        setNowTs(Date.now());
-        setUnlockVersion((v) => v + 1);
-      } else if (result.reason === 'offline') {
-        setOfflineUnlockError(true);
-      }
-    } finally {
-      setIsUnlocking(false);
-      setFallbackCountdown(null);
-    }
   };
 
   const handleSelectOption = (questionId: number, selectedOption: 'A' | 'B' | 'C' | 'D') => {
@@ -262,6 +451,12 @@ export const BookReaderModal: React.FC = () => {
       (score, q) => (userAnswers[q.id] === q.correctAnswer ? score + 1 : score),
       0
     );
+
+  const answeredCount = Object.keys(userAnswers).length;
+
+  const handleZoomOut = () => setZoomPercent((prev) => Math.max(MIN_ZOOM, prev - ZOOM_STEP));
+  const handleZoomIn = () => setZoomPercent((prev) => Math.min(MAX_ZOOM, prev + ZOOM_STEP));
+  const handleResetZoom = () => setZoomPercent(DEFAULT_ZOOM);
 
   const themeStyles = {
     dark: {
@@ -278,9 +473,9 @@ export const BookReaderModal: React.FC = () => {
       controlBtn: 'text-slate-300 hover:text-white',
       zoomDock: 'bg-[#0e1422]/95 border-slate-800',
       zoomPill: 'bg-slate-800/90 border-slate-700 text-slate-100 shadow-sm',
-      zoomBtn: 'text-slate-200 hover:bg-slate-700 disabled:opacity-35',
+      zoomBtn: 'text-slate-200 hover:bg-slate-700 hover:text-white disabled:opacity-35',
       zoomBadge: 'text-slate-300 hover:bg-slate-700/80',
-      zoomBadgeActive: 'text-amber-400 bg-amber-500/15',
+      zoomBadgeActive: 'text-amber-400 bg-amber-500/15 hover:bg-amber-500/25',
       watermarkColor: '#cbd5e1',
       quizBanner: 'bg-slate-900 border-slate-800 text-slate-100',
       quizCard: 'bg-slate-900/90 border-slate-800 text-slate-100',
@@ -289,8 +484,8 @@ export const BookReaderModal: React.FC = () => {
       optionBadge: 'bg-slate-700 text-slate-200',
       explanationBg: 'bg-slate-800/75 border-slate-700 text-slate-200',
       mutedText: 'text-slate-400',
-      chipActive: 'bg-indigo-600/25 border-indigo-500 text-indigo-300 font-bold',
-      chipIdle: 'bg-slate-800/60 border-slate-700/60 text-slate-400 hover:text-slate-200',
+      chipActive: 'bg-indigo-600/20 border-indigo-500 text-indigo-300 font-bold',
+      chipIdle: 'bg-slate-800/60 border-slate-700/60 text-slate-400 hover:bg-slate-800 hover:text-slate-200',
     },
     cream: {
       wrapper: 'bg-[#fbf0d9] text-[#3d2e1e]',
@@ -306,9 +501,9 @@ export const BookReaderModal: React.FC = () => {
       controlBtn: 'text-[#5a4228] hover:text-[#2b1f13]',
       zoomDock: 'bg-[#efe4cb]/95 border-[#e2d4bd]',
       zoomPill: 'bg-[#fbf0d9] border-[#d8c599] text-[#2b1f13] shadow-sm',
-      zoomBtn: 'text-[#3d2e1e] hover:bg-[#ebdcb9] disabled:opacity-35',
+      zoomBtn: 'text-[#3d2e1e] hover:bg-[#ebdcb9] hover:text-[#2b1f13] disabled:opacity-35',
       zoomBadge: 'text-[#5a4228] hover:bg-[#ebdcb9]',
-      zoomBadgeActive: 'text-[#8c6b3f] bg-[#ebdcb9]/90',
+      zoomBadgeActive: 'text-[#8c6b3f] bg-[#ebdcb9]/90 hover:bg-[#dfcfa7]',
       watermarkColor: '#5c4024',
       quizBanner: 'bg-[#f4e7ca] border-[#d8c599] text-[#2b1f13]',
       quizCard: 'bg-[#f7ebd2] border-[#dfd0ae] text-[#2b1f13]',
@@ -318,7 +513,7 @@ export const BookReaderModal: React.FC = () => {
       explanationBg: 'bg-[#efe1c2] border-[#cbb586] text-[#3d2e1e]',
       mutedText: 'text-[#6e5538]',
       chipActive: 'bg-[#8c6b3f] border-[#6e512c] text-white font-bold',
-      chipIdle: 'bg-[#ebdcb9]/70 border-[#d8c599] text-[#5a4228]',
+      chipIdle: 'bg-[#ebdcb9]/70 border-[#d8c599] text-[#5a4228] hover:bg-[#e2d0a5]',
     },
     light: {
       wrapper: 'bg-[#ffffff] text-slate-900',
@@ -334,9 +529,9 @@ export const BookReaderModal: React.FC = () => {
       controlBtn: 'text-slate-700 hover:text-black',
       zoomDock: 'bg-slate-100/95 border-slate-200',
       zoomPill: 'bg-white border-slate-300 text-slate-900 shadow-sm',
-      zoomBtn: 'text-slate-800 hover:bg-slate-100 disabled:opacity-35',
+      zoomBtn: 'text-slate-800 hover:bg-slate-100 hover:text-black disabled:opacity-35',
       zoomBadge: 'text-slate-700 hover:bg-slate-100',
-      zoomBadgeActive: 'text-indigo-600 bg-indigo-50',
+      zoomBadgeActive: 'text-indigo-600 bg-indigo-50 hover:bg-indigo-100',
       watermarkColor: '#334155',
       quizBanner: 'bg-slate-50 border-slate-200 text-slate-900',
       quizCard: 'bg-white border-slate-200 text-slate-900 shadow-sm',
@@ -346,81 +541,102 @@ export const BookReaderModal: React.FC = () => {
       explanationBg: 'bg-slate-50 border-slate-200 text-slate-800',
       mutedText: 'text-slate-500',
       chipActive: 'bg-indigo-600 border-indigo-600 text-white font-bold',
-      chipIdle: 'bg-white border-slate-200 text-slate-600',
+      chipIdle: 'bg-white border-slate-200 text-slate-600 hover:bg-slate-100',
     },
   }[readerTheme];
 
-  // Strict Anti-Piracy Watermark (~0.16 opacity across Dark, Coffee, and Light themes)
-  const watermarkPhrase = `መጻሕፍት ለተማሪ • @Books4Temari_Bot • ${telegramIdentity.watermarkLabel}`;
-  const chapterPrefix =
-    effectiveLang === 'en' ? 'Chapter' : effectiveLang === 'om' ? 'Boqonnaa' : 'ምዕራፍ';
-  const readingBody = getChapterContent(currentChapter, effectiveLang);
+  // Strict required watermark format:
+  // መጻሕፍት ለተማሪ • @Books4Temari_Bot • <Telegram user ID/username or Reader>
+  const watermarkIdentity =
+    profile.telegramUsername ||
+    (profile.telegramId ? `TG-${profile.telegramId}` : '') ||
+    (profile.name && profile.name !== 'Reader' ? profile.name : 'Reader');
+  const watermarkPhrase = `መጻሕፍት ለተማሪ • ${TELEGRAM_BOT_HANDLE} • ${watermarkIdentity}`;
+
+  const chapterPrefix = activeLang === 'en' ? 'Part' : activeLang === 'am' ? 'ክፍል' : 'Kutaa';
+  const readingBody = getChapterContent(currentChapter, effectiveContentLang);
 
   return (
     <div
       className={`fixed inset-0 z-50 flex flex-col ${themeStyles.wrapper} drm-protected transition-colors duration-200 select-none`}
     >
-      {/* Header */}
+      {/* Top Reader Navigation Bar */}
       <header
         className={`shrink-0 border-b px-3 sm:px-4 py-2.5 flex items-center justify-between gap-2 shadow-sm z-30 ${themeStyles.header}`}
       >
         <div className="flex items-center gap-2 min-w-0">
           <button
             type="button"
-            onClick={() => setIsTocOpen((prev) => !prev)}
+            onClick={() => setIsTocOpen(!isTocOpen)}
             className={`p-2 rounded-xl transition cursor-pointer border ${themeStyles.footerBtn}`}
-            title={isAmharic ? 'የምዕራፎች ማውጫ' : 'Table of Contents'}
+            title={
+              activeLang === 'en'
+                ? 'Table of Contents'
+                : activeLang === 'om'
+                ? 'Baafata Boqonnaalee'
+                : 'የምዕራፎች ማውጫ'
+            }
           >
             <Menu className="w-4 h-4" />
           </button>
           <div className="min-w-0">
             <div className={`text-[10px] sm:text-[11px] font-bold truncate ${themeStyles.chapterNum}`}>
-              MASTER GUIDE · {activeReaderBook.grade}ኛ · {getBookSubject(activeReaderBook, effectiveLang)}
+              {activeLang === 'am'
+                ? `${activeReaderBook.grade}ኛ ክፍል`
+                : activeLang === 'om'
+                ? `Kutaa ${activeReaderBook.grade}`
+                : `Grade ${activeReaderBook.grade}`}{' '}
+              ·{' '}
+              {activeLang === 'en'
+                ? activeReaderBook.subjectEn || activeReaderBook.subject
+                : activeReaderBook.subjectAm || activeReaderBook.subjectEn}
             </div>
             <h2
               className={`text-xs sm:text-sm font-extrabold truncate max-w-[140px] sm:max-w-xs md:max-w-md ${themeStyles.headerTitle}`}
             >
-              {getBookTitle(activeReaderBook, effectiveLang)}
+              {getBookTitle(activeReaderBook, activeLang)}
             </h2>
           </div>
         </div>
 
+        {/* Right Controls: 3-Language Switcher, 3 Themes, Close */}
         <div className="flex items-center gap-1.5 shrink-0">
-          {/* Language switcher strictly honoring availableLanguages */}
-          <div className={`flex items-center rounded-xl p-0.5 border ${themeStyles.controlsBg}`}>
+          <div
+            className={`flex items-center rounded-xl p-0.5 border ${themeStyles.controlsBg}`}
+            role="group"
+            aria-label="Reader Language"
+          >
             {(
               [
+                { code: 'en', short: 'EN', full: 'EN' },
                 { code: 'am', short: 'አማ', full: 'አማርኛ' },
-                { code: 'en', short: 'EN', full: 'English' },
                 { code: 'om', short: 'OM', full: 'Oromoo' },
               ] as const
-            )
-              .filter((item) => activeReaderBook.availableLanguages.includes(item.code))
-              .map((item) => (
-                <button
-                  key={item.code}
-                  type="button"
-                  onClick={() => setActiveLang(item.code)}
-                  className={`px-2 py-1 text-[11px] font-bold rounded-lg transition cursor-pointer whitespace-nowrap ${
-                    effectiveLang === item.code
-                      ? 'bg-indigo-600 text-white shadow-sm'
-                      : themeStyles.controlBtn
-                  }`}
-                  title={item.full}
-                >
-                  <span className="sm:hidden">{item.short}</span>
-                  <span className="hidden sm:inline">{item.full}</span>
-                </button>
-              ))}
+            ).map((item) => (
+              <button
+                key={item.code}
+                type="button"
+                onClick={() => setActiveLang(item.code)}
+                className={`px-2 py-1 text-[11px] font-bold rounded-lg transition cursor-pointer whitespace-nowrap ${
+                  activeLang === item.code
+                    ? 'bg-indigo-600 text-white shadow-sm'
+                    : themeStyles.controlBtn
+                }`}
+              >
+                <span className="sm:hidden">{item.short}</span>
+                <span className="hidden sm:inline">{item.full}</span>
+              </button>
+            ))}
           </div>
 
-          {/* Dark / Coffee / Light Theme Controls */}
           <div className={`flex items-center rounded-xl p-0.5 border ${themeStyles.controlsBg}`}>
             <button
               type="button"
               onClick={() => setReaderTheme('dark')}
-              className={`p-1.5 rounded-lg transition cursor-pointer ${
-                readerTheme === 'dark' ? 'bg-slate-700 text-amber-400 shadow-sm' : themeStyles.controlBtn
+              className={`p-1.5 sm:px-2 sm:py-1 rounded-lg text-xs font-bold transition cursor-pointer ${
+                readerTheme === 'dark'
+                  ? 'bg-slate-700 text-amber-400 shadow-sm'
+                  : themeStyles.controlBtn
               }`}
               title="Dark"
             >
@@ -429,19 +645,21 @@ export const BookReaderModal: React.FC = () => {
             <button
               type="button"
               onClick={() => setReaderTheme('cream')}
-              className={`p-1.5 rounded-lg transition cursor-pointer ${
-                readerTheme === 'cream' ? 'bg-[#d8c599] text-[#2b1f13] shadow-sm' : themeStyles.controlBtn
+              className={`p-1.5 sm:px-2 sm:py-1 rounded-lg text-xs font-bold transition cursor-pointer ${
+                readerTheme === 'cream'
+                  ? 'bg-[#d8c599] text-[#2b1f13] shadow-sm font-extrabold'
+                  : themeStyles.controlBtn
               }`}
-              title="Coffee"
+              title="Coffee / Sepia"
             >
               <Coffee className="w-3.5 h-3.5" />
             </button>
             <button
               type="button"
               onClick={() => setReaderTheme('light')}
-              className={`p-1.5 rounded-lg transition cursor-pointer ${
+              className={`p-1.5 sm:px-2 sm:py-1 rounded-lg text-xs font-bold transition cursor-pointer ${
                 readerTheme === 'light'
-                  ? 'bg-white text-slate-950 shadow-sm border border-slate-300'
+                  ? 'bg-white text-slate-950 shadow-sm border border-slate-300 font-extrabold'
                   : themeStyles.controlBtn
               }`}
               title="Light"
@@ -454,22 +672,24 @@ export const BookReaderModal: React.FC = () => {
             type="button"
             onClick={closeReader}
             className="p-1.5 rounded-xl bg-rose-600/10 hover:bg-rose-600 hover:text-white text-rose-500 border border-rose-500/30 transition cursor-pointer"
-            title="Close"
+            title={activeLang === 'en' ? 'Close' : activeLang === 'om' ? 'Cufi' : 'ዝጋ'}
           >
             <X className="w-5 h-5" />
           </button>
         </div>
       </header>
 
-      {/* Chapter Strip */}
+      {/* Horizontal Chapter Selection Bar */}
       {chapters.length > 0 && (
         <div
           className={`shrink-0 border-b px-3 sm:px-4 py-2 flex items-center gap-2 overflow-x-auto no-scrollbar z-20 ${themeStyles.subBar}`}
         >
           {chapters.map((ch, idx) => {
-            const chNum = ch.chapterNumber || idx + 1;
-            const locked = !isChapterUnlocked(activeReaderBook.id, chNum, nowTs);
-            const qCount = ch.quiz?.length || 0;
+            const num = ch.chapterNumber || idx + 1;
+            const unlocked = isChapterUnlocked(activeReaderBook.id, num, now);
+            const remMs = num > 1 && unlocked ? getChapterUnlockRemainingMs(activeReaderBook.id, num, now) : 0;
+            const qCount = quizzesByChapterId[ch.id]?.length || ch.quiz?.length || 0;
+
             return (
               <button
                 key={ch.id || idx}
@@ -479,12 +699,19 @@ export const BookReaderModal: React.FC = () => {
                   currentChapterIdx === idx ? themeStyles.chipActive : themeStyles.chipIdle
                 }`}
               >
-                {locked && <Lock className="w-3 h-3 text-amber-500 shrink-0" />}
+                {!unlocked && <Lock className="w-3 h-3 shrink-0 text-amber-500" />}
                 <span>
-                  {chapterPrefix} {chNum}: {getChapterTitle(ch, effectiveLang)}
+                  {chapterPrefix} {num}: {getChapterTitle(ch, effectiveContentLang)}
                 </span>
+                {remMs > 0 && (
+                  <span className="text-[10px] font-mono text-emerald-500 font-bold">
+                    {formatRemainingTime(remMs)}
+                  </span>
+                )}
                 {qCount > 0 && (
-                  <span className="opacity-75 font-mono tabular-nums text-[10px]">({qCount})</span>
+                  <span className="opacity-75 font-mono tabular-nums text-[10px]">
+                    ({qCount})
+                  </span>
                 )}
               </button>
             );
@@ -492,12 +719,16 @@ export const BookReaderModal: React.FC = () => {
         </div>
       )}
 
-      {/* TOC Drawer */}
+      {/* Chapter TOC Drawer */}
       {isTocOpen && (
         <div className="absolute top-14 left-0 bottom-0 w-72 sm:w-80 bg-slate-900 border-r border-slate-800 shadow-2xl z-40 p-4 overflow-y-auto text-slate-100">
           <div className="flex items-center justify-between pb-3 border-b border-slate-800 mb-3">
             <h3 className="font-bold text-xs uppercase tracking-wider text-slate-300">
-              {isAmharic ? 'የምዕራፎች ማውጫ' : 'Table of Contents'}
+              {activeLang === 'en'
+                ? 'Table of Contents'
+                : activeLang === 'om'
+                ? 'Baafata Boqonnaalee'
+                : 'የምዕራፎች ማውጫ'}
             </h3>
             <button
               type="button"
@@ -509,9 +740,11 @@ export const BookReaderModal: React.FC = () => {
           </div>
           <div className="space-y-1.5">
             {chapters.map((ch, idx) => {
-              const chNum = ch.chapterNumber || idx + 1;
-              const locked = !isChapterUnlocked(activeReaderBook.id, chNum, nowTs);
-              const exp = getChapterUnlockExpiresAt(activeReaderBook.id, chNum, nowTs);
+              const num = ch.chapterNumber || idx + 1;
+              const unlocked = isChapterUnlocked(activeReaderBook.id, num, now);
+              const remMs = num > 1 && unlocked ? getChapterUnlockRemainingMs(activeReaderBook.id, num, now) : 0;
+              const qCount = quizzesByChapterId[ch.id]?.length || ch.quiz?.length || 0;
+
               return (
                 <button
                   key={ch.id || idx}
@@ -524,24 +757,32 @@ export const BookReaderModal: React.FC = () => {
                   }`}
                 >
                   <span className="w-5 h-5 rounded-full bg-slate-800 flex items-center justify-center shrink-0 text-[10px] font-bold">
-                    {chNum}
+                    {num}
                   </span>
                   <div className="min-w-0 flex-1">
                     <div className="line-clamp-2 flex items-start justify-between gap-1.5">
-                      <span>{getChapterTitle(ch, effectiveLang)}</span>
-                      {locked && <Lock className="w-3.5 h-3.5 text-amber-400 shrink-0 mt-0.5" />}
-                    </div>
-                    <div className="text-[10px] mt-0.5 flex items-center gap-2 text-slate-400">
-                      {chNum === 1 ? (
-                        <span className="text-emerald-400 font-semibold">Free</span>
-                      ) : exp ? (
-                        <span className="text-sky-400 font-semibold">
-                          Unlocked · {formatRemainingMinutes(exp, nowTs)}
-                        </span>
-                      ) : (
-                        <span className="text-amber-400">Ad unlock (60m)</span>
+                      <span>{getChapterTitle(ch, effectiveContentLang)}</span>
+                      {!unlocked && (
+                        <Lock className="w-3.5 h-3.5 text-amber-400 shrink-0 mt-0.5" />
                       )}
-                      {ch.quiz && ch.quiz.length > 0 && <span>· {ch.quiz.length} Qs</span>}
+                    </div>
+                    <div className="flex items-center gap-2 mt-0.5 text-[10px]">
+                      {num === 1 && (
+                        <span className="text-emerald-400 font-semibold">
+                          {activeLang === 'am' ? 'ነፃ' : activeLang === 'om' ? 'Bilisa' : 'Free'}
+                        </span>
+                      )}
+                      {remMs > 0 && (
+                        <span className="text-amber-300 font-mono font-semibold inline-flex items-center gap-0.5">
+                          <Clock className="w-2.5 h-2.5" />
+                          {formatRemainingTime(remMs)}
+                        </span>
+                      )}
+                      {qCount > 0 && (
+                        <span className="text-indigo-300 font-medium">
+                          {qCount} {activeLang === 'am' ? 'ጥያቄ' : 'Qs'}
+                        </span>
+                      )}
                     </div>
                   </div>
                 </button>
@@ -551,32 +792,66 @@ export const BookReaderModal: React.FC = () => {
         </div>
       )}
 
-      {/* Anti-capture blackout notice */}
+      {/* 3-Second Online Promo Fallback Modal */}
+      {fallbackModalTarget && (
+        <div className="fixed inset-0 z-[60] bg-slate-950/85 backdrop-blur-md flex items-center justify-center p-4">
+          <div className="bg-slate-900 border border-amber-500/40 rounded-3xl p-6 max-w-sm w-full text-center space-y-4 shadow-2xl">
+            <div className="w-14 h-14 rounded-2xl bg-amber-500/15 border border-amber-500/40 text-amber-400 flex items-center justify-center mx-auto font-black text-2xl tabular-nums">
+              {fallbackCountdown}
+            </div>
+            <div className="space-y-1.5">
+              <h3 className="text-base font-black text-white">
+                {activeLang === 'am'
+                  ? 'መጻሕፍት ለተማሪ • ነፃ ትምህርት'
+                  : activeLang === 'om'
+                  ? 'Books4Temari • Barnoota Bilisaa'
+                  : 'Sponsored Break • Books4Temari'}
+              </h3>
+              <p className="text-xs text-slate-300 leading-relaxed">
+                {activeLang === 'am'
+                  ? `ለአዳዲስ መጻሕፍትና ፈተናዎች ${TELEGRAM_CHANNEL_HANDLE} እና ${TELEGRAM_BOT_HANDLE} ይቀላቀሉ።`
+                  : activeLang === 'om'
+                  ? `Kitaabota fi qormaata haaraaf ${TELEGRAM_CHANNEL_HANDLE} fi ${TELEGRAM_BOT_HANDLE} hordofi.`
+                  : `Join ${TELEGRAM_CHANNEL_HANDLE} & ${TELEGRAM_BOT_HANDLE} for daily Grade 6–12 study guides.`}
+              </p>
+            </div>
+            <div className="text-[11px] font-bold text-emerald-400">
+              {activeLang === 'am'
+                ? `በ ${fallbackCountdown} ሰከንድ ውስጥ ይከፈታል...`
+                : activeLang === 'om'
+                ? `Sekondii ${fallbackCountdown} keessatti banama...`
+                : `Unlocking for 1 hour in ${fallbackCountdown}s...`}
+            </div>
+          </div>
+        </div>
+      )}
+
+      {/* Anti-Screenshot Instant Blackout Overlay */}
       {isBlackedOut && (
-        <div className="fixed inset-0 z-50 bg-black/90 backdrop-blur-2xl flex items-center justify-center p-6 text-center">
-          <div className="bg-rose-950/90 border-2 border-rose-500 rounded-3xl p-6 max-w-sm w-full space-y-3">
-            <ShieldAlert className="w-8 h-8 text-rose-400 mx-auto" />
-            <h3 className="text-sm sm:text-base font-black text-white">
+        <div className="fixed inset-0 z-50 bg-black/90 backdrop-blur-2xl flex flex-col items-center justify-center p-6 text-center select-none">
+          <div className="bg-rose-950/90 border-2 border-rose-500 rounded-3xl p-6 sm:p-8 max-w-md w-full shadow-2xl space-y-4">
+            <div className="w-16 h-16 rounded-2xl bg-rose-500/20 text-rose-400 border border-rose-500/40 flex items-center justify-center mx-auto animate-pulse">
+              <ShieldAlert className="w-8 h-8" />
+            </div>
+            <h2 className="text-base sm:text-lg font-black text-white leading-snug">
               {isAmharic
-                ? '⚠️ ስክሪን ሻት አልተፈቀደም!'
-                : '⚠️ Protected Reading View'}
-            </h3>
-            <p className="text-xs text-rose-200/80">
-              {isAmharic
-                ? 'ይህ መጽሐፍ በመጻሕፍት ለተማሪ (@Books4Temari_Bot) ጥበቃ ስር ነው።'
-                : 'Content is watermarked for @Books4Temari_Bot readers.'}
+                ? '⚠️ ስክሪን ሻት አልተፈቀደም! ይህ መጽሐፍ በዲጂታል የቅጂ መብት ጥበቃ የተጠበቀ ነው።'
+                : '⚠️ Screenshots are not permitted! This content is watermarked and protected.'}
+            </h2>
+            <p className="text-xs text-rose-200/80 leading-relaxed font-medium">
+              {watermarkPhrase}
             </p>
           </div>
         </div>
       )}
 
-      {/* Reader Body with Persistent 0.16 Opacity Anti-Piracy Watermark */}
+      {/* Reader Content Body with Strict Layered Watermark (~0.16 opacity) */}
       <main
         ref={mainScrollRef}
         className="relative flex-1 overflow-y-auto overflow-x-hidden px-4 py-6 sm:px-10 md:px-16 max-w-4xl mx-auto w-full"
       >
         <div
-          className="absolute inset-0 pointer-events-none select-none overflow-hidden z-0 flex flex-wrap content-start justify-around gap-y-28 gap-x-10 p-8"
+          className="absolute inset-0 pointer-events-none select-none overflow-hidden z-0 flex flex-wrap content-start justify-around gap-y-28 gap-x-12 p-8"
           style={{ opacity: 0.16 }}
           aria-hidden="true"
         >
@@ -595,129 +870,144 @@ export const BookReaderModal: React.FC = () => {
         </div>
 
         <div
-          className="relative z-10 space-y-8"
+          className="relative z-10 space-y-6"
           style={{
-            filter: isBlackedOut ? 'blur(50px)' : 'none',
+            filter: isBlackedOut ? 'blur(60px)' : 'none',
             transition: 'filter 0.15s ease-out',
           }}
         >
-          {isLoading ? (
+          {adNotice && (
+            <div
+              className={`rounded-2xl border px-4 py-3 text-xs font-bold flex items-center justify-between gap-2 ${
+                adNotice.type === 'offline'
+                  ? 'bg-rose-500/15 border-rose-500/40 text-rose-400'
+                  : adNotice.type === 'unlocked'
+                  ? 'bg-emerald-500/15 border-emerald-500/40 text-emerald-500'
+                  : themeStyles.quizBanner
+              }`}
+            >
+              <span className="flex items-center gap-2">
+                {adNotice.type === 'offline' ? (
+                  <WifiOff className="w-4 h-4 shrink-0" />
+                ) : (
+                  <CheckCircle2 className="w-4 h-4 shrink-0" />
+                )}
+                <span>{adNotice.text}</span>
+              </span>
+              <button
+                type="button"
+                onClick={() => setAdNotice(null)}
+                className="opacity-70 hover:opacity-100 cursor-pointer"
+              >
+                ✕
+              </button>
+            </div>
+          )}
+
+          {effectiveContentLang !== activeLang && chapters.length > 0 && (
+            <div className={`rounded-xl border px-3 py-2 text-[11px] font-semibold ${themeStyles.quizBanner}`}>
+              {activeLang === 'am'
+                ? `ይህ መጽሐፍ በ ${effectiveContentLang.toUpperCase()} ቋንቋ ቀርቧል።`
+                : activeLang === 'om'
+                ? `Kitaabni kun afaan ${effectiveContentLang.toUpperCase()} tiin dhiyaateera.`
+                : `Showing available edition in ${effectiveContentLang.toUpperCase()}.`}
+            </div>
+          )}
+
+          {isLoadingContent ? (
             <div className="flex flex-col items-center justify-center py-24 space-y-3">
               <Loader2 className="w-8 h-8 animate-spin text-amber-500" />
               <p className={`text-xs sm:text-sm font-semibold ${themeStyles.mutedText}`}>
-                {isAmharic ? 'መጽሐፉን በመጫን ላይ ነው...' : 'Loading chapters...'}
+                {activeLang === 'en'
+                  ? 'Loading book...'
+                  : activeLang === 'om'
+                  ? 'Kitaaba fe’aa jira...'
+                  : 'መጽሐፉን በመጫን ላይ...'}
               </p>
             </div>
-          ) : loadError ? (
+          ) : contentError ? (
             <div className="max-w-md mx-auto my-16 p-6 rounded-2xl border border-rose-500/40 bg-rose-500/10 text-center space-y-3">
-              <p className="text-xs sm:text-sm font-bold text-rose-400">{loadError}</p>
+              <p className="text-xs sm:text-sm font-bold text-rose-400">{contentError}</p>
               <button
                 type="button"
-                onClick={() => setReloadTick((t) => t + 1)}
-                className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs cursor-pointer"
+                onClick={() => setReloadTrigger((c) => c + 1)}
+                className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs cursor-pointer transition"
               >
                 <RotateCcw className="w-3.5 h-3.5" />
-                <span>{isAmharic ? 'እንደገና ሞክር' : 'Retry'}</span>
+                <span>
+                  {activeLang === 'en'
+                    ? 'Retry'
+                    : activeLang === 'om'
+                    ? 'Irra Deebi’i'
+                    : 'እንደገና ሞክር'}
+                </span>
               </button>
             </div>
-          ) : isLocked ? (
+          ) : !isCurrentChapterUnlocked && requiredEvenNum !== null ? (
             <div className="max-w-lg mx-auto my-8 sm:my-12">
               <div
                 className={`rounded-3xl border p-6 sm:p-8 shadow-xl text-center space-y-5 ${themeStyles.quizCard}`}
               >
                 <div className="w-14 h-14 rounded-2xl bg-amber-500/15 border border-amber-500/35 text-amber-500 flex items-center justify-center mx-auto">
-                  {offlineUnlockError ? (
-                    <WifiOff className="w-7 h-7 text-rose-400" />
-                  ) : (
-                    <Lock className="w-7 h-7" />
-                  )}
+                  <Lock className="w-7 h-7" />
                 </div>
 
                 <div className="space-y-2">
                   <div className={`text-xs font-bold uppercase tracking-wider ${themeStyles.chapterNum}`}>
-                    {chapterPrefix} {requiredEvenCh} & {requiredEvenCh + 1}
+                    {chapterPrefix} {requiredEvenNum} &amp; {requiredEvenNum + 1}
                   </div>
                   <h2 className={`text-lg sm:text-xl font-black leading-snug ${themeStyles.headerTitle}`}>
-                    {isAmharic
-                      ? `ምዕራፍ ${requiredEvenCh} እና ${requiredEvenCh + 1}ን በነፃ ይክፈቱ`
-                      : effectiveLang === 'om'
-                      ? `Boqonnaa ${requiredEvenCh} fi ${requiredEvenCh + 1} Bilisaan Bani`
-                      : `Unlock Chapters ${requiredEvenCh} & ${requiredEvenCh + 1} Free`}
+                    {activeLang === 'en'
+                      ? `Watch 1 Short Ad to Unlock ${chapterPrefix} ${requiredEvenNum} & ${requiredEvenNum + 1}`
+                      : activeLang === 'om'
+                      ? `Beeksisa Gabaabaa 1 Ilaaliitii ${chapterPrefix} ${requiredEvenNum} fi ${requiredEvenNum + 1} Bani`
+                      : `${chapterPrefix} ${requiredEvenNum} እና ${requiredEvenNum + 1}ን ለመክፈት 1 አጭር ማስታወቂያ ይመልከቱ`}
                   </h2>
                   <p className={`text-xs sm:text-sm leading-relaxed ${themeStyles.mutedText}`}>
-                    {offlineUnlockError
-                      ? 'ቀጣዩን ምዕራፍ ለመክፈት እባክዎ ኢንተርኔት ያብሩ / Please turn on internet to unlock'
-                      : isAmharic
-                      ? `1 አጭር ማስታወቂያ በማየት ምዕራፍ ${requiredEvenCh} እና ${requiredEvenCh + 1}ን ለ60 ደቂቃ ይክፈቱ።`
-                      : effectiveLang === 'om'
-                      ? `Beeksisa gabaabaa 1 ilaaluun Boqonnaa ${requiredEvenCh} fi ${requiredEvenCh + 1} daqiiqaa 60f bani.`
-                      : `Watch 1 short ad while online to unlock both Chapter ${requiredEvenCh} and Chapter ${requiredEvenCh + 1} for 60 minutes.`}
+                    {activeLang === 'en'
+                      ? `Unlocks both ${chapterPrefix} ${requiredEvenNum} and ${requiredEvenNum + 1} free for 1 full hour. Requires an active internet connection.`
+                      : activeLang === 'om'
+                      ? `${chapterPrefix} ${requiredEvenNum} fi ${requiredEvenNum + 1} sa’aatii 1 guutuuf bilisaan bana. Interneetii barbaada.`
+                      : `ሁለቱንም ምዕራፎች ለ1 ሰዓት ሙሉ በነፃ ይከፍታል። ኢንተርኔት ያስፈልጋል።`}
                   </p>
                 </div>
 
-                {isUnlocking && fallbackCountdown !== null && (
-                  <div className="p-3 rounded-xl bg-indigo-500/10 border border-indigo-500/30 space-y-1.5">
-                    <div className="text-xs font-bold text-indigo-400">
-                      {isAmharic
-                        ? `በመክፈት ላይ... ${fallbackCountdown} ሰከንድ`
-                        : `Unlocking in ${fallbackCountdown}s...`}
-                    </div>
-                    <div className="w-full h-1.5 bg-slate-800/60 rounded-full overflow-hidden">
-                      <div
-                        className="h-full bg-indigo-500 transition-all duration-1000"
-                        style={{ width: `${((3 - fallbackCountdown) / 3) * 100}%` }}
-                      />
-                    </div>
-                  </div>
-                )}
+                <button
+                  type="button"
+                  disabled={isUnlockingAd}
+                  onClick={() =>
+                    void triggerAdUnlock({
+                      kind: 'chapter_pair',
+                      evenChapterNumber: requiredEvenNum,
+                    })
+                  }
+                  className="w-full bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 disabled:opacity-60 text-slate-950 font-black py-3.5 px-4 rounded-2xl text-xs sm:text-sm shadow-lg transition cursor-pointer flex items-center justify-center gap-2 active:scale-95"
+                >
+                  {isUnlockingAd ? (
+                    <Loader2 className="w-4 h-4 animate-spin" />
+                  ) : (
+                    <PlayCircle className="w-5 h-5" />
+                  )}
+                  <span>
+                    {activeLang === 'en'
+                      ? `Watch Ad — Unlock for 1 Hour`
+                      : activeLang === 'om'
+                      ? `Beeksisa Ilaali — Sa’aatii 1f Bani`
+                      : `ማስታወቂያ ይመልከቱ — ለ1 ሰዓት ክፈት`}
+                  </span>
+                </button>
 
-                <div className="space-y-2.5">
-                  <button
-                    type="button"
-                    disabled={isUnlocking}
-                    onClick={() => void handleWatchAdToUnlock()}
-                    className="w-full bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 disabled:opacity-60 text-slate-950 font-black py-3.5 px-4 rounded-2xl text-xs sm:text-sm shadow-lg transition cursor-pointer flex items-center justify-center gap-2 active:scale-95"
-                  >
-                    {isUnlocking ? (
-                      <>
-                        <Loader2 className="w-4 h-4 animate-spin" />
-                        <span>
-                          {fallbackCountdown !== null
-                            ? `Unlocking (${fallbackCountdown}s)...`
-                            : 'Loading ad...'}
-                        </span>
-                      </>
-                    ) : offlineUnlockError ? (
-                      <>
-                        <RotateCcw className="w-4 h-4" />
-                        <span>
-                          {isAmharic ? 'እንደገና ሞክር (Retry)' : 'Retry'}
-                        </span>
-                      </>
-                    ) : (
-                      <>
-                        <PlayCircle className="w-4 h-4" />
-                        <span>
-                          {isAmharic
-                            ? `ማስታወቂያ ይመልከቱ — ምዕራፍ ${requiredEvenCh} እና ${requiredEvenCh + 1} ይክፈቱ`
-                            : effectiveLang === 'om'
-                            ? `Beeksisa Ilaali — Bani (Daq. 60)`
-                            : `Watch Short Ad to Unlock (60 min)`}
-                        </span>
-                      </>
-                    )}
-                  </button>
-
-                  <button
-                    type="button"
-                    onClick={() => handleSelectChapter(0)}
-                    className={`text-xs font-semibold underline underline-offset-4 cursor-pointer opacity-80 hover:opacity-100 ${themeStyles.mutedText}`}
-                  >
-                    {isAmharic
-                      ? '← ወደ ነፃው ምዕራፍ 1 ተመለስ'
-                      : '← Back to Free Chapter 1'}
-                  </button>
-                </div>
+                <button
+                  type="button"
+                  onClick={() => handleSelectChapter(0)}
+                  className={`text-xs font-semibold underline underline-offset-4 cursor-pointer opacity-80 hover:opacity-100 transition ${themeStyles.mutedText}`}
+                >
+                  {activeLang === 'en'
+                    ? '← Back to Free Chapter 1'
+                    : activeLang === 'om'
+                    ? '← Gara Boqonnaa 1 Bilisaatti Deebi’i'
+                    : '← ወደ ነፃው ምዕራፍ 1 ተመለስ'}
+                </button>
               </div>
             </div>
           ) : currentChapter ? (
@@ -725,50 +1015,39 @@ export const BookReaderModal: React.FC = () => {
               style={{ fontSize: `${(16 * zoomPercent) / 100}px` }}
               className="space-y-8 min-w-0 break-words transition-[font-size] duration-150"
             >
-              {/* Small free/unlock status bar */}
-              <div
-                className={`rounded-2xl border px-3.5 py-2 flex items-center justify-between gap-2 text-xs ${themeStyles.quizBanner}`}
-              >
-                <span className="font-bold flex items-center gap-1.5">
-                  {currentChapterNumber === 1 ? (
-                    isAmharic ? 'ነፃ ምዕራፍ 1' : 'Chapter 1 — Always Free'
-                  ) : currentExpiresAt ? (
-                    <>
-                      <Clock className="w-3.5 h-3.5 text-emerald-500" />
-                      <span>
-                        {isAmharic
-                          ? `ተከፍቷል — ቀሪ ${formatRemainingMinutes(currentExpiresAt, nowTs)}`
-                          : `Unlocked — ${formatRemainingMinutes(currentExpiresAt, nowTs)} remaining`}
-                      </span>
-                    </>
-                  ) : (
-                    'Unlocked'
-                  )}
-                </span>
-                <span className="text-[10px] font-black uppercase tracking-wider text-amber-500">
-                  MASTER GUIDE
-                </span>
-              </div>
+              {currentChapterRemainingMs > 0 && (
+                <div className={`rounded-2xl border px-4 py-2 flex items-center justify-between gap-2 text-xs ${themeStyles.quizBanner}`}>
+                  <span className="font-bold text-emerald-500 flex items-center gap-1.5">
+                    <Clock className="w-3.5 h-3.5" />
+                    <span>
+                      {activeLang === 'en'
+                        ? `Unlocked for ${formatRemainingTime(currentChapterRemainingMs)}`
+                        : activeLang === 'om'
+                        ? `Sa’aatii ${formatRemainingTime(currentChapterRemainingMs)} hafeera`
+                        : `ለ${formatRemainingTime(currentChapterRemainingMs)} ተከፍቷል`}
+                    </span>
+                  </span>
+                  <span className="text-[10px] font-mono opacity-75">
+                    {chapterPrefix} {requiredEvenNum} &amp; {(requiredEvenNum || 0) + 1}
+                  </span>
+                </div>
+              )}
 
-              <article className="space-y-6 text-[1em] leading-relaxed min-w-0">
+              <article className="space-y-6 text-[1em] leading-relaxed font-normal min-w-0">
                 <div
                   className={`pb-4 border-b flex flex-col sm:flex-row sm:items-end justify-between gap-3 ${themeStyles.chapterTitle}`}
                 >
                   <div className="min-w-0">
                     <span className={`text-[0.75em] font-bold uppercase tracking-widest ${themeStyles.chapterNum}`}>
-                      {chapterPrefix} {currentChapterNumber}
+                      {chapterPrefix} {activeChapterNum}
                     </span>
                     <h1 className={`text-[1.4em] sm:text-[1.75em] font-black mt-1 leading-tight break-words ${themeStyles.headerTitle}`}>
-                      {getChapterTitle(currentChapter, effectiveLang)}
+                      {getChapterTitle(currentChapter, effectiveContentLang)}
                     </h1>
                     {currentChapter.readingMinutes && (
                       <div className={`text-[0.75em] mt-1 ${themeStyles.mutedText}`}>
                         {currentChapter.readingMinutes}{' '}
-                        {effectiveLang === 'en'
-                          ? 'min read'
-                          : effectiveLang === 'om'
-                          ? 'daqiiqaa dubbisaa'
-                          : 'ደቂቃ ንባብ'}
+                        {activeLang === 'en' ? 'min read' : activeLang === 'om' ? 'daqiiqaa dubbisaa' : 'ደቂቃ ንባብ'}
                       </div>
                     )}
                   </div>
@@ -781,9 +1060,9 @@ export const BookReaderModal: React.FC = () => {
                     >
                       <Target className="w-[1.15em] h-[1.15em]" />
                       <span>
-                        {effectiveLang === 'en'
+                        {activeLang === 'en'
                           ? `Jump to Quiz (${chapterQuiz.length})`
-                          : effectiveLang === 'om'
+                          : activeLang === 'om'
                           ? `Gara Gaaffilee (${chapterQuiz.length})`
                           : `ወደ ፈተናው (${chapterQuiz.length})`}
                       </span>
@@ -798,37 +1077,42 @@ export const BookReaderModal: React.FC = () => {
                 )}
               </article>
 
-              {/* Interactive Quiz Bank (up to 60 questions, Tier filters, grading, explanations) */}
+              {/* Interactive Quiz Bank View */}
               {chapterQuiz.length > 0 && (
                 <section ref={quizSectionRef} className="pt-6 border-t border-current/15 space-y-5 min-w-0">
                   <div
-                    className={`p-4 sm:p-5 rounded-2xl border flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-sm ${themeStyles.quizBanner}`}
+                    className={`p-4 sm:p-5 rounded-2xl border flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-sm min-w-0 ${themeStyles.quizBanner}`}
                   >
-                    <div>
-                      <h3 className="text-[1.05em] sm:text-[1.15em] font-extrabold flex items-center gap-2">
+                    <div className="min-w-0">
+                      <h3 className="text-[1.05em] sm:text-[1.15em] font-extrabold flex items-center gap-2 break-words">
                         <Target className="w-[1.2em] h-[1.2em] text-indigo-500 shrink-0" />
                         <span>
-                          {effectiveLang === 'en'
+                          {activeLang === 'en'
                             ? 'Master Exam Bank'
-                            : effectiveLang === 'om'
+                            : activeLang === 'om'
                             ? 'Baankii Gaaffilee Qormaataa'
                             : 'የፈተና ጥያቄዎች ባንክ'}
                         </span>
                       </h3>
                       <p className={`text-[0.75em] mt-0.5 tabular-nums ${themeStyles.mutedText}`}>
                         {answeredCount} / {chapterQuiz.length}{' '}
-                        {effectiveLang === 'en'
+                        {activeLang === 'en'
                           ? 'answered'
-                          : effectiveLang === 'om'
+                          : activeLang === 'om'
                           ? 'deebi’amaniiru'
                           : 'ተመልሰዋል'}
+                        {isSingleChapterExamPrep && examTiersUnlocked && examTiersRemainingMs > 0 && (
+                          <span className="ml-2 text-emerald-500 font-bold">
+                            · Tier 2/3 ({formatRemainingTime(examTiersRemainingMs)})
+                          </span>
+                        )}
                       </p>
                     </div>
 
-                    <div className="flex items-center gap-2.5 self-start sm:self-auto">
+                    <div className="flex items-center gap-2.5 self-start sm:self-auto shrink-0">
                       <div className={`px-3.5 py-1.5 rounded-xl border text-center ${themeStyles.controlsBg}`}>
                         <span className={`text-[0.65em] block font-semibold uppercase tracking-wider ${themeStyles.mutedText}`}>
-                          {effectiveLang === 'en' ? 'Score' : effectiveLang === 'om' ? 'Qabxii' : 'ውጤት'}
+                          {activeLang === 'en' ? 'Score' : activeLang === 'om' ? 'Qabxii' : 'ውጤት'}
                         </span>
                         <span className="text-[0.9em] font-black text-emerald-500 font-mono tabular-nums">
                           {getScore()} / {chapterQuiz.length}
@@ -840,16 +1124,15 @@ export const BookReaderModal: React.FC = () => {
                           type="button"
                           onClick={() => setUserAnswers({})}
                           className={`p-2.5 rounded-xl border text-[0.75em] font-bold transition cursor-pointer flex items-center gap-1 ${themeStyles.footerBtn}`}
+                          title="Reset Quiz"
                         >
                           <RotateCcw className="w-[1.1em] h-[1.1em]" />
-                          <span className="hidden sm:inline">
-                            {isAmharic ? 'እንደገና' : 'Reset'}
-                          </span>
                         </button>
                       )}
                     </div>
                   </div>
 
+                  {/* Tier Filter Chips */}
                   {hasTiers && (
                     <div className="flex items-center gap-1.5 overflow-x-auto pb-1 no-scrollbar">
                       {(['all', 'Tier 1', 'Tier 2', 'Tier 3'] as const).map((tier) => {
@@ -858,35 +1141,46 @@ export const BookReaderModal: React.FC = () => {
                             ? chapterQuiz.length
                             : chapterQuiz.filter((q) => q.tier === tier).length;
                         if (tier !== 'all' && count === 0) return null;
+                        const lockedTier =
+                          isSingleChapterExamPrep &&
+                          !examTiersUnlocked &&
+                          (tier === 'Tier 2' || tier === 'Tier 3');
                         return (
                           <button
                             key={tier}
                             type="button"
                             onClick={() => setTierFilter(tier)}
-                            className={`px-3 py-1.5 rounded-lg text-[0.75em] border transition cursor-pointer whitespace-nowrap ${
+                            className={`px-3 py-1.5 rounded-lg text-[0.75em] border transition cursor-pointer whitespace-nowrap inline-flex items-center gap-1 ${
                               tierFilter === tier ? themeStyles.chipActive : themeStyles.chipIdle
                             }`}
                           >
-                            {tier === 'all'
-                              ? isAmharic
-                                ? `ሁሉም (${count})`
-                                : `All (${count})`
-                              : `${tier} (${count})`}
+                            {lockedTier && <Lock className="w-3 h-3 text-amber-500" />}
+                            <span>
+                              {tier === 'all'
+                                ? activeLang === 'en'
+                                  ? `All (${count})`
+                                  : activeLang === 'om'
+                                  ? `Hunda (${count})`
+                                  : `ሁሉም (${count})`
+                                : `${tier} (${count})`}
+                            </span>
                           </button>
                         );
                       })}
                     </div>
                   )}
 
-                  <div className="space-y-4">
-                    {displayedQuiz.map((q, qIndex) => {
+                  {/* Unlocked Questions */}
+                  <div className="space-y-4 min-w-0">
+                    {unlockedDisplayedQuiz.map((q, qIndex) => {
                       const selected = userAnswers[q.id];
                       const isAnswered = selected !== undefined;
                       const isCorrect = selected === q.correctAnswer;
+
                       return (
                         <div
                           key={q.id ?? qIndex}
-                          className={`border rounded-2xl p-4 sm:p-5 space-y-3.5 ${themeStyles.quizCard}`}
+                          className={`border rounded-2xl p-4 sm:p-5 space-y-3.5 transition min-w-0 ${themeStyles.quizCard}`}
                         >
                           <div className="flex items-center justify-between gap-2 text-[0.75em]">
                             <span className="font-mono font-bold text-indigo-500 tabular-nums">
@@ -894,7 +1188,7 @@ export const BookReaderModal: React.FC = () => {
                             </span>
                             {q.tier && (
                               <span
-                                className={`font-bold ${
+                                className={`text-[0.9em] font-bold ${
                                   q.tier === 'Tier 1'
                                     ? 'text-emerald-500'
                                     : q.tier === 'Tier 2'
@@ -908,25 +1202,26 @@ export const BookReaderModal: React.FC = () => {
                           </div>
 
                           <p className="text-[0.95em] sm:text-[1.05em] font-bold leading-snug break-words">
-                            {getMultilingualText(q.question, effectiveLang)}
+                            {getMultilingualText(q.question, activeLang)}
                           </p>
 
-                          <div className="grid grid-cols-1 gap-2 pt-1">
+                          <div className="grid grid-cols-1 gap-2 pt-1 min-w-0">
                             {(['A', 'B', 'C', 'D'] as const).map((optKey) => {
-                              const optText = getMultilingualText(q.options[optKey], effectiveLang);
+                              const optText = getMultilingualText(q.options[optKey], activeLang);
                               const isThisChosen = selected === optKey;
                               const isThisCorrect = q.correctAnswer === optKey;
+
                               let btnStyle = themeStyles.optionDefault;
                               let badgeStyle = themeStyles.optionBadge;
 
                               if (isAnswered) {
                                 if (isThisCorrect) {
                                   btnStyle =
-                                    'bg-emerald-500/15 border-emerald-500 font-bold ring-1 ring-emerald-500';
+                                    'bg-emerald-500/15 border-emerald-500 text-emerald-600 dark:text-emerald-300 font-bold ring-1 ring-emerald-500';
                                   badgeStyle = 'bg-emerald-500 text-white';
                                 } else if (isThisChosen) {
                                   btnStyle =
-                                    'bg-rose-500/15 border-rose-500 font-bold ring-1 ring-rose-500';
+                                    'bg-rose-500/15 border-rose-500 text-rose-600 dark:text-rose-300 font-bold ring-1 ring-rose-500';
                                   badgeStyle = 'bg-rose-500 text-white';
                                 } else {
                                   btnStyle = themeStyles.optionDimmed;
@@ -939,7 +1234,7 @@ export const BookReaderModal: React.FC = () => {
                                   type="button"
                                   disabled={isAnswered}
                                   onClick={() => handleSelectOption(q.id, optKey)}
-                                  className={`w-full text-left p-3 rounded-xl border text-[0.85em] sm:text-[0.92em] flex items-start gap-2.5 transition ${
+                                  className={`w-full text-left p-3 rounded-xl border text-[0.85em] sm:text-[0.92em] flex items-start gap-2.5 sm:gap-3 transition min-w-0 ${
                                     !isAnswered ? 'cursor-pointer' : 'cursor-default'
                                   } ${btnStyle}`}
                                 >
@@ -964,32 +1259,32 @@ export const BookReaderModal: React.FC = () => {
 
                           {isAnswered && (
                             <div
-                              className={`mt-2 p-3.5 rounded-xl border text-[0.85em] sm:text-[0.9em] space-y-1.5 ${
+                              className={`mt-2 p-3.5 rounded-xl border text-[0.85em] sm:text-[0.9em] space-y-1.5 min-w-0 break-words ${
                                 isCorrect
                                   ? 'bg-emerald-500/10 border-emerald-500/40'
                                   : themeStyles.explanationBg
                               }`}
                             >
-                              <div className="font-bold flex items-center gap-1.5 text-emerald-500">
+                              <div className="font-bold flex items-center gap-1.5 text-[0.9em] text-emerald-500">
                                 <CheckCircle2 className="w-[1.15em] h-[1.15em] shrink-0" />
                                 <span>
-                                  {effectiveLang === 'en'
+                                  {activeLang === 'en'
                                     ? 'Correct Answer'
-                                    : effectiveLang === 'om'
+                                    : activeLang === 'om'
                                     ? 'Deebii Sirrii'
                                     : 'ትክክለኛ መልስ'}
                                   : {q.correctAnswer}
                                 </span>
                               </div>
-                              <p className="leading-relaxed break-words">
+                              <p className="leading-relaxed text-[0.95em] break-words">
                                 <strong className="font-bold">
-                                  {effectiveLang === 'en'
+                                  {activeLang === 'en'
                                     ? 'Explanation: '
-                                    : effectiveLang === 'om'
+                                    : activeLang === 'om'
                                     ? 'Ibsa: '
                                     : 'ማብራሪያ፦ '}
                                 </strong>
-                                {getMultilingualText(q.explanation, effectiveLang)}
+                                {getMultilingualText(q.explanation, activeLang)}
                               </p>
                             </div>
                           )}
@@ -997,29 +1292,71 @@ export const BookReaderModal: React.FC = () => {
                       );
                     })}
                   </div>
+
+                  {/* Single-Chapter Exam Prep Tier 2 & Tier 3 Ad Gate */}
+                  {isSingleChapterExamPrep && !examTiersUnlocked && lockedQuestionsCount > 0 && (
+                    <div
+                      className={`rounded-3xl border p-6 sm:p-8 text-center space-y-4 shadow-lg ${themeStyles.quizCard}`}
+                    >
+                      <div className="w-12 h-12 rounded-2xl bg-amber-500/15 border border-amber-500/35 text-amber-500 flex items-center justify-center mx-auto">
+                        <Lock className="w-6 h-6" />
+                      </div>
+                      <div className="space-y-1.5">
+                        <h4 className={`text-[1.1em] font-black ${themeStyles.headerTitle}`}>
+                          {activeLang === 'en'
+                            ? `Unlock Tier 2 & Tier 3 (${lockedQuestionsCount} More Questions)`
+                            : activeLang === 'om'
+                            ? `Tier 2 fi Tier 3 Bani (Gaaffilee ${lockedQuestionsCount})`
+                            : `Tier 2 እና Tier 3ን ይክፈቱ (${lockedQuestionsCount} ተጨማሪ ጥያቄዎች)`}
+                        </h4>
+                        <p className={`text-[0.8em] leading-relaxed ${themeStyles.mutedText}`}>
+                          {activeLang === 'en'
+                            ? 'Tier 1 (first 20 questions) is free. Watch 1 short ad to unlock questions 21–60 for 1 hour.'
+                            : activeLang === 'om'
+                            ? 'Tier 1 (gaaffilee 20 duraa) bilisa. Gaaffilee 21–60 sa’aatii 1f banuuf beeksisa 1 ilaali.'
+                            : 'Tier 1 (የመጀመሪያዎቹ 20 ጥያቄዎች) ነፃ ናቸው። ጥያቄ 21–60ን ለ1 ሰዓት ለመክፈት 1 አጭር ማስታወቂያ ይመልከቱ።'}
+                        </p>
+                      </div>
+                      <button
+                        type="button"
+                        disabled={isUnlockingAd}
+                        onClick={() => void triggerAdUnlock({ kind: 'exam_tiers' })}
+                        className="inline-flex items-center justify-center gap-2 bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 disabled:opacity-60 text-slate-950 font-black px-6 py-3 rounded-2xl text-[0.85em] shadow-md transition cursor-pointer active:scale-95"
+                      >
+                        {isUnlockingAd ? (
+                          <Loader2 className="w-4 h-4 animate-spin" />
+                        ) : (
+                          <PlayCircle className="w-5 h-5" />
+                        )}
+                        <span>
+                          {activeLang === 'en'
+                            ? 'Watch Ad — Unlock Tier 2 & 3 (1h)'
+                            : activeLang === 'om'
+                            ? 'Beeksisa Ilaali — Tier 2 & 3 Bani (1s)'
+                            : 'ማስታወቂያ ይመልከቱ — Tier 2 እና 3 ክፈት (1 ሰዓት)'}
+                        </span>
+                      </button>
+                    </div>
+                  )}
                 </section>
               )}
             </div>
-          ) : (
-            <div className="text-center py-20 opacity-50">
-              {isAmharic ? 'ምዕራፍ አልተገኘም' : 'No chapter available'}
-            </div>
-          )}
+          ) : null}
         </div>
       </main>
 
-      {/* A- | 100% | A+ Zoom Dock */}
+      {/* Compact Thumb-Friendly A- | 100% | A+ Zoom Bar */}
       <div
         className={`shrink-0 border-t px-3 py-1.5 flex items-center justify-center z-30 ${themeStyles.zoomDock}`}
       >
         <div
           className={`inline-flex items-center gap-0.5 rounded-full p-0.5 border ${themeStyles.zoomPill}`}
           role="group"
-          aria-label="Text zoom"
+          aria-label="Text zoom controls"
         >
           <button
             type="button"
-            onClick={() => setZoomPercent((z) => Math.max(MIN_ZOOM, z - ZOOM_STEP))}
+            onClick={handleZoomOut}
             disabled={zoomPercent <= MIN_ZOOM}
             className={`px-3 py-1 rounded-full text-xs font-black transition cursor-pointer disabled:cursor-not-allowed ${themeStyles.zoomBtn}`}
           >
@@ -1027,7 +1364,7 @@ export const BookReaderModal: React.FC = () => {
           </button>
           <button
             type="button"
-            onClick={() => setZoomPercent(DEFAULT_ZOOM)}
+            onClick={handleResetZoom}
             className={`px-2.5 py-1 rounded-full text-[11px] font-bold font-mono tabular-nums transition cursor-pointer min-w-[3.25rem] text-center ${
               zoomPercent === DEFAULT_ZOOM ? themeStyles.zoomBadge : themeStyles.zoomBadgeActive
             }`}
@@ -1036,7 +1373,7 @@ export const BookReaderModal: React.FC = () => {
           </button>
           <button
             type="button"
-            onClick={() => setZoomPercent((z) => Math.min(MAX_ZOOM, z + ZOOM_STEP))}
+            onClick={handleZoomIn}
             disabled={zoomPercent >= MAX_ZOOM}
             className={`px-3 py-1 rounded-full text-xs font-black transition cursor-pointer disabled:cursor-not-allowed ${themeStyles.zoomBtn}`}
           >
@@ -1045,7 +1382,7 @@ export const BookReaderModal: React.FC = () => {
         </div>
       </div>
 
-      {/* Footer Prev / Next */}
+      {/* Footer Prev / Next Chapter Navigation */}
       <footer
         className={`shrink-0 border-t px-4 py-2.5 flex items-center justify-between z-30 ${themeStyles.footer}`}
       >
@@ -1056,7 +1393,9 @@ export const BookReaderModal: React.FC = () => {
           className={`flex items-center gap-1 text-xs font-semibold px-3 py-1.5 rounded-xl border disabled:opacity-30 disabled:cursor-not-allowed transition cursor-pointer ${themeStyles.footerBtn}`}
         >
           <ChevronLeft className="w-4 h-4" />
-          <span>{isAmharic ? 'ቀዳሚ' : 'Previous'}</span>
+          <span>
+            {activeLang === 'en' ? 'Previous' : activeLang === 'om' ? 'Kan Duraa' : 'ቀዳሚ'}
+          </span>
         </button>
 
         <span className="text-xs font-bold opacity-75 font-mono tabular-nums">
@@ -1069,7 +1408,9 @@ export const BookReaderModal: React.FC = () => {
           onClick={() => handleSelectChapter(Math.min(chapters.length - 1, currentChapterIdx + 1))}
           className={`flex items-center gap-1 text-xs font-semibold px-3 py-1.5 rounded-xl border disabled:opacity-30 disabled:cursor-not-allowed transition cursor-pointer ${themeStyles.footerBtn}`}
         >
-          <span>{isAmharic ? 'ቀጣይ' : 'Next'}</span>
+          <span>
+            {activeLang === 'en' ? 'Next' : activeLang === 'om' ? 'Kan Itti Aanu' : 'ቀጣይ'}
+          </span>
           <ChevronRight className="w-4 h-4" />
         </button>
       </footer>

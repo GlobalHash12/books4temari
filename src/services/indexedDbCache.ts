@@ -1,30 +1,34 @@
-import { Book, Chapter, LanguageCode } from '../types';
+import { Book, Chapter, LanguageCode, QuizQuestion } from '../types';
 
-const DB_NAME = 'books4temari_cache';
-const DB_VERSION = 1;
-const STORE_CATALOG = 'catalog';
-const STORE_LANG_PACKS = 'book_lang_packs';
-const CATALOG_KEY = 'master_catalog_v1';
+const DB_NAME = 'books4temari_static_cache_v2';
+const DB_VERSION = 2;
+const STORE_META = 'catalog_meta';
+const STORE_LANG_CHAPTERS = 'book_lang_chapters';
+const STORE_QUIZZES = 'book_quizzes';
 
-export interface CachedLangPack {
-  key: string; // `${bookId}::${lang}`
+const CATALOG_KEY = 'catalog_v1';
+
+interface CachedCatalogRecord {
+  key: string;
+  books: Book[];
+  cachedAt: number;
+}
+
+interface CachedLangChaptersRecord {
+  key: string;
   bookId: string;
   lang: LanguageCode;
   chapters: Chapter[];
   cachedAt: number;
 }
 
-export interface CachedCatalogRecord {
-  key: string;
-  books: Book[];
+interface CachedQuizzesRecord {
+  bookId: string;
+  quizzes: Record<string, QuizQuestion[]>;
   cachedAt: number;
 }
 
-function buildLangPackKey(bookId: string, lang: LanguageCode): string {
-  return `${bookId}::${lang}`;
-}
-
-function openCacheDb(): Promise<IDBDatabase | null> {
+function openDatabase(): Promise<IDBDatabase | null> {
   return new Promise((resolve) => {
     try {
       if (typeof window === 'undefined' || !('indexedDB' in window)) {
@@ -32,15 +36,20 @@ function openCacheDb(): Promise<IDBDatabase | null> {
         return;
       }
       const req = window.indexedDB.open(DB_NAME, DB_VERSION);
+
       req.onupgradeneeded = () => {
         const db = req.result;
-        if (!db.objectStoreNames.contains(STORE_CATALOG)) {
-          db.createObjectStore(STORE_CATALOG, { keyPath: 'key' });
+        if (!db.objectStoreNames.contains(STORE_META)) {
+          db.createObjectStore(STORE_META, { keyPath: 'key' });
         }
-        if (!db.objectStoreNames.contains(STORE_LANG_PACKS)) {
-          db.createObjectStore(STORE_LANG_PACKS, { keyPath: 'key' });
+        if (!db.objectStoreNames.contains(STORE_LANG_CHAPTERS)) {
+          db.createObjectStore(STORE_LANG_CHAPTERS, { keyPath: 'key' });
+        }
+        if (!db.objectStoreNames.contains(STORE_QUIZZES)) {
+          db.createObjectStore(STORE_QUIZZES, { keyPath: 'bookId' });
         }
       };
+
       req.onsuccess = () => resolve(req.result);
       req.onerror = () => resolve(null);
       req.onblocked = () => resolve(null);
@@ -52,12 +61,12 @@ function openCacheDb(): Promise<IDBDatabase | null> {
 
 export async function getCachedCatalog(): Promise<CachedCatalogRecord | null> {
   try {
-    const db = await openCacheDb();
+    const db = await openDatabase();
     if (!db) return null;
-    return await new Promise((resolve) => {
+    return await new Promise<CachedCatalogRecord | null>((resolve) => {
       try {
-        const tx = db.transaction(STORE_CATALOG, 'readonly');
-        const req = tx.objectStore(STORE_CATALOG).get(CATALOG_KEY);
+        const tx = db.transaction(STORE_META, 'readonly');
+        const req = tx.objectStore(STORE_META).get(CATALOG_KEY);
         req.onsuccess = () => {
           const val = req.result as CachedCatalogRecord | undefined;
           resolve(val && Array.isArray(val.books) ? val : null);
@@ -74,12 +83,12 @@ export async function getCachedCatalog(): Promise<CachedCatalogRecord | null> {
 
 export async function setCachedCatalog(books: Book[]): Promise<void> {
   try {
-    const db = await openCacheDb();
+    const db = await openDatabase();
     if (!db) return;
     await new Promise<void>((resolve) => {
       try {
-        const tx = db.transaction(STORE_CATALOG, 'readwrite');
-        tx.objectStore(STORE_CATALOG).put({
+        const tx = db.transaction(STORE_META, 'readwrite');
+        tx.objectStore(STORE_META).put({
           key: CATALOG_KEY,
           books,
           cachedAt: Date.now(),
@@ -92,26 +101,26 @@ export async function setCachedCatalog(books: Book[]): Promise<void> {
       }
     });
   } catch {
-    // Ignore IndexedDB errors cleanly
+    // Non-fatal
   }
 }
 
-export async function getCachedBookLang(
+export async function getCachedBookLanguageChapters(
   bookId: string,
   lang: LanguageCode
-): Promise<CachedLangPack | null> {
+): Promise<Chapter[] | null> {
   if (!bookId) return null;
   try {
-    const db = await openCacheDb();
+    const db = await openDatabase();
     if (!db) return null;
-    const key = buildLangPackKey(bookId, lang);
-    return await new Promise((resolve) => {
+    const key = `${bookId}_${lang}`;
+    return await new Promise<Chapter[] | null>((resolve) => {
       try {
-        const tx = db.transaction(STORE_LANG_PACKS, 'readonly');
-        const req = tx.objectStore(STORE_LANG_PACKS).get(key);
+        const tx = db.transaction(STORE_LANG_CHAPTERS, 'readonly');
+        const req = tx.objectStore(STORE_LANG_CHAPTERS).get(key);
         req.onsuccess = () => {
-          const val = req.result as CachedLangPack | undefined;
-          resolve(val && Array.isArray(val.chapters) ? val : null);
+          const val = req.result as CachedLangChaptersRecord | undefined;
+          resolve(val && Array.isArray(val.chapters) ? val.chapters : null);
         };
         req.onerror = () => resolve(null);
       } catch {
@@ -123,27 +132,26 @@ export async function getCachedBookLang(
   }
 }
 
-export async function setCachedBookLang(
+export async function setCachedBookLanguageChapters(
   bookId: string,
   lang: LanguageCode,
   chapters: Chapter[]
 ): Promise<void> {
   if (!bookId) return;
   try {
-    const db = await openCacheDb();
+    const db = await openDatabase();
     if (!db) return;
-    const key = buildLangPackKey(bookId, lang);
+    const record: CachedLangChaptersRecord = {
+      key: `${bookId}_${lang}`,
+      bookId,
+      lang,
+      chapters,
+      cachedAt: Date.now(),
+    };
     await new Promise<void>((resolve) => {
       try {
-        const tx = db.transaction(STORE_LANG_PACKS, 'readwrite');
-        const record: CachedLangPack = {
-          key,
-          bookId,
-          lang,
-          chapters,
-          cachedAt: Date.now(),
-        };
-        tx.objectStore(STORE_LANG_PACKS).put(record);
+        const tx = db.transaction(STORE_LANG_CHAPTERS, 'readwrite');
+        tx.objectStore(STORE_LANG_CHAPTERS).put(record);
         tx.oncomplete = () => resolve();
         tx.onerror = () => resolve();
         tx.onabort = () => resolve();
@@ -152,48 +160,74 @@ export async function setCachedBookLang(
       }
     });
   } catch {
-    // Ignore IndexedDB errors cleanly
+    // Non-fatal
   }
 }
 
-export async function listCachedBookIds(): Promise<string[]> {
+export async function getCachedBookQuizzes(
+  bookId: string
+): Promise<Record<string, QuizQuestion[]> | null> {
+  if (!bookId) return null;
   try {
-    const db = await openCacheDb();
-    if (!db) return [];
-    return await new Promise((resolve) => {
+    const db = await openDatabase();
+    if (!db) return null;
+    return await new Promise<Record<string, QuizQuestion[]> | null>((resolve) => {
       try {
-        const tx = db.transaction(STORE_LANG_PACKS, 'readonly');
-        const req = tx.objectStore(STORE_LANG_PACKS).getAll();
+        const tx = db.transaction(STORE_QUIZZES, 'readonly');
+        const req = tx.objectStore(STORE_QUIZZES).get(bookId);
         req.onsuccess = () => {
-          const rows = (req.result as CachedLangPack[]) || [];
-          resolve(Array.from(new Set(rows.map((r) => r.bookId).filter(Boolean))));
+          const val = req.result as CachedQuizzesRecord | undefined;
+          resolve(val && val.quizzes && typeof val.quizzes === 'object' ? val.quizzes : null);
         };
-        req.onerror = () => resolve([]);
+        req.onerror = () => resolve(null);
       } catch {
-        resolve([]);
+        resolve(null);
       }
     });
   } catch {
-    return [];
+    return null;
   }
 }
 
-export async function clearBooks4TemariCache(): Promise<void> {
+export async function setCachedBookQuizzes(
+  bookId: string,
+  quizzes: Record<string, QuizQuestion[]>
+): Promise<void> {
+  if (!bookId) return;
   try {
-    if (typeof window === 'undefined' || !('indexedDB' in window)) return;
+    const db = await openDatabase();
+    if (!db) return;
+    const record: CachedQuizzesRecord = {
+      bookId,
+      quizzes,
+      cachedAt: Date.now(),
+    };
     await new Promise<void>((resolve) => {
       try {
-        const req = window.indexedDB.deleteDatabase(DB_NAME);
-        req.onsuccess = () => resolve();
-        req.onerror = () => resolve();
-        req.onblocked = () => resolve();
+        const tx = db.transaction(STORE_QUIZZES, 'readwrite');
+        tx.objectStore(STORE_QUIZZES).put(record);
+        tx.oncomplete = () => resolve();
+        tx.onerror = () => resolve();
+        tx.onabort = () => resolve();
       } catch {
         resolve();
       }
     });
   } catch {
-    // Ignore
+    // Non-fatal
   }
 }
 
-export const clearAllIndexedDbCache = clearBooks4TemariCache;
+export async function clearAllIndexedDbCache(): Promise<void> {
+  try {
+    if (typeof window === 'undefined' || !('indexedDB' in window)) return;
+    await new Promise<void>((resolve) => {
+      const req = window.indexedDB.deleteDatabase(DB_NAME);
+      req.onsuccess = () => resolve();
+      req.onerror = () => resolve();
+      req.onblocked = () => resolve();
+    });
+  } catch {
+    // Non-fatal
+  }
+}

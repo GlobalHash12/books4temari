@@ -1,3 +1,8 @@
+/**
+ * @license
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
 import React from 'react';
 import { AppProvider, useApp } from './context/AppContext';
 import { TelegramHeader } from './components/TelegramHeader';

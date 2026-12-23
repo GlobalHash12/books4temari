@@ -11,14 +11,16 @@ import {
   EXAM_SUBJECTS_GRADE_12_SOCIAL,
 } from '../data/curriculum';
 import {
-  Sparkles,
   BookOpen,
   Award,
   Search,
   Bookmark,
   BookmarkCheck,
-  Loader2,
+  Sparkles,
   RefreshCw,
+  FolderOpen,
+  Loader2,
+  Target,
 } from 'lucide-react';
 import {
   getBookChapterCount,
@@ -27,65 +29,83 @@ import {
   getBookTitle,
 } from '../utils/bookHelpers';
 import { BookCoverThumb } from './BookCoverThumb';
+import { safeGetItem, safeSetItem } from '../services/safeLocalStorage';
+
+const STORE_GRADE_KEY = 'ewket_store_grade';
+const STORE_STREAM_KEY = 'ewket_store_stream';
 
 export const StorefrontView: React.FC = () => {
   const {
     books,
     isLoadingCatalog,
+    catalogSource,
     reloadCatalog,
     openReader,
     language,
-    preferredGrade,
-    setPreferredGrade,
-    preferredStream,
-    setPreferredStream,
-    isBookmarked,
-    toggleBookmark,
+    isBookSaved,
+    toggleSavedBook,
   } = useApp();
 
   const isAmharic = language === 'am';
   const isOromoo = language === 'om';
 
   const [activeSection, setActiveSection] = useState<MaterialType>('textbook');
+
+  const [selectedGrade, setSelectedGradeState] = useState<GradeLevel>(() => {
+    const saved = Number(safeGetItem(STORE_GRADE_KEY));
+    return ([6, 7, 8, 9, 10, 11, 12].includes(saved) ? saved : 12) as GradeLevel;
+  });
+  const [selectedStream, setSelectedStreamState] = useState<AcademicStream>(() => {
+    return safeGetItem(STORE_STREAM_KEY) === 'social' ? 'social' : 'natural';
+  });
   const [selectedSubjectKey, setSelectedSubjectKey] = useState<string>('all');
+
+  const setSelectedGrade = (g: GradeLevel) => {
+    setSelectedGradeState(g);
+    safeSetItem(STORE_GRADE_KEY, String(g));
+  };
+
+  const setSelectedStream = (s: AcademicStream) => {
+    setSelectedStreamState(s);
+    safeSetItem(STORE_STREAM_KEY, s);
+  };
+
   const [selectedExamHub, setSelectedExamHub] = useState<ExamHub>('grade_12_entrance');
-  const [examGrade12Stream, setExamGrade12Stream] = useState<AcademicStream>(preferredStream);
+  const [examGrade12Stream, setExamGrade12Stream] = useState<AcademicStream>(() => {
+    return safeGetItem(STORE_STREAM_KEY) === 'social' ? 'social' : 'natural';
+  });
   const [selectedExamSubjectKey, setSelectedExamSubjectKey] = useState<string>('all');
+
   const [searchQuery, setSearchQuery] = useState('');
 
   const availableTextbookSubjects = getSubjectsForGradeAndStream(
-    preferredGrade,
-    preferredGrade === 11 || preferredGrade === 12 ? preferredStream : undefined
+    selectedGrade,
+    selectedGrade === 11 || selectedGrade === 12 ? selectedStream : undefined
   );
 
   const filteredBooks = books.filter((book) => {
     if (searchQuery.trim()) {
       const q = searchQuery.toLowerCase();
-      const haystack = [
-        book.titles.am,
-        book.titles.en,
-        book.titles.om,
-        book.subtitles.am,
-        book.subtitles.en,
-        book.subtitles.om,
-        book.subjectAm,
-        book.subjectEn,
-        book.subjectOm || '',
-        book.author,
-      ]
-        .join(' ')
-        .toLowerCase();
-      if (!haystack.includes(q)) return false;
+      const matchTitle = (
+        book.titleAm +
+        ' ' +
+        book.titleEn +
+        ' ' +
+        (book.titleOm || '') +
+        ' ' +
+        book.subtitleAm +
+        ' ' +
+        book.subtitleEn +
+        ' ' +
+        (book.subtitleOm || '')
+      ).toLowerCase();
+      if (!matchTitle.includes(q)) return false;
     }
 
     if (activeSection === 'textbook') {
       if (book.materialType !== 'textbook') return false;
-      if (book.grade !== preferredGrade) return false;
-      if (
-        (preferredGrade === 11 || preferredGrade === 12) &&
-        book.stream &&
-        book.stream !== preferredStream
-      ) {
+      if (book.grade !== selectedGrade) return false;
+      if ((selectedGrade === 11 || selectedGrade === 12) && book.stream && book.stream !== selectedStream) {
         return false;
       }
       if (selectedSubjectKey !== 'all' && book.subjectKey !== selectedSubjectKey) {
@@ -97,52 +117,64 @@ export const StorefrontView: React.FC = () => {
     if (book.materialType !== 'exam_prep') return false;
     if (selectedExamHub === 'grade_6_regional') {
       if (book.examHub !== 'grade_6_regional' && book.grade !== 6) return false;
+      if (selectedExamSubjectKey !== 'all' && book.subjectKey !== selectedExamSubjectKey) return false;
     } else if (selectedExamHub === 'grade_8_ministry') {
       if (book.examHub !== 'grade_8_ministry' && book.grade !== 8) return false;
+      if (selectedExamSubjectKey !== 'all' && book.subjectKey !== selectedExamSubjectKey) return false;
     } else {
       if (book.examHub !== 'grade_12_entrance' && book.grade !== 12) return false;
       if (book.stream && book.stream !== examGrade12Stream) return false;
-    }
-    if (selectedExamSubjectKey !== 'all' && book.subjectKey !== selectedExamSubjectKey) {
-      return false;
+      if (selectedExamSubjectKey !== 'all' && book.subjectKey !== selectedExamSubjectKey) return false;
     }
     return true;
   });
 
   return (
-    <div className="space-y-6">
-      {/* 100% Free Hero Banner */}
+    <div className="space-y-6 pb-10">
+      {/* Free Ad-Supported Hero Banner */}
       <div className="relative overflow-hidden rounded-2xl bg-gradient-to-r from-emerald-800 via-teal-800 to-slate-900 p-5 shadow-xl border border-emerald-500/30">
         <div className="absolute -right-8 -bottom-8 w-36 h-36 bg-amber-400/15 rounded-full blur-2xl pointer-events-none" />
-        <div className="relative z-10 space-y-2">
-          <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-950/70 border border-emerald-400/40 text-emerald-200 text-xs font-bold">
-            <Sparkles className="w-3.5 h-3.5 text-amber-300" />
-            <span>
+        <div className="relative z-10 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div className="space-y-1">
+            <div className="inline-flex items-center gap-1.5 text-amber-300 text-[11px] font-extrabold uppercase tracking-wider">
+              <Sparkles className="w-3.5 h-3.5" />
+              <span>
+                {isAmharic
+                  ? '100% ነፃ • በማስታወቂያ የሚደገፍ'
+                  : isOromoo
+                  ? '100% Bilisa • Beeksisaan Deeggarama'
+                  : '100% Free • Ad-Supported'}
+              </span>
+            </div>
+            <h2 className="text-lg sm:text-xl font-black text-white tracking-tight leading-snug">
               {isAmharic
-                ? '100% ነፃ የትምህርት ፖርታል'
+                ? 'ሁሉም የ6ኛ - 12ኛ ክፍል መማሪያዎች እና ፈተናዎች በነፃ!'
                 : isOromoo
-                ? '100% Bilisa — Barattoota Hundaaf'
-                : '100% Free For All Ethiopian Students'}
-            </span>
+                ? 'Kitaabota fi Qormaata Kutaa 6 - 12 Hunda Bilisaan!'
+                : 'Free Grade 6–12 Textbooks & National Exam Guides'}
+            </h2>
+            <p className="text-xs sm:text-sm text-emerald-100/90 max-w-2xl leading-relaxed">
+              {isAmharic
+                ? 'ምዕራፍ 1 ሁልጊዜ ነፃ ነው። ተጨማሪ ምዕራፎችን (እና 60 ጥያቄዎችን) አንድ አጭር ማስታወቂያ በማየት ለ1 ሰዓት ይክፈቱ።'
+                : isOromoo
+                ? 'Boqonnaan 1 yeroo hunda bilisa. Boqonnaalee itti aanan beeksisa gabaabaa 1 ilaaluun sa’aatii 1f bani.'
+                : 'Chapter 1 is always free. Watch one quick ad to unlock even & next chapters (or exam Tiers 2 & 3) for 1 hour.'}
+            </p>
           </div>
-          <h2 className="text-lg sm:text-xl font-black text-white tracking-tight leading-snug">
-            {isAmharic
-              ? 'ሁሉም የ6ኛ - 12ኛ ክፍል መማሪያዎች እና ፈተናዎች በነፃ!'
-              : isOromoo
-              ? 'Kitaabota Kutaa 6 - 12 fi Qormaata Biyyaalessaa Bilisaan!'
-              : 'All Grade 6–12 Master Guides & Exam Prep — Free Forever'}
-          </h2>
-          <p className="text-xs sm:text-sm text-emerald-100/85 max-w-xl leading-relaxed">
-            {isAmharic
-              ? 'ምዕራፍ 1 ሁልጊዜ በነፃ ክፍት ነው። ቀጣይ ምዕራፎችን አጭር ማስታወቂያ በማየት ለ1 ሰዓት ይክፈቱ።'
-              : isOromoo
-              ? 'Boqonnaan 1 yeroo hunda bilisa. Boqonnaalee itti aanan beeksisa gabaabaa ilaaluun sa’aatii 1f bani.'
-              : 'Chapter 1 is always free. Watch a short ad online to unlock pairs of upcoming chapters for 60 minutes — no payments or registration required.'}
-          </p>
+          {catalogSource === 'cache' && (
+            <button
+              type="button"
+              onClick={() => void reloadCatalog()}
+              className="self-start sm:self-center shrink-0 bg-emerald-950/60 hover:bg-emerald-950 text-emerald-200 border border-emerald-400/30 px-3 py-2 rounded-xl text-xs font-bold flex items-center gap-1.5 cursor-pointer transition"
+            >
+              <RefreshCw className="w-3.5 h-3.5" />
+              <span>{isAmharic ? 'አድስ' : isOromoo ? 'Haaromsi' : 'Refresh'}</span>
+            </button>
+          )}
         </div>
       </div>
 
-      {/* Top 2-Section Switcher: Textbooks vs Exam Prep */}
+      {/* Prominent 2-Section Switcher */}
       <div className="bg-slate-900 p-1.5 rounded-2xl border border-slate-800 shadow-inner grid grid-cols-2 gap-2">
         <button
           type="button"
@@ -159,9 +191,9 @@ export const StorefrontView: React.FC = () => {
           <BookOpen className="w-4 h-4" />
           <span>
             {isAmharic
-              ? 'የክፍል መማሪያ (Textbooks)'
+              ? 'የክፍል መማሪያ'
               : isOromoo
-              ? 'Kitaabota Barnootaa'
+              ? 'Kitaaba Barnootaa'
               : 'Student Textbooks'}
           </span>
         </button>
@@ -181,20 +213,24 @@ export const StorefrontView: React.FC = () => {
           <Award className="w-4 h-4" />
           <span>
             {isAmharic
-              ? 'ለፈተና ማዘጋጃ (Exam Prep)'
+              ? 'ለፈተና ማዘጋጃ'
               : isOromoo
-              ? 'Qophii Qormaataa'
-              : 'Exam Prep / Model Q&A'}
+              ? 'Qormaata Qophaa’inaa'
+              : 'Exam Prep'}
           </span>
         </button>
       </div>
 
-      {/* Filters */}
+      {/* Sub-Section Filters */}
       {activeSection === 'textbook' ? (
         <div className="space-y-3 bg-slate-900/60 p-4 rounded-2xl border border-slate-800/80">
           <div>
             <div className="text-[11px] font-semibold text-slate-400 uppercase tracking-wider mb-2">
-              {isAmharic ? 'ክፍል ይምረጡ (Grades 6 - 12)' : 'Select Grade Level (6 - 12)'}
+              {isAmharic
+                ? 'ክፍል ይምረጡ (Grades 6 - 12)'
+                : isOromoo
+                ? 'Kutaa Filadhu (6 - 12)'
+                : 'Select Grade Level (6 - 12)'}
             </div>
             <div className="grid grid-cols-4 sm:grid-cols-7 gap-2">
               {GRADES.map((g) => (
@@ -202,25 +238,29 @@ export const StorefrontView: React.FC = () => {
                   key={g.level}
                   type="button"
                   onClick={() => {
-                    setPreferredGrade(g.level as GradeLevel);
+                    setSelectedGrade(g.level);
                     setSelectedSubjectKey('all');
                   }}
                   className={`py-2 px-2 rounded-xl text-xs sm:text-sm font-bold transition text-center cursor-pointer border ${
-                    preferredGrade === g.level
+                    selectedGrade === g.level
                       ? 'bg-emerald-600 border-emerald-400 text-white shadow-md shadow-emerald-950'
                       : 'bg-slate-800/80 border-slate-700/60 text-slate-300 hover:bg-slate-700/60 hover:text-white'
                   }`}
                 >
-                  {isAmharic ? g.labelAm : g.labelEn}
+                  {isAmharic ? g.labelAm : isOromoo ? `Kutaa ${g.level}` : g.labelEn}
                 </button>
               ))}
             </div>
           </div>
 
-          {(preferredGrade === 11 || preferredGrade === 12) && (
+          {(selectedGrade === 11 || selectedGrade === 12) && (
             <div className="pt-2 border-t border-slate-800">
               <div className="text-[11px] font-semibold text-slate-400 uppercase tracking-wider mb-2">
-                {isAmharic ? 'የጥናት ዘርፍ (Academic Stream)' : 'Academic Stream'}
+                {isAmharic
+                  ? 'የጥናት ዘርፍ'
+                  : isOromoo
+                  ? 'Damee Barnootaa'
+                  : 'Academic Stream'}
               </div>
               <div className="grid grid-cols-2 gap-2">
                 {STREAMS.map((s) => (
@@ -228,16 +268,24 @@ export const StorefrontView: React.FC = () => {
                     key={s.key}
                     type="button"
                     onClick={() => {
-                      setPreferredStream(s.key);
+                      setSelectedStream(s.key);
                       setSelectedSubjectKey('all');
                     }}
                     className={`py-2 px-3 rounded-xl text-xs sm:text-sm font-semibold transition flex items-center justify-center gap-2 cursor-pointer border ${
-                      preferredStream === s.key
+                      selectedStream === s.key
                         ? 'bg-indigo-600 border-indigo-400 text-white shadow-md'
                         : 'bg-slate-800/80 border-slate-700 text-slate-300 hover:bg-slate-700'
                     }`}
                   >
-                    <span>{isAmharic ? s.labelAm : s.labelEn}</span>
+                    <span>
+                      {isAmharic
+                        ? s.labelAm
+                        : isOromoo
+                        ? s.key === 'natural'
+                          ? 'Saayinsii Uumamaa'
+                          : 'Saayinsii Hawaasaa'
+                        : s.labelEn}
+                    </span>
                   </button>
                 ))}
               </div>
@@ -246,7 +294,7 @@ export const StorefrontView: React.FC = () => {
 
           <div className="pt-2 border-t border-slate-800">
             <div className="text-[11px] font-semibold text-slate-400 uppercase tracking-wider mb-2">
-              {isAmharic ? 'የትምህርት አይነት' : 'Subject Filter'}
+              {isAmharic ? 'የትምህርት አይነት' : isOromoo ? 'Gosa Barnootaa' : 'Subject'}
             </div>
             <div className="flex items-center gap-1.5 overflow-x-auto pb-1 no-scrollbar">
               <button
@@ -258,7 +306,7 @@ export const StorefrontView: React.FC = () => {
                     : 'bg-slate-800 border-slate-700 text-slate-400 hover:text-slate-200'
                 }`}
               >
-                {isAmharic ? 'ሁሉም የትምህርት አይነቶች' : isOromoo ? 'Hunda' : 'All Subjects'}
+                {isAmharic ? 'ሁሉም' : isOromoo ? 'Hunda' : 'All Subjects'}
               </button>
               {availableTextbookSubjects.map((subj) => (
                 <button
@@ -294,77 +342,114 @@ export const StorefrontView: React.FC = () => {
               : 'Select Examination Hub'}
           </div>
           <div className="grid grid-cols-1 gap-2.5">
-            {(
-              [
-                {
-                  key: 'grade_6_regional' as ExamHub,
-                  num: '6',
-                  color: 'bg-sky-500/20 text-sky-400',
-                  title: isAmharic
+            <button
+              type="button"
+              onClick={() => {
+                setSelectedExamHub('grade_6_regional');
+                setSelectedExamSubjectKey('all');
+              }}
+              className={`p-3 rounded-xl border text-left transition cursor-pointer flex items-start gap-3 ${
+                selectedExamHub === 'grade_6_regional'
+                  ? 'bg-amber-500/15 border-amber-500 text-white shadow-md'
+                  : 'bg-slate-800/60 border-slate-700 text-slate-300 hover:bg-slate-800'
+              }`}
+            >
+              <div className="w-8 h-8 rounded-lg bg-sky-500/20 flex items-center justify-center text-sky-400 shrink-0 font-bold">
+                6
+              </div>
+              <div>
+                <div className="font-bold text-xs sm:text-sm text-slate-100">
+                  {isAmharic
                     ? 'የ6ኛ ክፍል ክልላዊ ፈተና'
                     : isOromoo
                     ? 'Qormaata Naannoo Kutaa 6ffaa'
-                    : 'Grade 6 Regional Exam',
-                  desc: isAmharic
-                    ? 'የመጀመሪያ ደረጃ ማጠቃለያ ሞዴል ፈተናዎች'
-                    : 'Primary School Leaving Model Exams & Past Papers',
-                },
-                {
-                  key: 'grade_8_ministry' as ExamHub,
-                  num: '8',
-                  color: 'bg-amber-500/20 text-amber-400',
-                  title: isAmharic
+                    : 'Grade 6 Regional Exam'}
+                </div>
+                <div className="text-[11px] text-slate-400">
+                  {isAmharic
+                    ? 'የመጀመሪያ ደረጃ ማጠቃለያ ሞዴል ፈተናዎች እና መልሶች'
+                    : isOromoo
+                    ? 'Qormaata Xumuraa Sadarkaa 1ffaa fi Deebii Isaa'
+                    : 'Primary school leaving model exams & explanations'}
+                </div>
+              </div>
+            </button>
+
+            <button
+              type="button"
+              onClick={() => {
+                setSelectedExamHub('grade_8_ministry');
+                setSelectedExamSubjectKey('all');
+              }}
+              className={`p-3 rounded-xl border text-left transition cursor-pointer flex items-start gap-3 ${
+                selectedExamHub === 'grade_8_ministry'
+                  ? 'bg-amber-500/15 border-amber-500 text-white shadow-md'
+                  : 'bg-slate-800/60 border-slate-700 text-slate-300 hover:bg-slate-800'
+              }`}
+            >
+              <div className="w-8 h-8 rounded-lg bg-amber-500/20 flex items-center justify-center text-amber-400 shrink-0 font-bold">
+                8
+              </div>
+              <div>
+                <div className="font-bold text-xs sm:text-sm text-slate-100">
+                  {isAmharic
                     ? 'የ8ኛ ክፍል ሚኒስትሪ ፈተና'
                     : isOromoo
                     ? 'Qormaata Ministeeraa Kutaa 8ffaa'
-                    : 'Grade 8 Regional Ministry',
-                  desc: isAmharic
+                    : 'Grade 8 Regional Ministry'}
+                </div>
+                <div className="text-[11px] text-slate-400">
+                  {isAmharic
                     ? 'የክልል ሚኒስትሪ ሞዴል ፈተናዎች እና አፈታት'
-                    : 'Regional standard models & step-by-step solutions',
-                },
-                {
-                  key: 'grade_12_entrance' as ExamHub,
-                  num: '12',
-                  color: 'bg-emerald-500/20 text-emerald-400',
-                  title: isAmharic
+                    : isOromoo
+                    ? 'Qormaata moodeelaa fi furmaata isaa'
+                    : 'Regional standard models & step-by-step solutions'}
+                </div>
+              </div>
+            </button>
+
+            <button
+              type="button"
+              onClick={() => {
+                setSelectedExamHub('grade_12_entrance');
+                setSelectedExamSubjectKey('all');
+              }}
+              className={`p-3 rounded-xl border text-left transition cursor-pointer flex items-start gap-3 ${
+                selectedExamHub === 'grade_12_entrance'
+                  ? 'bg-amber-500/15 border-amber-500 text-white shadow-md'
+                  : 'bg-slate-800/60 border-slate-700 text-slate-300 hover:bg-slate-800'
+              }`}
+            >
+              <div className="w-8 h-8 rounded-lg bg-emerald-500/20 flex items-center justify-center text-emerald-400 shrink-0 font-bold">
+                12
+              </div>
+              <div>
+                <div className="font-bold text-xs sm:text-sm text-slate-100">
+                  {isAmharic
                     ? 'የ12ኛ ክፍል ዩኒቨርሲቲ መግቢያ'
                     : isOromoo
-                    ? 'Qormaata Seensa Yuunivarsiitii Kutaa 12ffaa'
-                    : 'Grade 12 University Entrance',
-                  desc: isAmharic
-                    ? 'ብሔራዊ የዩኒቨርሲቲ መግቢያ ፈተናዎች'
-                    : 'National entrance exam papers & detailed explanations',
-                },
-              ]
-            ).map((hub) => (
-              <button
-                key={hub.key}
-                type="button"
-                onClick={() => {
-                  setSelectedExamHub(hub.key);
-                  setSelectedExamSubjectKey('all');
-                }}
-                className={`p-3 rounded-xl border text-left transition cursor-pointer flex items-start gap-3 ${
-                  selectedExamHub === hub.key
-                    ? 'bg-amber-500/15 border-amber-500 text-white shadow-md'
-                    : 'bg-slate-800/60 border-slate-700 text-slate-300 hover:bg-slate-800'
-                }`}
-              >
-                <div className={`w-8 h-8 rounded-lg flex items-center justify-center shrink-0 font-bold ${hub.color}`}>
-                  {hub.num}
+                    ? 'Qormaata Seensa Yunivarsiitii Kutaa 12ffaa'
+                    : 'Grade 12 University Entrance'}
                 </div>
-                <div>
-                  <div className="font-bold text-xs sm:text-sm text-slate-100">{hub.title}</div>
-                  <div className="text-[11px] text-slate-400">{hub.desc}</div>
+                <div className="text-[11px] text-slate-400">
+                  {isAmharic
+                    ? 'ብሔራዊ የዩኒቨርሲቲ መግቢያ ፈተናዎች (60 ጥያቄዎች)'
+                    : isOromoo
+                    ? 'Qormaata biyyoolessaa fi ibsa deebii (Gaaffilee 60)'
+                    : 'National entrance exam papers & 60-question Tier 1/2/3 banks'}
                 </div>
-              </button>
-            ))}
+              </div>
+            </button>
           </div>
 
           {selectedExamHub === 'grade_12_entrance' && (
             <div className="pt-2 border-t border-slate-800">
               <div className="text-[11px] font-semibold text-slate-400 uppercase tracking-wider mb-2">
-                {isAmharic ? 'የ12ኛ ክፍል ዘርፍ' : 'Grade 12 Stream'}
+                {isAmharic
+                  ? 'የ12ኛ ክፍል ዘርፍ'
+                  : isOromoo
+                  ? 'Damee Kutaa 12ffaa'
+                  : 'Grade 12 Stream'}
               </div>
               <div className="grid grid-cols-2 gap-2">
                 {STREAMS.map((s) => (
@@ -381,7 +466,15 @@ export const StorefrontView: React.FC = () => {
                         : 'bg-slate-800 border-slate-700 text-slate-300 hover:bg-slate-700'
                     }`}
                   >
-                    <span>{isAmharic ? s.labelAm : s.labelEn}</span>
+                    <span>
+                      {isAmharic
+                        ? s.labelAm
+                        : isOromoo
+                        ? s.key === 'natural'
+                          ? 'Saayinsii Uumamaa'
+                          : 'Saayinsii Hawaasaa'
+                        : s.labelEn}
+                    </span>
                   </button>
                 ))}
               </div>
@@ -390,7 +483,7 @@ export const StorefrontView: React.FC = () => {
 
           <div className="pt-2 border-t border-slate-800">
             <div className="text-[11px] font-semibold text-slate-400 uppercase tracking-wider mb-2">
-              {isAmharic ? 'የፈተና ወረቀቶች' : 'Exam Subjects'}
+              {isAmharic ? 'የፈተና ወረቀቶች' : isOromoo ? 'Waraqaa Qormaataa' : 'Exam Subjects'}
             </div>
             <div className="flex items-center gap-1.5 overflow-x-auto pb-1 no-scrollbar">
               {selectedExamHub === 'grade_6_regional'
@@ -457,7 +550,7 @@ export const StorefrontView: React.FC = () => {
               ? 'የመማሪያ መጽሐፍ ወይም ፈተና ይፈልጉ...'
               : isOromoo
               ? 'Kitaaba yookiin qormaata barbaadi...'
-              : 'Search master guides or exam papers...'
+              : 'Search textbooks or exam guides...'
           }
           className="w-full bg-slate-900 border border-slate-800 rounded-xl pl-10 pr-9 py-2.5 text-xs sm:text-sm text-slate-100 placeholder-slate-500 focus:outline-none focus:border-amber-500 transition"
         />
@@ -478,48 +571,72 @@ export const StorefrontView: React.FC = () => {
           <span className="text-xs font-bold text-slate-300">
             {isAmharic
               ? `የተገኙ መጻሕፍት (${filteredBooks.length})`
-              : `Available Master Guides (${filteredBooks.length})`}
+              : isOromoo
+              ? `Kitaabota Argaman (${filteredBooks.length})`
+              : `Available Guides (${filteredBooks.length})`}
           </span>
-          <span className="text-[11px] font-bold text-emerald-400">
-            {isAmharic ? '100% ነፃ' : isOromoo ? '100% Bilisa' : '100% Free'}
+          <span className="text-[11px] text-emerald-400 font-semibold">
+            {isAmharic ? 'ሁሉም ነፃ ንባብ' : isOromoo ? 'Dubbisa Bilisaa' : 'Free Access'}
           </span>
         </div>
 
-        {isLoadingCatalog ? (
-          <div className="text-center py-16 px-4 rounded-2xl bg-slate-900/50 border border-slate-800/80 space-y-2">
-            <Loader2 className="w-8 h-8 animate-spin text-amber-400 mx-auto" />
-            <p className="text-xs text-slate-400">
-              {isAmharic ? 'ካታሎግ በመጫን ላይ ነው...' : 'Loading catalog...'}
+        {isLoadingCatalog && books.length === 0 ? (
+          <div className="text-center py-14 rounded-2xl bg-slate-900/50 border border-slate-800 space-y-2.5">
+            <Loader2 className="w-8 h-8 text-amber-400 animate-spin mx-auto" />
+            <p className="text-xs text-slate-400 font-medium">
+              {isAmharic ? 'መጻሕፍት እየተጫኑ ነው...' : isOromoo ? 'Kitaabonni fe’amaa jiru...' : 'Loading catalog...'}
             </p>
           </div>
-        ) : filteredBooks.length === 0 ? (
-          <div className="text-center py-12 px-4 rounded-2xl bg-slate-900/50 border border-slate-800/80 space-y-3">
-            <BookOpen className="w-12 h-12 text-slate-600 mx-auto" />
-            <h3 className="text-base font-bold text-slate-200">
+        ) : books.length === 0 ? (
+          <div className="text-center py-14 px-5 rounded-2xl bg-slate-900/60 border border-slate-800 space-y-3">
+            <FolderOpen className="w-12 h-12 text-amber-400/70 mx-auto" />
+            <h3 className="text-base font-bold text-slate-100">
               {isAmharic
-                ? 'ለተመረጠው ክፍል መጽሐፍ አልተገኘም'
-                : 'No guides found for this selection'}
+                ? 'የመጻሕፍት ካታሎግ ገና አልተጫነም'
+                : isOromoo
+                ? 'Kuusaan kitaabotaa amma hin fe’amne'
+                : 'No static catalog found yet'}
             </h3>
-            <p className="text-xs text-slate-400 max-w-sm mx-auto">
+            <p className="text-xs text-slate-400 max-w-md mx-auto leading-relaxed">
               {isAmharic
-                ? 'እባክዎ የተመረጠውን ክፍል ወይም የትምህርት አይነት ይቀይሩ።'
-                : 'Try changing the grade, stream, or subject filter above.'}
+                ? 'ከአሮጌው መተግበሪያ የወረደውን public/books/ ፎልደር ወደዚህ ፕሮጀክት ውስጥ ሲያስቀምጡ ሁሉም መጻሕፍትና 60 ጥያቄዎች ወዲያውኑ ይታያሉ።'
+                : isOromoo
+                ? 'Fooldarii public/books/ jedhamu as keessatti yoo kaafte kitaabonni fi gaaffileen 60 hundi battalumatti mul’atu.'
+                : 'Copy your exported public/books/ folder (containing catalog.json, covers, language JSONs, and quizzes.json) into public/books/ and refresh to load the entire library.'}
             </p>
             <button
               type="button"
               onClick={() => void reloadCatalog()}
-              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-xs font-bold text-slate-200 cursor-pointer transition"
+              className="inline-flex items-center gap-1.5 bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold px-4 py-2 rounded-xl text-xs transition cursor-pointer"
             >
               <RefreshCw className="w-3.5 h-3.5" />
-              <span>{isAmharic ? 'እንደገና ጫን' : 'Refresh Catalog'}</span>
+              <span>{isAmharic ? 'እንደገና ሞክር' : isOromoo ? 'Irra Deebi’i' : 'Retry Loading'}</span>
             </button>
+          </div>
+        ) : filteredBooks.length === 0 ? (
+          <div className="text-center py-12 px-4 rounded-2xl bg-slate-900/50 border border-slate-800/80">
+            <BookOpen className="w-12 h-12 text-slate-600 mx-auto mb-3" />
+            <h3 className="text-base font-bold text-slate-200">
+              {isAmharic
+                ? 'ለተመረጠው ክፍል መጽሐፍ አልተገኘም'
+                : isOromoo
+                ? 'Filannoo kanaaf kitaabni hin argamne'
+                : 'No guides found for selected filter'}
+            </h3>
+            <p className="text-xs text-slate-400 mt-1 max-w-sm mx-auto">
+              {isAmharic
+                ? 'እባክዎ የተመረጠውን ክፍል ወይም የትምህርት አይነት ይቀይሩ።'
+                : isOromoo
+                ? 'Maaloo kutaa yookiin gosa barnootaa jijjiiri.'
+                : 'Please adjust your grade, stream, or subject selection.'}
+            </p>
           </div>
         ) : (
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             {filteredBooks.map((book) => {
               const quizCount = getBookQuizCount(book);
-              const chapterCount = getBookChapterCount(book);
-              const saved = isBookmarked(book.id);
+              const chaptersCount = getBookChapterCount(book);
+              const saved = isBookSaved(book.id);
 
               return (
                 <div
@@ -540,90 +657,103 @@ export const StorefrontView: React.FC = () => {
                   >
                     <BookCoverThumb book={book} language={language} />
 
-                    <div className="space-y-1.5 min-w-0 flex-1">
-                      <div className="flex items-center gap-1.5 flex-wrap">
-                        <span className="px-2 py-0.5 rounded-md bg-amber-500 text-slate-950 text-[10px] font-black tracking-wide uppercase">
-                          MASTER GUIDE
-                        </span>
-                        <span className="text-[11px] font-bold text-emerald-400">
-                          {isAmharic ? `${book.grade}ኛ ክፍል` : `Grade ${book.grade}`}
+                    <div className="space-y-1 min-w-0 flex-1">
+                      <div className="flex items-center gap-1.5 text-[11px] text-slate-400 flex-wrap">
+                        <span className="font-bold text-amber-400">
+                          {isAmharic ? `${book.grade}ኛ ክፍል` : isOromoo ? `Kutaa ${book.grade}` : `Grade ${book.grade}`}
                         </span>
                         {book.stream && (
-                          <span className="text-[11px] text-slate-400">
-                            · {book.stream === 'natural' ? (isAmharic ? 'ተፈጥሮ' : 'Natural') : (isAmharic ? 'ማኅበራዊ' : 'Social')}
-                          </span>
+                          <>
+                            <span aria-hidden="true">·</span>
+                            <span className="text-slate-300">
+                              {book.stream === 'natural'
+                                ? isAmharic
+                                  ? 'ተፈጥሮ ሳይንስ'
+                                  : isOromoo
+                                  ? 'Uumamaa'
+                                  : 'Natural'
+                                : isAmharic
+                                ? 'ማኅበራዊ'
+                                : isOromoo
+                                ? 'Hawaasaa'
+                                : 'Social'}
+                            </span>
+                          </>
+                        )}
+                        <span aria-hidden="true">·</span>
+                        <span>
+                          {chaptersCount}{' '}
+                          {isAmharic ? 'ምዕራፎች' : isOromoo ? 'boqonnaa' : 'ch.'}
+                        </span>
+                        {quizCount > 0 && (
+                          <>
+                            <span aria-hidden="true">·</span>
+                            <span className="text-indigo-400 font-semibold inline-flex items-center gap-0.5">
+                              <Target className="w-3 h-3" />
+                              {quizCount} {isAmharic ? 'ጥያቄ' : 'Qs'}
+                            </span>
+                          </>
                         )}
                       </div>
 
-                      <h3 className="font-extrabold text-sm text-slate-100 group-hover:text-amber-300 transition line-clamp-2 leading-snug">
+                      <h3 className="font-bold text-sm text-slate-100 group-hover:text-amber-300 transition line-clamp-2">
                         {getBookTitle(book, language)}
                       </h3>
-
                       {getBookSubtitle(book, language) && (
-                        <p className="text-[11px] text-slate-400 line-clamp-2">
+                        <p className="text-[11px] text-slate-400 line-clamp-2 font-normal">
                           {getBookSubtitle(book, language)}
                         </p>
                       )}
-
-                      <div className="text-[11px] text-slate-400 flex items-center gap-2 flex-wrap pt-0.5">
-                        <span>
-                          {chapterCount} {isAmharic ? 'ምዕራፎች' : 'chapters'}
-                        </span>
-                        {quizCount > 0 && (
-                          <span className="text-indigo-400 font-semibold">
-                            · {quizCount} {isAmharic ? 'ጥያቄዎች' : 'Qs'}
-                          </span>
-                        )}
-                        {book.examYear && (
-                          <span className="text-sky-400 font-semibold">· {book.examYear}</span>
-                        )}
+                      <div className="text-[11px] text-amber-300/90 font-semibold truncate pt-0.5">
+                        {book.author}
                       </div>
-
-                      <div className="text-[10px] text-slate-500 truncate">
-                        {book.author} · {book.edition}
+                      <div className="text-[10px] text-slate-500 flex items-center gap-1.5 truncate">
+                        <span>{book.curriculumEdition}</span>
+                        {book.availableLanguages.length > 0 && (
+                          <>
+                            <span>·</span>
+                            <span className="uppercase font-mono text-slate-400">
+                              {book.availableLanguages.join(' / ')}
+                            </span>
+                          </>
+                        )}
                       </div>
                     </div>
                   </div>
 
+                  {/* Clean Free Card Footer */}
                   <div className="pt-3 border-t border-slate-800 flex items-center justify-between gap-2">
                     <button
                       type="button"
-                      onClick={() => toggleBookmark(book.id)}
+                      onClick={() => toggleSavedBook(book.id)}
                       className={`px-3 py-2 rounded-xl text-xs font-bold border transition flex items-center gap-1.5 cursor-pointer active:scale-95 ${
                         saved
                           ? 'bg-emerald-500/15 border-emerald-500/40 text-emerald-300'
-                          : 'bg-slate-800 border-slate-700 text-slate-300 hover:text-white'
+                          : 'bg-slate-800/80 border-slate-700 text-slate-300 hover:text-white hover:bg-slate-800'
                       }`}
                     >
                       {saved ? (
-                        <BookmarkCheck className="w-3.5 h-3.5" />
+                        <>
+                          <BookmarkCheck className="w-3.5 h-3.5" />
+                          <span>{isAmharic ? 'ተቀምጧል' : isOromoo ? 'Qusatameera' : 'Saved'}</span>
+                        </>
                       ) : (
-                        <Bookmark className="w-3.5 h-3.5" />
+                        <>
+                          <Bookmark className="w-3.5 h-3.5" />
+                          <span>{isAmharic ? 'አስቀምጥ' : isOromoo ? 'Qusadhu' : 'Save'}</span>
+                        </>
                       )}
-                      <span>
-                        {saved
-                          ? isAmharic
-                            ? 'ተቀምጧል'
-                            : isOromoo
-                            ? 'Olkaa’ameera'
-                            : 'Saved'
-                          : isAmharic
-                          ? 'አስቀምጥ'
-                          : isOromoo
-                          ? 'Olkaa’i'
-                          : 'Save'}
-                      </span>
                     </button>
 
                     <button
                       type="button"
                       onClick={() => openReader(book)}
-                      className="bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold px-4 py-2 rounded-xl text-xs sm:text-sm shadow-md shadow-emerald-950/40 transition flex items-center gap-1.5 cursor-pointer active:scale-95"
+                      className="bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold px-4 py-2 rounded-xl text-xs sm:text-sm shadow-md transition flex items-center gap-1.5 cursor-pointer active:scale-95"
                     >
                       <BookOpen className="w-3.5 h-3.5" />
                       <span>
                         {isAmharic
-                          ? 'በነፃ ያንብቡ'
+                          ? 'በነፃ አንብብ'
                           : isOromoo
                           ? 'Bilisaan Dubbisi'
                           : 'Read Free'}

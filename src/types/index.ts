@@ -32,48 +32,68 @@ export type ExamHub = 'grade_6_regional' | 'grade_8_ministry' | 'grade_12_entran
 export interface Chapter {
   id: string;
   chapterNumber: number;
-  title: string | MultilingualText;
   titleAm?: string;
   titleEn?: string;
   titleOm?: string;
-  readingMinutes?: number;
+  title: MultilingualText | string;
   content: string | MultilingualText;
   quiz?: QuizQuestion[];
+  readingMinutes?: number;
+}
+
+export interface StaticCatalogBook {
+  id: string;
+  coverUrl?: string | null;
+  grade: GradeLevel;
+  stream?: AcademicStream | null;
+  subjectKey: string;
+  materialType: MaterialType;
+  titles?: Partial<MultilingualText>;
+  subtitles?: Partial<MultilingualText>;
+  author?: string;
+  edition?: string;
+  chaptersCount?: number;
+  quizCount?: number;
+  availableLanguages?: LanguageCode[];
 }
 
 export interface Book {
   id: string;
+  titleAm: string;
+  titleEn: string;
+  titleOm?: string;
+  title: MultilingualText;
+  subtitleAm: string;
+  subtitleEn: string;
+  subtitleOm?: string;
+  subtitle: MultilingualText;
   grade: GradeLevel;
-  stream?: AcademicStream | null;
-  subjectKey: string;
-  subjectEn: string;
-  subjectAm: string;
-  subjectOm?: string;
   materialType: MaterialType;
+  stream?: AcademicStream;
+  subjectKey: string;
+  subjectAm: string;
+  subjectEn: string;
+  subject?: string;
   examHub?: ExamHub;
-  examYear?: string | null;
-  author: string;
-  edition: string;
+  examYear?: string;
   coverUrl?: string;
+  coverImage?: string;
   accentColor: string;
-  availableLanguages: LanguageCode[];
-  titles: MultilingualText;
-  subtitles: MultilingualText;
+  author: string;
+  curriculumEdition: string;
+  edition?: string;
   chaptersCount: number;
   quizCount: number;
-  totalPages: number;
+  availableLanguages: LanguageCode[];
+  isSample?: boolean;
 }
 
-export interface CatalogPayload {
-  books: Book[];
-}
-
-export interface BookLanguagePayload {
-  chapters: Chapter[];
-}
-
-export interface ReaderPreferences {
+export interface ReaderProfile {
+  name: string;
   grade: GradeLevel;
   stream: AcademicStream;
-  bookmarkedBookIds: string[];
+  savedBookIds: string[];
+  recentBookIds: string[];
+  telegramUsername?: string;
+  telegramId?: number;
 }
