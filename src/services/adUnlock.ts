@@ -1,10 +1,10 @@
-import {
-  ADSGRAM_BLOCK_ID,
-  ensureMonetagLoaded,
-  MONETAG_ZONE_ID,
-  UNLOCK_DURATION_MS,
-} from '../config/adsConfig';
+import { UNLOCK_DURATION_MS } from '../config/adsConfig';
 import { safeGetItem, safeSetItem } from './safeLocalStorage';
+export {
+  attemptRewardedAd,
+  initMonetagInAppInterstitial,
+  type AdUnlockAttemptResult,
+} from './adService';
 
 const AD_UNLOCKS_STORAGE_KEY = 'books4temari_ad_unlocks_v1';
 
@@ -127,71 +127,4 @@ export function formatRemainingTime(ms: number): string {
   const totalMinutes = Math.max(1, Math.ceil(ms / 60000));
   if (totalMinutes >= 60) return '60m';
   return `${totalMinutes}m`;
-}
-
-export type AdUnlockAttemptResult =
-  | { status: 'unlocked'; provider: 'adsgram' | 'monetag' }
-  | { status: 'needs_fallback_timer' }
-  | { status: 'offline' };
-
-/**
- * Checks connectivity strictly first.
- * NEVER grants or triggers fallback offline!
- * When online:
- *  1. Attempts AdsGram if ADSGRAM_BLOCK_ID is configured & SDK is available.
- *  2. Attempts Monetag if MONETAG_ZONE_ID is configured & SDK loads.
- *  3. If both are unconfigured or fail while online, signals `needs_fallback_timer`
- *     so the UI can run the 3-second promo countdown fallback.
- */
-export async function attemptRewardedAd(): Promise<AdUnlockAttemptResult> {
-  if (typeof navigator !== 'undefined' && !navigator.onLine) {
-    return { status: 'offline' };
-  }
-
-  // 1. Try AdsGram
-  const adsgramId = ADSGRAM_BLOCK_ID.trim();
-  const adsgramSdk = typeof window !== 'undefined' ? (window as any).Adsgram : undefined;
-  if (adsgramId && adsgramSdk && typeof adsgramSdk.init === 'function') {
-    try {
-      const controller = adsgramSdk.init({ blockId: adsgramId });
-      if (controller && typeof controller.show === 'function') {
-        const res = await controller.show();
-        if (res?.done !== false) {
-          return { status: 'unlocked', provider: 'adsgram' };
-        }
-      }
-    } catch (err) {
-      console.info('AdsGram ad unavailable, checking next option:', err);
-    }
-  }
-
-  // Re-check online before trying next provider
-  if (typeof navigator !== 'undefined' && !navigator.onLine) {
-    return { status: 'offline' };
-  }
-
-  // 2. Try Monetag
-  const monetagZone = MONETAG_ZONE_ID.trim();
-  if (monetagZone) {
-    try {
-      const loaded = await ensureMonetagLoaded();
-      const showFn =
-        loaded && typeof window !== 'undefined'
-          ? (window as any)[`show_${monetagZone}`]
-          : undefined;
-      if (typeof showFn === 'function') {
-        await showFn();
-        return { status: 'unlocked', provider: 'monetag' };
-      }
-    } catch (err) {
-      console.info('Monetag ad unavailable, falling back to promo countdown:', err);
-    }
-  }
-
-  // Re-check online strictly before permitting 3-second promo fallback
-  if (typeof navigator !== 'undefined' && !navigator.onLine) {
-    return { status: 'offline' };
-  }
-
-  return { status: 'needs_fallback_timer' };
 }
